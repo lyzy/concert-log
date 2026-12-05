@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-11-11T13:47:34.898Z",
+  "generatedAt": "2026-12-05T12:55:13.911Z",
   "counts": {
-    "events": 21,
-    "programmes": 68,
-    "composers": 38,
-    "works": 66,
-    "orchestras": 5,
+    "events": 22,
+    "programmes": 71,
+    "composers": 39,
+    "works": 69,
+    "orchestras": 6,
     "years": 2
   },
   "byType": {
-    "Concert": 18,
+    "Concert": 19,
     "Opera": 2,
     "World": 1
   },
   "dateRange": {
     "from": "2025-05-08",
-    "to": "2026-11-07"
+    "to": "2026-12-05"
   },
   "stats": [
     {
       "label": "Events",
-      "value": 21
+      "value": 22
     },
     {
       "label": "Pieces heard",
-      "value": 68
+      "value": 71
     },
     {
       "label": "Avg rating",
@@ -32,15 +32,15 @@
     },
     {
       "label": "Composers",
-      "value": 38
+      "value": 39
     },
     {
       "label": "Unique works",
-      "value": 66
+      "value": 69
     },
     {
       "label": "Orchestras",
-      "value": 5
+      "value": 6
     },
     {
       "label": "Years",
@@ -48,7 +48,7 @@
     }
   ],
   "ratings": {
-    "avg": 3.8106060606060606
+    "avg": 3.782608695652174
   },
   "charts": {
     "byPeriod": [
@@ -57,11 +57,11 @@
         "value": 26
       },
       {
-        "label": "20th Century",
-        "value": 9
+        "label": "Classical",
+        "value": 12
       },
       {
-        "label": "Classical",
+        "label": "20th Century",
         "value": 9
       },
       {
@@ -105,8 +105,8 @@
       },
       {
         "label": "Classical",
-        "value": 2.93,
-        "count": 9
+        "value": 3,
+        "count": 12
       }
     ],
     "byComposer": [
@@ -135,6 +135,10 @@
         "value": 3
       },
       {
+        "label": "Wolfgang Amadeus Mozart",
+        "value": 3
+      },
+      {
         "label": "Zamzuriah Zahari",
         "value": 3
       },
@@ -152,10 +156,6 @@
       },
       {
         "label": "Gustav Mahler",
-        "value": 2
-      },
-      {
-        "label": "I Wayan Sudirana",
         "value": 2
       }
     ],
@@ -226,6 +226,11 @@
         "count": 3
       },
       {
+        "label": "Wolfgang Amadeus Mozart",
+        "value": 3.17,
+        "count": 3
+      },
+      {
         "label": "Sergei Rachmaninoff",
         "value": 3,
         "count": 2
@@ -270,6 +275,10 @@
         "value": 1
       },
       {
+        "label": "KaJeng Wong",
+        "value": 1
+      },
+      {
         "label": "Lio Kuokman",
         "value": 1
       },
@@ -279,10 +288,6 @@
       },
       {
         "label": "Michael Sanderling",
-        "value": 1
-      },
-      {
-        "label": "Michele Spotti",
         "value": 1
       }
     ],
@@ -300,11 +305,11 @@
         "value": 2
       },
       {
-        "label": "Sha Tin Town Hall",
-        "value": 1
+        "label": "Shenzhen Concert Hall",
+        "value": 2
       },
       {
-        "label": "Shenzhen Concert Hall",
+        "label": "Sha Tin Town Hall",
         "value": 1
       }
     ],
@@ -315,11 +320,11 @@
       },
       {
         "label": "2.5",
-        "value": 3
+        "value": 4
       },
       {
         "label": "3",
-        "value": 10
+        "value": 11
       },
       {
         "label": "3.5",
@@ -327,7 +332,7 @@
       },
       {
         "label": "4",
-        "value": 20
+        "value": 21
       },
       {
         "label": "4.5",
@@ -705,6 +710,22 @@
       "notes": "HK Phil premiere of Mahler 8; ~1h40 without intermission; part of the 6th Guangdong-Hong Kong-Macao Greater Bay Area Culture and Arts Festival.",
       "review": "Fascinating. The sound wave is still resonating after I return home. \nIt is difficult to comment on such a massive performance with vocals: the records are too limited to express the vastness of 'a thousand' (in fact, 600+ for this one in HK). 'Veni, Creator Spiritus' is holy, but sometimes fiercely threw out from some choruses (maybe my seat is not spatially balanced). The voices of soloists are hard to distinguish but touchable enough. The 'intermezzo' at the beginning of the second part is pictural and not lengthy, thanks to a very great audience that behave well in the silent and lingering melody. Once came to the vocal parts, the intertwined soloists and choruses speeded up, as the plot developed: angels showed the path to the holy realm, and the woman singers were story-telling, serving as the guide to the spiritual way.\nBesides, the sept-trumpet and trombone group from third flour are extremely holy: Messiaen's *Quatuor pour la fin du temps* is compared too slender. It is really a 'stereo' music.  The mystical choir elevated the whole concert hall and almost pressed my tear out. The splendid horn finally burst out and 'Zieht uns hinan'.  \nThe performance is really full score. The minus 0.5 is for my innocence of the Mahler recording.",
       "venue_display": "HK Cultural Centre Concert Hall"
+    },
+    {
+      "concert_id": "22",
+      "date": "2026-12-05",
+      "venue": "Shenzhen Concert Hall",
+      "city": "Shenzhen",
+      "orchestra": "Atlas Ensemble",
+      "conductor": "KaJeng Wong",
+      "soloists": "Rachel Cheung (Piano); Colleen Lee (Piano); KaJeng Wong (Piano);",
+      "event_type": "Concert",
+      "ticket_price": "",
+      "currency": "",
+      "companion": "",
+      "notes": "",
+      "review": "In sum: better than expectation.\n24: it is said to be the best piano concerto of Mozart. It suggests that this concerto is relatively 'serious' and not easily to get. So do I: not much impressed and was disturbed by the terrible neighboring audience.\n23: Better. The pianist has more sovereignty over the tutti. The play is more like a dialogue, not as the previous 24 that the piano is overwhelmed by tutti. The second movement is rather good and touching.\n\n20: It sounds very 'comfortable'. Tutti finally obeyed to the soloist and followed his rubato. The cadenza and the second movement 'Romance' are very fascinating. Though after revising the version of Uchida with Cleveland Orchestra, I feel like today's performance may not really resemble a canonical Mozart, but romantic, 'Slavic'-style. Anyway, good enough for me. \nEncore is a six-hand Turkish March. I am surprised: so, the volume of a piano can be multiplied by more hands!\nThe overall impression of this small orchestra mainly by HK locals are also good.",
+      "venue_display": "Shenzhen Concert Hall"
     }
   ],
   "programmes": [
@@ -2165,30 +2186,102 @@
       "tag": "",
       "section": "",
       "encore": false
+    },
+    {
+      "concert_id": "22",
+      "piece_order": "1",
+      "composer": "Mozart",
+      "composer_full": "Wolfgang Amadeus Mozart",
+      "work_title": "Piano Concerto No. 24 in C minor",
+      "opus": "K. 491",
+      "catalog": "",
+      "period": "Classical",
+      "conductor": "KaJeng Wong",
+      "soloists": "Rachel Cheung",
+      "performers": "Atlas Ensemble",
+      "rating": 2.5,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "encore": false
+    },
+    {
+      "concert_id": "22",
+      "piece_order": "2",
+      "composer": "Mozart",
+      "composer_full": "Wolfgang Amadeus Mozart",
+      "work_title": "Piano Concerto No. 23 in A major",
+      "opus": "K. 488",
+      "catalog": "",
+      "period": "Classical",
+      "conductor": "KaJeng Wong",
+      "soloists": "Colleen Lee",
+      "performers": "Atlas Ensemble",
+      "rating": 3,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "encore": false
+    },
+    {
+      "concert_id": "22",
+      "piece_order": "3",
+      "composer": "Mozart",
+      "composer_full": "Wolfgang Amadeus Mozart",
+      "work_title": "Piano Concerto No. 20 in D minor",
+      "opus": "K. 466",
+      "catalog": "",
+      "period": "Classical",
+      "conductor": "KaJeng Wong",
+      "soloists": "KaJeng Wong",
+      "performers": "Atlas Ensemble",
+      "rating": 4,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "encore": false
+    },
+    {
+      "concert_id": "22",
+      "piece_order": "4",
+      "composer": "Mozart",
+      "composer_full": "Wolfgang Amadeus Mozart",
+      "work_title": "Piano Sonata No. 11 in A major. III. Alla turca – Allegretto 'Turkish March' (Six-hand)",
+      "opus": "K. 331",
+      "catalog": "",
+      "period": "Classical",
+      "conductor": "",
+      "soloists": "Rachel Cheung (Piano); Colleen Lee (Piano); KaJeng Wong (Piano);",
+      "performers": "",
+      "rating": null,
+      "notes": "",
+      "tag": "",
+      "section": "encore",
+      "encore": true
     }
   ],
   "views": {
     "all": {
       "counts": {
-        "events": 21,
-        "programmes": 68,
-        "composers": 38,
-        "works": 66,
-        "orchestras": 5,
+        "events": 22,
+        "programmes": 71,
+        "composers": 39,
+        "works": 69,
+        "orchestras": 6,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-11-07"
+        "to": "2026-12-05"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 21
+          "value": 22
         },
         {
           "label": "Pieces heard",
-          "value": 68
+          "value": 71
         },
         {
           "label": "Avg rating",
@@ -2196,15 +2289,15 @@
         },
         {
           "label": "Composers",
-          "value": 38
+          "value": 39
         },
         {
           "label": "Unique works",
-          "value": 66
+          "value": 69
         },
         {
           "label": "Orchestras",
-          "value": 5
+          "value": 6
         },
         {
           "label": "Years",
@@ -2212,7 +2305,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.8106060606060606
+        "avg": 3.782608695652174
       },
       "charts": {
         "byPeriod": [
@@ -2221,11 +2314,11 @@
             "value": 26
           },
           {
-            "label": "20th Century",
-            "value": 9
+            "label": "Classical",
+            "value": 12
           },
           {
-            "label": "Classical",
+            "label": "20th Century",
             "value": 9
           },
           {
@@ -2269,8 +2362,8 @@
           },
           {
             "label": "Classical",
-            "value": 2.93,
-            "count": 9
+            "value": 3,
+            "count": 12
           }
         ],
         "byComposer": [
@@ -2299,6 +2392,10 @@
             "value": 3
           },
           {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3
+          },
+          {
             "label": "Zamzuriah Zahari",
             "value": 3
           },
@@ -2316,10 +2413,6 @@
           },
           {
             "label": "Gustav Mahler",
-            "value": 2
-          },
-          {
-            "label": "I Wayan Sudirana",
             "value": 2
           }
         ],
@@ -2390,6 +2483,11 @@
             "count": 3
           },
           {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3.17,
+            "count": 3
+          },
+          {
             "label": "Sergei Rachmaninoff",
             "value": 3,
             "count": 2
@@ -2434,6 +2532,10 @@
             "value": 1
           },
           {
+            "label": "KaJeng Wong",
+            "value": 1
+          },
+          {
             "label": "Lio Kuokman",
             "value": 1
           },
@@ -2443,10 +2545,6 @@
           },
           {
             "label": "Michael Sanderling",
-            "value": 1
-          },
-          {
-            "label": "Michele Spotti",
             "value": 1
           }
         ],
@@ -2464,11 +2562,11 @@
             "value": 2
           },
           {
-            "label": "Sha Tin Town Hall",
-            "value": 1
+            "label": "Shenzhen Concert Hall",
+            "value": 2
           },
           {
-            "label": "Shenzhen Concert Hall",
+            "label": "Sha Tin Town Hall",
             "value": 1
           }
         ],
@@ -2479,11 +2577,11 @@
           },
           {
             "label": "2.5",
-            "value": 3
+            "value": 4
           },
           {
             "label": "3",
-            "value": 10
+            "value": 11
           },
           {
             "label": "3.5",
@@ -2491,7 +2589,7 @@
           },
           {
             "label": "4",
-            "value": 20
+            "value": 21
           },
           {
             "label": "4.5",
@@ -2536,25 +2634,25 @@
     },
     "noWorld": {
       "counts": {
-        "events": 20,
-        "programmes": 60,
-        "composers": 33,
-        "works": 58,
-        "orchestras": 4,
+        "events": 21,
+        "programmes": 63,
+        "composers": 34,
+        "works": 61,
+        "orchestras": 5,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-11-07"
+        "to": "2026-12-05"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 20
+          "value": 21
         },
         {
           "label": "Pieces heard",
-          "value": 60
+          "value": 63
         },
         {
           "label": "Avg rating",
@@ -2562,15 +2660,15 @@
         },
         {
           "label": "Composers",
-          "value": 33
+          "value": 34
         },
         {
           "label": "Unique works",
-          "value": 58
+          "value": 61
         },
         {
           "label": "Orchestras",
-          "value": 4
+          "value": 5
         },
         {
           "label": "Years",
@@ -2578,7 +2676,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.8448275862068964
+        "avg": 3.8114754098360657
       },
       "charts": {
         "byPeriod": [
@@ -2587,11 +2685,11 @@
             "value": 26
           },
           {
-            "label": "20th Century",
-            "value": 9
+            "label": "Classical",
+            "value": 12
           },
           {
-            "label": "Classical",
+            "label": "20th Century",
             "value": 9
           },
           {
@@ -2626,8 +2724,8 @@
           },
           {
             "label": "Classical",
-            "value": 2.93,
-            "count": 9
+            "value": 3,
+            "count": 12
           }
         ],
         "byComposer": [
@@ -2656,6 +2754,10 @@
             "value": 3
           },
           {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3
+          },
+          {
             "label": "Felix Mendelssohn",
             "value": 2
           },
@@ -2673,10 +2775,6 @@
           },
           {
             "label": "Jacques Offenbach",
-            "value": 2
-          },
-          {
-            "label": "Jean Sibelius",
             "value": 2
           }
         ],
@@ -2737,6 +2835,11 @@
             "count": 3
           },
           {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3.17,
+            "count": 3
+          },
+          {
             "label": "Sergei Rachmaninoff",
             "value": 3,
             "count": 2
@@ -2781,6 +2884,10 @@
             "value": 1
           },
           {
+            "label": "KaJeng Wong",
+            "value": 1
+          },
+          {
             "label": "Lio Kuokman",
             "value": 1
           },
@@ -2790,10 +2897,6 @@
           },
           {
             "label": "Michael Sanderling",
-            "value": 1
-          },
-          {
-            "label": "Michele Spotti",
             "value": 1
           }
         ],
@@ -2812,7 +2915,7 @@
           },
           {
             "label": "Shenzhen Concert Hall",
-            "value": 1
+            "value": 2
           }
         ],
         "byRating": [
@@ -2822,11 +2925,11 @@
           },
           {
             "label": "2.5",
-            "value": 3
+            "value": 4
           },
           {
             "label": "3",
-            "value": 7
+            "value": 8
           },
           {
             "label": "3.5",
@@ -2834,7 +2937,7 @@
           },
           {
             "label": "4",
-            "value": 18
+            "value": 19
           },
           {
             "label": "4.5",
@@ -2879,41 +2982,41 @@
     },
     "noOpera": {
       "counts": {
-        "events": 18,
-        "programmes": 51,
-        "composers": 26,
-        "works": 49,
-        "orchestras": 5,
+        "events": 19,
+        "programmes": 54,
+        "composers": 27,
+        "works": 52,
+        "orchestras": 6,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-11-07"
+        "to": "2026-12-05"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 18
+          "value": 19
         },
         {
           "label": "Pieces heard",
-          "value": 51
+          "value": 54
         },
         {
           "label": "Avg rating",
-          "value": "3.7"
+          "value": "3.6"
         },
         {
           "label": "Composers",
-          "value": 26
+          "value": 27
         },
         {
           "label": "Unique works",
-          "value": 49
+          "value": 52
         },
         {
           "label": "Orchestras",
-          "value": 5
+          "value": 6
         },
         {
           "label": "Years",
@@ -2921,20 +3024,20 @@
         }
       ],
       "ratings": {
-        "avg": 3.6808510638297873
+        "avg": 3.65
       },
       "charts": {
         "byPeriod": [
+          {
+            "label": "Classical",
+            "value": 12
+          },
           {
             "label": "Romantic",
             "value": 11
           },
           {
             "label": "20th Century",
-            "value": 9
-          },
-          {
-            "label": "Classical",
             "value": 9
           },
           {
@@ -2978,8 +3081,8 @@
           },
           {
             "label": "Classical",
-            "value": 2.93,
-            "count": 9
+            "value": 3,
+            "count": 12
           }
         ],
         "byComposer": [
@@ -3001,6 +3104,10 @@
           },
           {
             "label": "Richard Strauss",
+            "value": 3
+          },
+          {
+            "label": "Wolfgang Amadeus Mozart",
             "value": 3
           },
           {
@@ -3026,10 +3133,6 @@
           {
             "label": "Sergei Rachmaninoff",
             "value": 2
-          },
-          {
-            "label": "Antonín Dvořák",
-            "value": 1
           }
         ],
         "byComposerRating": [
@@ -3079,6 +3182,11 @@
             "count": 3
           },
           {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3.17,
+            "count": 3
+          },
+          {
             "label": "Sergei Rachmaninoff",
             "value": 3,
             "count": 2
@@ -3119,6 +3227,10 @@
             "value": 1
           },
           {
+            "label": "KaJeng Wong",
+            "value": 1
+          },
+          {
             "label": "Lio Kuokman",
             "value": 1
           },
@@ -3133,10 +3245,6 @@
           {
             "label": "Robert Kružík",
             "value": 1
-          },
-          {
-            "label": "Yu Long",
-            "value": 1
           }
         ],
         "byVenue": [
@@ -3149,11 +3257,11 @@
             "value": 2
           },
           {
-            "label": "Sha Tin Town Hall",
-            "value": 1
+            "label": "Shenzhen Concert Hall",
+            "value": 2
           },
           {
-            "label": "Shenzhen Concert Hall",
+            "label": "Sha Tin Town Hall",
             "value": 1
           }
         ],
@@ -3164,11 +3272,11 @@
           },
           {
             "label": "2.5",
-            "value": 3
+            "value": 4
           },
           {
             "label": "3",
-            "value": 9
+            "value": 10
           },
           {
             "label": "3.5",
@@ -3176,7 +3284,7 @@
           },
           {
             "label": "4",
-            "value": 13
+            "value": 14
           },
           {
             "label": "4.5",
@@ -3221,25 +3329,25 @@
     },
     "none": {
       "counts": {
-        "events": 17,
-        "programmes": 43,
-        "composers": 21,
-        "works": 41,
-        "orchestras": 4,
+        "events": 18,
+        "programmes": 46,
+        "composers": 22,
+        "works": 44,
+        "orchestras": 5,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-11-07"
+        "to": "2026-12-05"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 17
+          "value": 18
         },
         {
           "label": "Pieces heard",
-          "value": 43
+          "value": 46
         },
         {
           "label": "Avg rating",
@@ -3247,15 +3355,15 @@
         },
         {
           "label": "Composers",
-          "value": 21
+          "value": 22
         },
         {
           "label": "Unique works",
-          "value": 41
+          "value": 44
         },
         {
           "label": "Orchestras",
-          "value": 4
+          "value": 5
         },
         {
           "label": "Years",
@@ -3263,20 +3371,20 @@
         }
       ],
       "ratings": {
-        "avg": 3.7051282051282053
+        "avg": 3.6666666666666665
       },
       "charts": {
         "byPeriod": [
+          {
+            "label": "Classical",
+            "value": 12
+          },
           {
             "label": "Romantic",
             "value": 11
           },
           {
             "label": "20th Century",
-            "value": 9
-          },
-          {
-            "label": "Classical",
             "value": 9
           },
           {
@@ -3311,8 +3419,8 @@
           },
           {
             "label": "Classical",
-            "value": 2.93,
-            "count": 9
+            "value": 3,
+            "count": 12
           }
         ],
         "byComposer": [
@@ -3337,6 +3445,10 @@
             "value": 3
           },
           {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3
+          },
+          {
             "label": "Felix Mendelssohn",
             "value": 2
           },
@@ -3358,10 +3470,6 @@
           },
           {
             "label": "Chenwei Wang",
-            "value": 1
-          },
-          {
-            "label": "Dani Howard",
             "value": 1
           }
         ],
@@ -3399,6 +3507,11 @@
           {
             "label": "Maurice Ravel",
             "value": 3.5,
+            "count": 3
+          },
+          {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3.17,
             "count": 3
           },
           {
@@ -3442,6 +3555,10 @@
             "value": 1
           },
           {
+            "label": "KaJeng Wong",
+            "value": 1
+          },
+          {
             "label": "Lio Kuokman",
             "value": 1
           },
@@ -3456,10 +3573,6 @@
           {
             "label": "Robert Kružík",
             "value": 1
-          },
-          {
-            "label": "Yu Long",
-            "value": 1
           }
         ],
         "byVenue": [
@@ -3473,7 +3586,7 @@
           },
           {
             "label": "Shenzhen Concert Hall",
-            "value": 1
+            "value": 2
           }
         ],
         "byRating": [
@@ -3483,11 +3596,11 @@
           },
           {
             "label": "2.5",
-            "value": 3
+            "value": 4
           },
           {
             "label": "3",
-            "value": 6
+            "value": 7
           },
           {
             "label": "3.5",
@@ -3495,7 +3608,7 @@
           },
           {
             "label": "4",
-            "value": 11
+            "value": 12
           },
           {
             "label": "4.5",
