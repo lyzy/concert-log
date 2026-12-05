@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:08:26.215Z",
+  "generatedAt": "2026-12-05T18:01:34.849Z",
   "counts": {
     "events": 22,
     "programmes": 71,
@@ -54,19 +54,19 @@
     "byPeriod": [
       {
         "label": "Romantic",
-        "value": 13.7
+        "value": 14.2
       },
       {
         "label": "Classical",
-        "value": 12.1
+        "value": 12.2
       },
       {
         "label": "20th Century",
-        "value": 9
+        "value": 9.2
       },
       {
         "label": "Post-Romantic",
-        "value": 9
+        "value": 9.1
       },
       {
         "label": "World",
@@ -74,7 +74,7 @@
       },
       {
         "label": "Contemporary",
-        "value": 7
+        "value": 7.1
       }
     ],
     "byPeriodRating": [
@@ -718,7 +718,7 @@
       "city": "Shenzhen",
       "orchestra": "Atlas Ensemble",
       "conductor": "KaJeng Wong",
-      "soloists": "Rachel Cheung (Piano); Colleen Lee (Piano); KaJeng Wong (Piano);",
+      "soloists": "Rachel Cheung (piano); Colleen Lee (piano); KaJeng Wong (piano)",
       "event_type": "Concert",
       "ticket_price": "",
       "currency": "",
@@ -851,7 +851,7 @@
       "work_title": "Lachen Verlernt: Finale",
       "opus": "",
       "catalog": "",
-      "period": "",
+      "period": "Contemporary",
       "conductor": "",
       "soloists": "Leila Josefowicz (violin)",
       "performers": "",
@@ -1174,7 +1174,7 @@
       "work_title": "13 Preludes: V. Prelude in G, Moderato",
       "opus": "Op. 32",
       "catalog": "",
-      "period": "",
+      "period": "Romantic",
       "conductor": "",
       "soloists": "Behzod Abduraimov (piano)",
       "performers": "",
@@ -1250,7 +1250,7 @@
       "work_title": "21 Hungarian Dance: No. 1 in G minor",
       "opus": "",
       "catalog": "",
-      "period": "",
+      "period": "Romantic",
       "conductor": "",
       "soloists": "Lang Lang, Tarmo Peltokoski (piano)",
       "performers": "",
@@ -1269,7 +1269,7 @@
       "work_title": "Consolations S.172: No. 2 Un poco più mosso",
       "opus": "",
       "catalog": "",
-      "period": "",
+      "period": "Romantic",
       "conductor": "",
       "soloists": "Lang Lang (piano)",
       "performers": "",
@@ -1383,7 +1383,7 @@
       "work_title": "Moments musicaux: III. Allegro moderato",
       "opus": "Op. 94",
       "catalog": "",
-      "period": "",
+      "period": "Romantic",
       "conductor": "",
       "soloists": "Yulianna Avdeeva (piano)",
       "performers": "",
@@ -1440,7 +1440,7 @@
       "work_title": "Nocturne 20 in C# minor",
       "opus": "",
       "catalog": "",
-      "period": "",
+      "period": "Romantic",
       "conductor": "",
       "soloists": "Yulianna Avdeeva (piano)",
       "performers": "",
@@ -1478,7 +1478,7 @@
       "work_title": "Moscow, Cheryomushki: I. A Spin Through Moscow",
       "opus": "Op. 105",
       "catalog": "",
-      "period": "",
+      "period": "20th Century",
       "conductor": "Andris Nelsons",
       "soloists": "",
       "performers": "",
@@ -2029,7 +2029,7 @@
       "work_title": "Estrellita (Heifetz)",
       "opus": "",
       "catalog": "",
-      "period": "",
+      "period": "20th Century",
       "conductor": "",
       "soloists": "Chloe Chua (violin)",
       "performers": "",
@@ -2048,7 +2048,7 @@
       "work_title": "Sonata No. 3 for Solo Violin in C Major BWV 1005: 3. Largo",
       "opus": "",
       "catalog": "",
-      "period": "",
+      "period": "Classical",
       "conductor": "",
       "soloists": "Chloe Chua (violin)",
       "performers": "",
@@ -2086,7 +2086,7 @@
       "work_title": "Andante Festivo",
       "opus": "",
       "catalog": "",
-      "period": "",
+      "period": "Post-Romantic",
       "conductor": "Hannu Lintu",
       "soloists": "",
       "performers": "",
@@ -2278,8 +2278,8 @@
       "catalog": "",
       "period": "Classical",
       "conductor": "KaJeng Wong",
-      "soloists": "Rachel Cheung",
-      "performers": "Atlas Ensemble",
+      "soloists": "Rachel Cheung (piano)",
+      "performers": "",
       "rating": 2.5,
       "notes": "",
       "tag": "",
@@ -2297,8 +2297,8 @@
       "catalog": "",
       "period": "Classical",
       "conductor": "KaJeng Wong",
-      "soloists": "Colleen Lee",
-      "performers": "Atlas Ensemble",
+      "soloists": "Colleen Lee (piano)",
+      "performers": "",
       "rating": 3,
       "notes": "",
       "tag": "",
@@ -2316,8 +2316,8 @@
       "catalog": "",
       "period": "Classical",
       "conductor": "KaJeng Wong",
-      "soloists": "KaJeng Wong",
-      "performers": "Atlas Ensemble",
+      "soloists": "KaJeng Wong (piano)",
+      "performers": "",
       "rating": 4,
       "notes": "",
       "tag": "",
@@ -2330,12 +2330,12 @@
       "piece_order": "4",
       "composer": "Mozart",
       "composer_full": "Wolfgang Amadeus Mozart",
-      "work_title": "Piano Sonata No. 11 in A major. III. Alla turca – Allegretto 'Turkish March' (Six-hand)",
+      "work_title": "Piano Sonata No. 11 in A major: III. Alla turca – Allegretto 'Turkish March' (Six-hand)",
       "opus": "K. 331",
       "catalog": "",
       "period": "Classical",
       "conductor": "",
-      "soloists": "Rachel Cheung (Piano); Colleen Lee (Piano); KaJeng Wong (Piano);",
+      "soloists": "Rachel Cheung (piano); Colleen Lee (piano); KaJeng Wong (piano)",
       "performers": "",
       "rating": null,
       "notes": "",
@@ -2396,19 +2396,19 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 13.7
+            "value": 14.2
           },
           {
             "label": "Classical",
-            "value": 12.1
+            "value": 12.2
           },
           {
             "label": "20th Century",
-            "value": 9
+            "value": 9.2
           },
           {
             "label": "Post-Romantic",
-            "value": 9
+            "value": 9.1
           },
           {
             "label": "World",
@@ -2416,7 +2416,7 @@
           },
           {
             "label": "Contemporary",
-            "value": 7
+            "value": 7.1
           }
         ],
         "byPeriodRating": [
@@ -2767,23 +2767,23 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 13.7
+            "value": 14.2
           },
           {
             "label": "Classical",
-            "value": 12.1
+            "value": 12.2
           },
           {
             "label": "20th Century",
-            "value": 9
+            "value": 9.2
           },
           {
             "label": "Post-Romantic",
-            "value": 9
+            "value": 9.1
           },
           {
             "label": "Contemporary",
-            "value": 7
+            "value": 7.1
           }
         ],
         "byPeriodRating": [
@@ -3115,15 +3115,15 @@
         "byPeriod": [
           {
             "label": "Classical",
-            "value": 12.1
+            "value": 12.2
           },
           {
             "label": "Romantic",
-            "value": 11.1
+            "value": 11.6
           },
           {
             "label": "20th Century",
-            "value": 9
+            "value": 9.2
           },
           {
             "label": "World",
@@ -3131,11 +3131,11 @@
           },
           {
             "label": "Contemporary",
-            "value": 7
+            "value": 7.1
           },
           {
             "label": "Post-Romantic",
-            "value": 7
+            "value": 7.1
           }
         ],
         "byPeriodRating": [
@@ -3462,23 +3462,23 @@
         "byPeriod": [
           {
             "label": "Classical",
-            "value": 12.1
+            "value": 12.2
           },
           {
             "label": "Romantic",
-            "value": 11.1
+            "value": 11.6
           },
           {
             "label": "20th Century",
-            "value": 9
+            "value": 9.2
           },
           {
             "label": "Contemporary",
-            "value": 7
+            "value": 7.1
           },
           {
             "label": "Post-Romantic",
-            "value": 7
+            "value": 7.1
           }
         ],
         "byPeriodRating": [
