@@ -30,6 +30,7 @@ window.ConcertI18n = (function () {
       "chart.venues": "Venues",
       "chart.repeated": "Repeated Works",
       "chart.allPieces": "All Pieces",
+      "chart.weightedNote": "Excerpts & encores count \u00d70.1",
       "chart.noData": "No data.",
       "repeat.empty": "No work heard more than once yet.",
 
@@ -92,6 +93,7 @@ window.ConcertI18n = (function () {
       "detail.noReview": "No review yet.",
       "detail.noPieces": "No pieces recorded.",
       "row.hasReview": "Has a review",
+      "row.weight": "Statistical weight",
       "error.noData": "No data loaded.",
       "error.fetch": "The dataset could not be fetched"
     },
@@ -118,6 +120,7 @@ window.ConcertI18n = (function () {
       "chart.venues": "场馆",
       "chart.repeated": "重复听过的作品",
       "chart.allPieces": "全部曲目",
+      "chart.weightedNote": "节选与返场按 \u00d70.1 计",
       "chart.noData": "暂无数据。",
       "repeat.empty": "还没有重复听过的作品。",
 
@@ -180,6 +183,7 @@ window.ConcertI18n = (function () {
       "detail.noReview": "暂无评论。",
       "detail.noPieces": "暂无曲目。",
       "row.hasReview": "有评论",
+      "row.weight": "统计权重",
       "error.noData": "未加载数据。",
       "error.fetch": "数据集获取失败"
     }

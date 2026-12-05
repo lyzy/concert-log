@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:55:13.911Z",
+  "generatedAt": "2026-12-05T15:08:26.215Z",
   "counts": {
     "events": 22,
     "programmes": 71,
@@ -54,11 +54,11 @@
     "byPeriod": [
       {
         "label": "Romantic",
-        "value": 26
+        "value": 13.7
       },
       {
         "label": "Classical",
-        "value": 12
+        "value": 12.1
       },
       {
         "label": "20th Century",
@@ -116,15 +116,15 @@
       },
       {
         "label": "Dmitri Shostakovich",
-        "value": 4
+        "value": 4.1
       },
       {
         "label": "Esa-Pekka Salonen",
-        "value": 4
+        "value": 4.1
       },
       {
-        "label": "Gaetano Donizetti",
-        "value": 3
+        "label": "Wolfgang Amadeus Mozart",
+        "value": 3.1
       },
       {
         "label": "Maurice Ravel",
@@ -135,27 +135,27 @@
         "value": 3
       },
       {
-        "label": "Wolfgang Amadeus Mozart",
+        "label": "Zamzuriah Zahari",
         "value": 3
       },
       {
-        "label": "Zamzuriah Zahari",
-        "value": 3
+        "label": "Jean Sibelius",
+        "value": 2.1
+      },
+      {
+        "label": "Sergei Rachmaninoff",
+        "value": 2.1
       },
       {
         "label": "Felix Mendelssohn",
         "value": 2
       },
       {
-        "label": "Gioachino Rossini",
-        "value": 2
-      },
-      {
-        "label": "Giuseppe Verdi",
-        "value": 2
-      },
-      {
         "label": "Gustav Mahler",
+        "value": 2
+      },
+      {
+        "label": "I Wayan Sudirana",
         "value": 2
       }
     ],
@@ -745,6 +745,7 @@
       "notes": "Opening piece. Energetic and brilliant.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -763,6 +764,7 @@
       "notes": "Written for Rostropovich.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -781,6 +783,7 @@
       "notes": "Ravel's 150th anniversary year.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -799,6 +802,7 @@
       "notes": "Lyrical and tender.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -817,6 +821,7 @@
       "notes": "The famous orchestral showpiece.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -835,6 +840,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -853,6 +859,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -871,6 +878,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -889,6 +897,7 @@
       "notes": "Tone poem.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -907,6 +916,7 @@
       "notes": "Asian Premiere.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -925,6 +935,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -943,6 +954,7 @@
       "notes": "Theme and variations.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -961,6 +973,7 @@
       "notes": "World Premiere.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -979,6 +992,7 @@
       "notes": "Nietzsche-inspired tone poem.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -997,6 +1011,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1015,6 +1030,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1033,6 +1049,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1051,6 +1068,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1069,6 +1087,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1087,6 +1106,7 @@
       "notes": "Composed for LA Philharmonic centennial.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1105,6 +1125,7 @@
       "notes": "Symphony with chorus.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1123,6 +1144,7 @@
       "notes": "From Khovanshchina Prelude.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1141,6 +1163,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1159,6 +1182,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -1177,6 +1201,7 @@
       "notes": "Symphonic suite.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1195,6 +1220,7 @@
       "notes": "Composed for Bicentennial of the LA Philharmonic.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1213,6 +1239,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1231,6 +1258,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -1249,6 +1277,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -1267,6 +1296,7 @@
       "notes": "Four legends from the Kalevala.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1285,6 +1315,7 @@
       "notes": "Goethe's Egmont incidental music.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1303,6 +1334,7 @@
       "notes": "Italianate sun-drenched energy.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1321,6 +1353,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1339,6 +1372,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1357,6 +1391,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -1375,6 +1410,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1393,6 +1429,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1411,6 +1448,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -1429,6 +1467,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1447,6 +1486,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -1465,6 +1505,7 @@
       "notes": "World Premiere. HK Phil Commission.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1483,6 +1524,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1501,6 +1543,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -1519,6 +1562,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1537,6 +1581,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1555,6 +1600,7 @@
       "notes": "Suite from the opera, arr. Manfred Honeck & Tomás Ille.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1573,6 +1619,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1591,6 +1638,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1609,6 +1657,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1627,6 +1676,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1645,6 +1695,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1663,6 +1714,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1681,6 +1733,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1699,6 +1752,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1717,6 +1771,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1735,6 +1790,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1753,6 +1809,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1771,6 +1828,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1789,6 +1847,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1807,6 +1866,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1825,6 +1885,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1843,6 +1904,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1861,6 +1923,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1879,6 +1942,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1897,6 +1961,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1915,6 +1980,7 @@
       "notes": "",
       "tag": "Opera",
       "section": "",
+      "weight": 0.1,
       "encore": false
     },
     {
@@ -1933,6 +1999,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1951,6 +2018,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -1969,6 +2037,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -1987,6 +2056,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -2005,6 +2075,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2023,6 +2094,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     },
     {
@@ -2041,6 +2113,7 @@
       "notes": "Opening item.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2059,6 +2132,7 @@
       "notes": "Four movements: Kontemplasi (Contemplation); Siklus (Cycle); Linearitas (Linearity); Aniyamita (Unlimited).",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2077,6 +2151,7 @@
       "notes": "Arranged by Yuan Leow Yunn. Opens the second half after the interval.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2095,6 +2170,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2113,6 +2189,7 @@
       "notes": "Malay folk song Bunga Emas paired with the Chinese folk song Jasmine Flower; arranged by Yuan Leow Yunn; with The Hong Kong Children's Choir (Chamber Youth).",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2131,6 +2208,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2149,6 +2227,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2167,6 +2246,7 @@
       "notes": "Closing item.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2185,6 +2265,7 @@
       "notes": "Choirs: Hong Kong Philharmonic Chorus; The Learners Chorus; London Philharmonic Choir; St. Paul's Co-educational College Senior Mixed-Voice Choir; Ying Wa College Choir; The Hong Kong Children's Choir. HK Phil premiere of Mahler 8; ~1h40 without intermission.",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2203,6 +2284,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2221,6 +2303,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2239,6 +2322,7 @@
       "notes": "",
       "tag": "",
       "section": "",
+      "weight": 1,
       "encore": false
     },
     {
@@ -2257,6 +2341,7 @@
       "notes": "",
       "tag": "",
       "section": "encore",
+      "weight": 0.1,
       "encore": true
     }
   ],
@@ -2311,11 +2396,11 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 26
+            "value": 13.7
           },
           {
             "label": "Classical",
-            "value": 12
+            "value": 12.1
           },
           {
             "label": "20th Century",
@@ -2373,15 +2458,15 @@
           },
           {
             "label": "Dmitri Shostakovich",
-            "value": 4
+            "value": 4.1
           },
           {
             "label": "Esa-Pekka Salonen",
-            "value": 4
+            "value": 4.1
           },
           {
-            "label": "Gaetano Donizetti",
-            "value": 3
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3.1
           },
           {
             "label": "Maurice Ravel",
@@ -2392,27 +2477,27 @@
             "value": 3
           },
           {
-            "label": "Wolfgang Amadeus Mozart",
+            "label": "Zamzuriah Zahari",
             "value": 3
           },
           {
-            "label": "Zamzuriah Zahari",
-            "value": 3
+            "label": "Jean Sibelius",
+            "value": 2.1
+          },
+          {
+            "label": "Sergei Rachmaninoff",
+            "value": 2.1
           },
           {
             "label": "Felix Mendelssohn",
             "value": 2
           },
           {
-            "label": "Gioachino Rossini",
-            "value": 2
-          },
-          {
-            "label": "Giuseppe Verdi",
-            "value": 2
-          },
-          {
             "label": "Gustav Mahler",
+            "value": 2
+          },
+          {
+            "label": "I Wayan Sudirana",
             "value": 2
           }
         ],
@@ -2682,11 +2767,11 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 26
+            "value": 13.7
           },
           {
             "label": "Classical",
-            "value": 12
+            "value": 12.1
           },
           {
             "label": "20th Century",
@@ -2735,15 +2820,15 @@
           },
           {
             "label": "Dmitri Shostakovich",
-            "value": 4
+            "value": 4.1
           },
           {
             "label": "Esa-Pekka Salonen",
-            "value": 4
+            "value": 4.1
           },
           {
-            "label": "Gaetano Donizetti",
-            "value": 3
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3.1
           },
           {
             "label": "Maurice Ravel",
@@ -2754,19 +2839,15 @@
             "value": 3
           },
           {
-            "label": "Wolfgang Amadeus Mozart",
-            "value": 3
+            "label": "Jean Sibelius",
+            "value": 2.1
+          },
+          {
+            "label": "Sergei Rachmaninoff",
+            "value": 2.1
           },
           {
             "label": "Felix Mendelssohn",
-            "value": 2
-          },
-          {
-            "label": "Gioachino Rossini",
-            "value": 2
-          },
-          {
-            "label": "Giuseppe Verdi",
             "value": 2
           },
           {
@@ -2774,8 +2855,12 @@
             "value": 2
           },
           {
-            "label": "Jacques Offenbach",
-            "value": 2
+            "label": "Fryderyk Chopin",
+            "value": 1.1
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 1.1
           }
         ],
         "byComposerRating": [
@@ -3030,11 +3115,11 @@
         "byPeriod": [
           {
             "label": "Classical",
-            "value": 12
+            "value": 12.1
           },
           {
             "label": "Romantic",
-            "value": 11
+            "value": 11.1
           },
           {
             "label": "20th Century",
@@ -3092,11 +3177,15 @@
           },
           {
             "label": "Dmitri Shostakovich",
-            "value": 4
+            "value": 4.1
           },
           {
             "label": "Esa-Pekka Salonen",
-            "value": 4
+            "value": 4.1
+          },
+          {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3.1
           },
           {
             "label": "Maurice Ravel",
@@ -3107,12 +3196,16 @@
             "value": 3
           },
           {
-            "label": "Wolfgang Amadeus Mozart",
+            "label": "Zamzuriah Zahari",
             "value": 3
           },
           {
-            "label": "Zamzuriah Zahari",
-            "value": 3
+            "label": "Jean Sibelius",
+            "value": 2.1
+          },
+          {
+            "label": "Sergei Rachmaninoff",
+            "value": 2.1
           },
           {
             "label": "Felix Mendelssohn",
@@ -3124,14 +3217,6 @@
           },
           {
             "label": "I Wayan Sudirana",
-            "value": 2
-          },
-          {
-            "label": "Jean Sibelius",
-            "value": 2
-          },
-          {
-            "label": "Sergei Rachmaninoff",
             "value": 2
           }
         ],
@@ -3377,11 +3462,11 @@
         "byPeriod": [
           {
             "label": "Classical",
-            "value": 12
+            "value": 12.1
           },
           {
             "label": "Romantic",
-            "value": 11
+            "value": 11.1
           },
           {
             "label": "20th Century",
@@ -3430,11 +3515,15 @@
           },
           {
             "label": "Dmitri Shostakovich",
-            "value": 4
+            "value": 4.1
           },
           {
             "label": "Esa-Pekka Salonen",
-            "value": 4
+            "value": 4.1
+          },
+          {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3.1
           },
           {
             "label": "Maurice Ravel",
@@ -3445,8 +3534,12 @@
             "value": 3
           },
           {
-            "label": "Wolfgang Amadeus Mozart",
-            "value": 3
+            "label": "Jean Sibelius",
+            "value": 2.1
+          },
+          {
+            "label": "Sergei Rachmaninoff",
+            "value": 2.1
           },
           {
             "label": "Felix Mendelssohn",
@@ -3457,20 +3550,12 @@
             "value": 2
           },
           {
-            "label": "Jean Sibelius",
-            "value": 2
+            "label": "Fryderyk Chopin",
+            "value": 1.1
           },
           {
-            "label": "Sergei Rachmaninoff",
-            "value": 2
-          },
-          {
-            "label": "Antonín Dvořák",
-            "value": 1
-          },
-          {
-            "label": "Chenwei Wang",
-            "value": 1
+            "label": "Johannes Brahms",
+            "value": 1.1
           }
         ],
         "byComposerRating": [

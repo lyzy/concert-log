@@ -208,6 +208,9 @@
     var t = String(p.tag || "").trim();
     if (!t && c.event_type && c.event_type !== "Concert") t = c.event_type;
     if (t) parts.push('<span class="type-badge">' + esc(badgeLabel(t)) + '</span>');
+    if (p.weight != null && p.weight < 1) {
+      parts.push('<span class="type-badge weight-badge" title="' + esc(I18n.t("row.weight")) + '">\u00d7' + esc(p.weight) + '</span>');
+    }
     if (isEncore(p)) parts.push('<span class="type-badge encore-badge">' + esc(I18n.t("badge.encore")) + '</span>');
     return parts.length ? " " + parts.join(" ") : "";
   }
@@ -330,6 +333,7 @@
       html += '<ul class="detail-pieces">' + pieces.map(function (p) {
         var line = '<li><span class="dp-work">' + esc(td("works", p.work_title));
         if (p.encore) line += ' <span class="type-badge encore-badge">' + esc(I18n.t("badge.encore")) + "</span>";
+        if (p.weight != null && p.weight < 1) line += ' <span class="type-badge weight-badge" title="' + esc(I18n.t("row.weight")) + '">\u00d7' + esc(p.weight) + "</span>";
         line += "</span>";
         line += '<span class="dp-comp">' + esc(td("composers", p.composer_full || p.composer)) + "</span>";
         if (p.soloists) line += '<span class="dp-solo">' + esc(td("soloists", p.soloists)) + "</span>";

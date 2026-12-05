@@ -94,7 +94,7 @@ function main() {
   });
 
   console.log("\nprogrammes.csv structure");
-  const programmes = checkStructure("programmes.csv", parseCSV(pBuf.toString("utf8")), 15, false);
+  const programmes = checkStructure("programmes.csv", parseCSV(pBuf.toString("utf8")), 16, false);
   const rIdx = colIndex(programmes.header, "rating");
   programmes.data.forEach((r, i) => {
     const raw = (r[rIdx] || "").trim();
@@ -104,6 +104,13 @@ function main() {
   programmes.data.forEach((r, i) => {
     const s = (r[sIdx] || "").trim();
     if (s && !/^encore\b/i.test(s)) warn("line " + (i + 2) + ": section '" + s + "' is neither blank nor 'Encore...'");
+  });
+  const wIdx = colIndex(programmes.header, "weight");
+  programmes.data.forEach((r, i) => {
+    const w = (r[wIdx] || "").trim();
+    if (w !== "" && (isNaN(parseFloat(w)) || parseFloat(w) <= 0 || parseFloat(w) > 1)) {
+      warn("line " + (i + 2) + ": weight '" + w + "' should be empty or a number between 0 and 1");
+    }
   });
 
   console.log("\nreferential integrity");

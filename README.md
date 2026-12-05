@@ -234,6 +234,15 @@ Reviews support a small Markdown subset: **bold**, *italic*, ~~strikethrough~~,
 | `notes` | text | Notes on this particular piece | `First time hearing live` |
 | `tag` | text | Optional badge shown next to the work, e.g. `Opera` for opera excerpts | `Opera` |
 | `section` | text | `Encore` (or `Encore 1`, `Encore 2`) for encore pieces; blank for the announced programme | `Encore` |
+| `weight` | number | Statistical weight for the composer/period charts: empty = auto (0.1 for encores and `tag = Opera` excerpts, else 1); a number overrides (0 < weight ≤ 1) | `0.1` |
+
+### Piece weight
+
+`weight` is used only by the **Most-Heard Composers** and **Pieces by Period**
+charts. Leave it empty for the automatic rule: encores and `tag = Opera` excerpts
+count **0.1**, everything else **1**. Enter a number (0 < weight ≤ 1) to override —
+e.g. `0.5` for a half-work or `0.1` for a Lieder excerpt. Rating statistics are
+never weighted: each performance is a complete experience.
 
 ## Rating rubric
 
@@ -320,8 +329,9 @@ Record encores as extra rows with `section = Encore` (or `Encore 1`, `Encore 2`)
 Set `piece_order` to the real performance order — encores keep their actual place
 in the programme, including between halves.
 
-- Encores are **display-only**: they never affect the statistics (pieces heard,
-  composers, periods, ratings, unique works).
+- Encores are shown in the table and also carry a `0.1` weight in the
+  composer/period counts. They never enter rating statistics; `Pieces heard` and
+  `Unique works` stay based on the announced (non-encore) programme.
 - Encore rows carry a dashed `ENCORE` badge and are otherwise listed like any other
   piece (no separate section).
 - The **Encores** checkbox above the table shows/hides them (remembered per browser).

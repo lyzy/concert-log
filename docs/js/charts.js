@@ -78,7 +78,9 @@ window.ConcertCharts = (function () {
   function donut(data) {
     if (!data.length) return noData();
     var size = 220, cx = size / 2, cy = size / 2, rO = 96, rI = 58;
-    var total = data.reduce(function (a, d) { return a + d.value; }, 0) || 1;
+    var rawTotal = data.reduce(function (a, d) { return a + d.value; }, 0);
+    var total = rawTotal || 1;
+    var totalText = Math.round(rawTotal * 10) / 10;
     function polar(r, deg) {
       var a = (deg - 90) * Math.PI / 180;
       return [cx + r * Math.cos(a), cy + r * Math.sin(a)];
@@ -97,7 +99,7 @@ window.ConcertCharts = (function () {
       s.push('<path d="' + arc(rO, rI, angle, end) + '" style="fill:' + PALETTE[i % PALETTE.length] + '" opacity="0.9"><title>' + esc(d.label) + ': ' + d.value + '</title></path>');
       angle = end;
     });
-    s.push('<text class="donut-total" x="' + cx + '" y="' + (cy - 2) + '" text-anchor="middle">' + total + '</text>');
+    s.push('<text class="donut-total" x="' + cx + '" y="' + (cy - 2) + '" text-anchor="middle">' + totalText + '</text>');
     s.push('<text class="donut-caption" x="' + cx + '" y="' + (cy + 18) + '" text-anchor="middle">pieces</text>');
     s.push('</svg>');
     s.push('<div class="legend">');

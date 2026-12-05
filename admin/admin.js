@@ -28,6 +28,7 @@
     { key: "soloists", label: "Soloists" },
     { key: "performers", label: "Performers" },
     { key: "rating", label: "Rating (0–5)" },
+    { key: "weight", label: "Weight (0.1 = excerpt; empty = auto)", placeholder: "1" },
     { key: "tag", label: "Tag (e.g. Opera)" },
     { key: "section", label: "Section", type: "select", options: ["", "encore", "encore 1", "encore 2"] },
     { key: "notes", label: "Notes", wide: true }
@@ -53,7 +54,7 @@
     return {
       composer: "", composer_full: "", work_title: "", opus: "", catalog: "",
       period: "", conductor: "", soloists: "", performers: "", rating: "",
-      tag: "", section: "", notes: ""
+      weight: "", tag: "", section: "", notes: ""
     };
   }
 
