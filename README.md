@@ -241,7 +241,7 @@ Reviews support a small Markdown subset: **bold**, *italic*, ~~strikethrough~~,
 `weight` is used only by the **Most-Heard Composers** and **Pieces by Period**
 charts. Leave it empty for the automatic rule: encores and `tag = Opera` excerpts
 count **0.1**, everything else **1**. Enter a number (0 < weight ≤ 1) to override —
-e.g. `0.5` for a half-work or `0.1` for a Lieder excerpt. Rating statistics are
+e.g. `0.5` for a half-work, or `0.1` for a Lieder excerpt or a single dance/movement from a suite/set. Rating statistics are
 never weighted: each performance is a complete experience.
 
 ## Rating rubric

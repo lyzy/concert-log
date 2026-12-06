@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-05T18:01:34.849Z",
+  "generatedAt": "2026-12-06T15:55:24.380Z",
   "counts": {
-    "events": 22,
-    "programmes": 71,
-    "composers": 39,
-    "works": 69,
+    "events": 23,
+    "programmes": 84,
+    "composers": 47,
+    "works": 82,
     "orchestras": 6,
     "years": 2
   },
   "byType": {
-    "Concert": 19,
+    "Concert": 20,
     "Opera": 2,
     "World": 1
   },
   "dateRange": {
     "from": "2025-05-08",
-    "to": "2026-12-05"
+    "to": "2026-12-06"
   },
   "stats": [
     {
       "label": "Events",
-      "value": 22
+      "value": 23
     },
     {
       "label": "Pieces heard",
-      "value": 71
+      "value": 84
     },
     {
       "label": "Avg rating",
@@ -32,11 +32,11 @@
     },
     {
       "label": "Composers",
-      "value": 39
+      "value": 47
     },
     {
       "label": "Unique works",
-      "value": 69
+      "value": 82
     },
     {
       "label": "Orchestras",
@@ -54,15 +54,15 @@
     "byPeriod": [
       {
         "label": "Romantic",
-        "value": 14.2
+        "value": 17.7
+      },
+      {
+        "label": "20th Century",
+        "value": 14.5
       },
       {
         "label": "Classical",
         "value": 12.2
-      },
-      {
-        "label": "20th Century",
-        "value": 9.2
       },
       {
         "label": "Post-Romantic",
@@ -86,7 +86,7 @@
       {
         "label": "Romantic",
         "value": 4.04,
-        "count": 26
+        "count": 32
       },
       {
         "label": "Contemporary",
@@ -96,7 +96,7 @@
       {
         "label": "20th Century",
         "value": 3.69,
-        "count": 9
+        "count": 16
       },
       {
         "label": "World",
@@ -121,6 +121,10 @@
       {
         "label": "Esa-Pekka Salonen",
         "value": 4.1
+      },
+      {
+        "label": "Fryderyk Chopin",
+        "value": 3.3
       },
       {
         "label": "Wolfgang Amadeus Mozart",
@@ -153,10 +157,6 @@
       {
         "label": "Gustav Mahler",
         "value": 2
-      },
-      {
-        "label": "I Wayan Sudirana",
-        "value": 2
       }
     ],
     "byComposerRating": [
@@ -164,6 +164,11 @@
         "label": "Jacques Offenbach",
         "value": 4.75,
         "count": 2
+      },
+      {
+        "label": "Fryderyk Chopin",
+        "value": 4.5,
+        "count": 4
       },
       {
         "label": "Jean Sibelius",
@@ -214,6 +219,11 @@
         "label": "Esa-Pekka Salonen",
         "value": 3.5,
         "count": 4
+      },
+      {
+        "label": "Johannes Brahms",
+        "value": 3.5,
+        "count": 2
       },
       {
         "label": "Maurice Ravel",
@@ -298,7 +308,7 @@
       },
       {
         "label": "HK City Hall Concert Hall",
-        "value": 2
+        "value": 3
       },
       {
         "label": "HK Cultural Centre Grand Theatre",
@@ -726,6 +736,22 @@
       "notes": "",
       "review": "In sum: better than expectation.\n24: it is said to be the best piano concerto of Mozart. It suggests that this concerto is relatively 'serious' and not easily to get. So do I: not much impressed and was disturbed by the terrible neighboring audience.\n23: Better. The pianist has more sovereignty over the tutti. The play is more like a dialogue, not as the previous 24 that the piano is overwhelmed by tutti. The second movement is rather good and touching.\n\n20: It sounds very 'comfortable'. Tutti finally obeyed to the soloist and followed his rubato. The cadenza and the second movement 'Romance' are very fascinating. Though after revising the version of Uchida with Cleveland Orchestra, I feel like today's performance may not really resemble a canonical Mozart, but romantic, 'Slavic'-style. Anyway, good enough for me. \nEncore is a six-hand Turkish March. I am surprised: so, the volume of a piano can be multiplied by more hands!\nThe overall impression of this small orchestra mainly by HK locals are also good.",
       "venue_display": "Shenzhen Concert Hall"
+    },
+    {
+      "concert_id": "23",
+      "date": "2026-12-06",
+      "venue": "Hong Kong City Hall Concert Hall",
+      "city": "Hong Kong",
+      "orchestra": "",
+      "conductor": "",
+      "soloists": "Jan Lisiecki (piano)",
+      "event_type": "Concert",
+      "ticket_price": "",
+      "currency": "",
+      "companion": "",
+      "notes": "Piano recital; all-dance programme.",
+      "review": "",
+      "venue_display": "HK City Hall Concert Hall"
     }
   ],
   "programmes": [
@@ -2343,30 +2369,334 @@
       "section": "encore",
       "weight": 0.1,
       "encore": true
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "1",
+      "composer": "Martinů",
+      "composer_full": "Bohuslav Martinů",
+      "work_title": "Trois Danses Tchèques",
+      "opus": "",
+      "catalog": "H. 154",
+      "period": "20th Century",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Complete set of three dances.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "2",
+      "composer": "Falla",
+      "composer_full": "Manuel de Falla",
+      "work_title": "La vida breve: Danza Española No. 2",
+      "opus": "",
+      "catalog": "",
+      "period": "20th Century",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Excerpt from the opera La vida breve.",
+      "tag": "",
+      "section": "",
+      "weight": 0.1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "3",
+      "composer": "Falla",
+      "composer_full": "Manuel de Falla",
+      "work_title": "La vida breve: Danza Española No. 1",
+      "opus": "",
+      "catalog": "",
+      "period": "20th Century",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Excerpt from the opera La vida breve.",
+      "tag": "",
+      "section": "",
+      "weight": 0.1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "4",
+      "composer": "Szymanowski",
+      "composer_full": "Karol Szymanowski",
+      "work_title": "Four Polish Dances",
+      "opus": "",
+      "catalog": "M. 60",
+      "period": "20th Century",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Complete set of four dances.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "5",
+      "composer": "Schubert",
+      "composer_full": "Franz Schubert",
+      "work_title": "16 German Dances",
+      "opus": "",
+      "catalog": "D. 783",
+      "period": "Romantic",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Complete set of sixteen dances.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "6",
+      "composer": "Bartók",
+      "composer_full": "Béla Bartók",
+      "work_title": "Romanian Folk Dances",
+      "opus": "",
+      "catalog": "Sz. 56",
+      "period": "20th Century",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Complete set of six dances.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "7",
+      "composer": "Ginastera",
+      "composer_full": "Alberto Ginastera",
+      "work_title": "Danzas Argentinas",
+      "opus": "Op. 2",
+      "catalog": "",
+      "period": "20th Century",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Complete set of three dances.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "8",
+      "composer": "Chopin",
+      "composer_full": "Fryderyk Chopin",
+      "work_title": "Grande Valse Brillante in E-flat",
+      "opus": "Op. 18",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Standalone.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "9",
+      "composer": "Brahms",
+      "composer_full": "Johannes Brahms",
+      "work_title": "Op. 39: Waltz in G-sharp minor",
+      "opus": "Op. 39 No. 3",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "No. 3 of 16 Waltzes, Op. 39.",
+      "tag": "",
+      "section": "",
+      "weight": 0.1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "10",
+      "composer": "Chopin",
+      "composer_full": "Fryderyk Chopin",
+      "work_title": "Op. 34: Waltz in A-flat",
+      "opus": "Op. 34 No. 1",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "No. 1 of 3 Waltzes, Op. 34.",
+      "tag": "",
+      "section": "",
+      "weight": 0.1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "11",
+      "composer": "Chopin",
+      "composer_full": "Fryderyk Chopin",
+      "work_title": "Op. 34: Waltz in A minor",
+      "opus": "Op. 34 No. 2",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "No. 2 of 3 Waltzes, Op. 34.",
+      "tag": "",
+      "section": "",
+      "weight": 0.1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "12",
+      "composer": "Brahms",
+      "composer_full": "Johannes Brahms",
+      "work_title": "Op. 39: Waltz in A-flat",
+      "opus": "Op. 39 No. 15",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "No. 15 of 16 Waltzes, Op. 39.",
+      "tag": "",
+      "section": "",
+      "weight": 0.1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "13",
+      "composer": "Piazzolla",
+      "composer_full": "Astor Piazzolla",
+      "work_title": "Libertango",
+      "opus": "",
+      "catalog": "",
+      "period": "20th Century",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Standalone; arranged for piano by Nikolay Kuznetsov.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "14",
+      "composer": "Albéniz",
+      "composer_full": "Isaac Albéniz",
+      "work_title": "España: Tango",
+      "opus": "Op. 165 No. 2",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "No. 2 from the suite España.",
+      "tag": "",
+      "section": "",
+      "weight": 0.1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "15",
+      "composer": "Falla",
+      "composer_full": "Manuel de Falla",
+      "work_title": "El amor brujo: Ritual Fire Dance",
+      "opus": "",
+      "catalog": "",
+      "period": "20th Century",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Excerpt from the ballet El amor brujo.",
+      "tag": "",
+      "section": "",
+      "weight": 0.1,
+      "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "16",
+      "composer": "Chopin",
+      "composer_full": "Fryderyk Chopin",
+      "work_title": "Polonaise in A-flat",
+      "opus": "Op. 53",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "Standalone.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
     }
   ],
   "views": {
     "all": {
       "counts": {
-        "events": 22,
-        "programmes": 71,
-        "composers": 39,
-        "works": 69,
+        "events": 23,
+        "programmes": 84,
+        "composers": 47,
+        "works": 82,
         "orchestras": 6,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-05"
+        "to": "2026-12-06"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 22
+          "value": 23
         },
         {
           "label": "Pieces heard",
-          "value": 71
+          "value": 84
         },
         {
           "label": "Avg rating",
@@ -2374,11 +2704,11 @@
         },
         {
           "label": "Composers",
-          "value": 39
+          "value": 47
         },
         {
           "label": "Unique works",
-          "value": 69
+          "value": 82
         },
         {
           "label": "Orchestras",
@@ -2396,15 +2726,15 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 14.2
+            "value": 17.7
+          },
+          {
+            "label": "20th Century",
+            "value": 14.5
           },
           {
             "label": "Classical",
             "value": 12.2
-          },
-          {
-            "label": "20th Century",
-            "value": 9.2
           },
           {
             "label": "Post-Romantic",
@@ -2428,7 +2758,7 @@
           {
             "label": "Romantic",
             "value": 4.04,
-            "count": 26
+            "count": 32
           },
           {
             "label": "Contemporary",
@@ -2438,7 +2768,7 @@
           {
             "label": "20th Century",
             "value": 3.69,
-            "count": 9
+            "count": 16
           },
           {
             "label": "World",
@@ -2463,6 +2793,10 @@
           {
             "label": "Esa-Pekka Salonen",
             "value": 4.1
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 3.3
           },
           {
             "label": "Wolfgang Amadeus Mozart",
@@ -2495,10 +2829,6 @@
           {
             "label": "Gustav Mahler",
             "value": 2
-          },
-          {
-            "label": "I Wayan Sudirana",
-            "value": 2
           }
         ],
         "byComposerRating": [
@@ -2506,6 +2836,11 @@
             "label": "Jacques Offenbach",
             "value": 4.75,
             "count": 2
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 4.5,
+            "count": 4
           },
           {
             "label": "Jean Sibelius",
@@ -2556,6 +2891,11 @@
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 3.5,
+            "count": 2
           },
           {
             "label": "Maurice Ravel",
@@ -2640,7 +2980,7 @@
           },
           {
             "label": "HK City Hall Concert Hall",
-            "value": 2
+            "value": 3
           },
           {
             "label": "HK Cultural Centre Grand Theatre",
@@ -2719,25 +3059,25 @@
     },
     "noWorld": {
       "counts": {
-        "events": 21,
-        "programmes": 63,
-        "composers": 34,
-        "works": 61,
+        "events": 22,
+        "programmes": 76,
+        "composers": 42,
+        "works": 74,
         "orchestras": 5,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-05"
+        "to": "2026-12-06"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 21
+          "value": 22
         },
         {
           "label": "Pieces heard",
-          "value": 63
+          "value": 76
         },
         {
           "label": "Avg rating",
@@ -2745,11 +3085,11 @@
         },
         {
           "label": "Composers",
-          "value": 34
+          "value": 42
         },
         {
           "label": "Unique works",
-          "value": 61
+          "value": 74
         },
         {
           "label": "Orchestras",
@@ -2767,15 +3107,15 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 14.2
+            "value": 17.7
+          },
+          {
+            "label": "20th Century",
+            "value": 14.5
           },
           {
             "label": "Classical",
             "value": 12.2
-          },
-          {
-            "label": "20th Century",
-            "value": 9.2
           },
           {
             "label": "Post-Romantic",
@@ -2795,7 +3135,7 @@
           {
             "label": "Romantic",
             "value": 4.04,
-            "count": 26
+            "count": 32
           },
           {
             "label": "Contemporary",
@@ -2805,7 +3145,7 @@
           {
             "label": "20th Century",
             "value": 3.69,
-            "count": 9
+            "count": 16
           },
           {
             "label": "Classical",
@@ -2825,6 +3165,10 @@
           {
             "label": "Esa-Pekka Salonen",
             "value": 4.1
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 3.3
           },
           {
             "label": "Wolfgang Amadeus Mozart",
@@ -2855,12 +3199,8 @@
             "value": 2
           },
           {
-            "label": "Fryderyk Chopin",
-            "value": 1.1
-          },
-          {
             "label": "Johannes Brahms",
-            "value": 1.1
+            "value": 1.3
           }
         ],
         "byComposerRating": [
@@ -2868,6 +3208,11 @@
             "label": "Jacques Offenbach",
             "value": 4.75,
             "count": 2
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 4.5,
+            "count": 4
           },
           {
             "label": "Jean Sibelius",
@@ -2913,6 +3258,11 @@
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 3.5,
+            "count": 2
           },
           {
             "label": "Maurice Ravel",
@@ -2992,7 +3342,7 @@
           },
           {
             "label": "HK City Hall Concert Hall",
-            "value": 2
+            "value": 3
           },
           {
             "label": "HK Cultural Centre Grand Theatre",
@@ -3067,25 +3417,25 @@
     },
     "noOpera": {
       "counts": {
-        "events": 19,
-        "programmes": 54,
-        "composers": 27,
-        "works": 52,
+        "events": 20,
+        "programmes": 67,
+        "composers": 35,
+        "works": 65,
         "orchestras": 6,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-05"
+        "to": "2026-12-06"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 19
+          "value": 20
         },
         {
           "label": "Pieces heard",
-          "value": 54
+          "value": 67
         },
         {
           "label": "Avg rating",
@@ -3093,11 +3443,11 @@
         },
         {
           "label": "Composers",
-          "value": 27
+          "value": 35
         },
         {
           "label": "Unique works",
-          "value": 52
+          "value": 65
         },
         {
           "label": "Orchestras",
@@ -3114,16 +3464,16 @@
       "charts": {
         "byPeriod": [
           {
-            "label": "Classical",
-            "value": 12.2
-          },
-          {
             "label": "Romantic",
-            "value": 11.6
+            "value": 15.1
           },
           {
             "label": "20th Century",
-            "value": 9.2
+            "value": 14.5
+          },
+          {
+            "label": "Classical",
+            "value": 12.2
           },
           {
             "label": "World",
@@ -3147,7 +3497,7 @@
           {
             "label": "Romantic",
             "value": 3.8,
-            "count": 11
+            "count": 17
           },
           {
             "label": "Contemporary",
@@ -3157,7 +3507,7 @@
           {
             "label": "20th Century",
             "value": 3.69,
-            "count": 9
+            "count": 16
           },
           {
             "label": "World",
@@ -3182,6 +3532,10 @@
           {
             "label": "Esa-Pekka Salonen",
             "value": 4.1
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 3.3
           },
           {
             "label": "Wolfgang Amadeus Mozart",
@@ -3214,13 +3568,14 @@
           {
             "label": "Gustav Mahler",
             "value": 2
-          },
-          {
-            "label": "I Wayan Sudirana",
-            "value": 2
           }
         ],
         "byComposerRating": [
+          {
+            "label": "Fryderyk Chopin",
+            "value": 4.5,
+            "count": 4
+          },
           {
             "label": "Jean Sibelius",
             "value": 4.5,
@@ -3255,6 +3610,11 @@
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 3.5,
+            "count": 2
           },
           {
             "label": "Maurice Ravel",
@@ -3339,7 +3699,7 @@
           },
           {
             "label": "HK City Hall Concert Hall",
-            "value": 2
+            "value": 3
           },
           {
             "label": "Shenzhen Concert Hall",
@@ -3414,25 +3774,25 @@
     },
     "none": {
       "counts": {
-        "events": 18,
-        "programmes": 46,
-        "composers": 22,
-        "works": 44,
+        "events": 19,
+        "programmes": 59,
+        "composers": 30,
+        "works": 57,
         "orchestras": 5,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-05"
+        "to": "2026-12-06"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 18
+          "value": 19
         },
         {
           "label": "Pieces heard",
-          "value": 46
+          "value": 59
         },
         {
           "label": "Avg rating",
@@ -3440,11 +3800,11 @@
         },
         {
           "label": "Composers",
-          "value": 22
+          "value": 30
         },
         {
           "label": "Unique works",
-          "value": 44
+          "value": 57
         },
         {
           "label": "Orchestras",
@@ -3461,16 +3821,16 @@
       "charts": {
         "byPeriod": [
           {
-            "label": "Classical",
-            "value": 12.2
-          },
-          {
             "label": "Romantic",
-            "value": 11.6
+            "value": 15.1
           },
           {
             "label": "20th Century",
-            "value": 9.2
+            "value": 14.5
+          },
+          {
+            "label": "Classical",
+            "value": 12.2
           },
           {
             "label": "Contemporary",
@@ -3490,7 +3850,7 @@
           {
             "label": "Romantic",
             "value": 3.8,
-            "count": 11
+            "count": 17
           },
           {
             "label": "Contemporary",
@@ -3500,7 +3860,7 @@
           {
             "label": "20th Century",
             "value": 3.69,
-            "count": 9
+            "count": 16
           },
           {
             "label": "Classical",
@@ -3520,6 +3880,10 @@
           {
             "label": "Esa-Pekka Salonen",
             "value": 4.1
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 3.3
           },
           {
             "label": "Wolfgang Amadeus Mozart",
@@ -3550,15 +3914,16 @@
             "value": 2
           },
           {
-            "label": "Fryderyk Chopin",
-            "value": 1.1
-          },
-          {
             "label": "Johannes Brahms",
-            "value": 1.1
+            "value": 1.3
           }
         ],
         "byComposerRating": [
+          {
+            "label": "Fryderyk Chopin",
+            "value": 4.5,
+            "count": 4
+          },
           {
             "label": "Jean Sibelius",
             "value": 4.5,
@@ -3588,6 +3953,11 @@
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 3.5,
+            "count": 2
           },
           {
             "label": "Maurice Ravel",
@@ -3667,7 +4037,7 @@
           },
           {
             "label": "HK City Hall Concert Hall",
-            "value": 2
+            "value": 3
           },
           {
             "label": "Shenzhen Concert Hall",
