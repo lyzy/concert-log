@@ -30,6 +30,7 @@ window.ConcertDataI18n = {
       "I Wayan Gandera": "艾·瓦亚恩·甘德拉",
       "I Wayan Sudirana": "艾·瓦亚恩·苏蒂拉那",
       "I Wayan Sudirana & HANDS Percussion": "艾·瓦亚恩·苏蒂拉那与手集团",
+      "Ignacy Jan Paderewski": "伊格纳奇·扬·帕德雷夫斯基",
       "Igor Stravinsky": "伊戈尔·斯特拉文斯基",
       "Isaac Albéniz": "伊萨克·阿尔贝尼斯",
       "Jacques Offenbach": "雅克·奥芬巴赫",
@@ -58,6 +59,7 @@ window.ConcertDataI18n = {
       "Zamzuriah Zahari": "珊·苏丽亚"
     },
     works: {
+      "6 Humoresques de concert, Op. 14: I. Minuet in G": "《六首音乐会幽默曲》Op. 14：第一首 G大调小步舞曲",
       "13 Preludes: V. Prelude in G, Moderato": "《13首前奏曲》第五首：G大调前奏曲，中板",
       "16 German Dances": "十六首德国舞曲",
       "21 Hungarian Dance: No. 1 in G minor": "《匈牙利舞曲》第一号，G小调",
@@ -153,6 +155,7 @@ window.ConcertDataI18n = {
       "Variations on a Theme by Haydn": "《海顿主题变奏曲》",
       "Violin Concerto": "小提琴协奏曲",
       "Violin Concerto in E minor": "E小调小提琴协奏曲",
+      "Waltz in D-flat, 'Minute Waltz'": "降D大调圆舞曲《一分钟圆舞曲》",
       "Waltz of the Rolling Giants": "《巨浪圆舞曲》",
       "Werther: Pourquoi me réveiller?": "《维特》：为何唤醒我？"
     },

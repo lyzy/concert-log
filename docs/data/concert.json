@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:58:12.889Z",
+  "generatedAt": "2026-12-07T10:09:18.554Z",
   "counts": {
     "events": 23,
     "programmes": 84,
@@ -54,7 +54,7 @@
     "byPeriod": [
       {
         "label": "Romantic",
-        "value": 17.7
+        "value": 17.9
       },
       {
         "label": "20th Century",
@@ -124,7 +124,7 @@
       },
       {
         "label": "Fryderyk Chopin",
-        "value": 3.3
+        "value": 3.4
       },
       {
         "label": "Wolfgang Amadeus Mozart",
@@ -2678,16 +2678,16 @@
       "concert_id": "23",
       "piece_order": "17",
       "composer": "Paderewski",
-      "composer_full": "",
+      "composer_full": "Ignacy Jan Paderewski",
       "work_title": "6 Humoresques de concert, Op. 14: I. Minuet in G",
-      "opus": "Op. 14/1",
+      "opus": "Op. 14 No. 1",
       "catalog": "",
-      "period": "",
+      "period": "Romantic",
       "conductor": "",
-      "soloists": "Jan Lisiecki",
+      "soloists": "Jan Lisiecki (piano)",
       "performers": "",
       "rating": null,
-      "notes": "",
+      "notes": "Encore 1.",
       "tag": "",
       "section": "encore 1",
       "weight": 0.1,
@@ -2697,16 +2697,16 @@
       "concert_id": "23",
       "piece_order": "18",
       "composer": "Chopin",
-      "composer_full": "",
+      "composer_full": "Fryderyk Chopin",
       "work_title": "Waltz in D-flat, 'Minute Waltz'",
-      "opus": "Op. 64/1",
+      "opus": "Op. 64 No. 1",
       "catalog": "",
-      "period": "",
+      "period": "Romantic",
       "conductor": "",
-      "soloists": "Jan Lisiecki",
+      "soloists": "Jan Lisiecki (piano)",
       "performers": "",
       "rating": null,
-      "notes": "",
+      "notes": "Encore 2.",
       "tag": "",
       "section": "encore 2",
       "weight": 0.1,
@@ -2764,7 +2764,7 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 17.7
+            "value": 17.9
           },
           {
             "label": "20th Century",
@@ -2834,7 +2834,7 @@
           },
           {
             "label": "Fryderyk Chopin",
-            "value": 3.3
+            "value": 3.4
           },
           {
             "label": "Wolfgang Amadeus Mozart",
@@ -3145,7 +3145,7 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 17.7
+            "value": 17.9
           },
           {
             "label": "20th Century",
@@ -3206,7 +3206,7 @@
           },
           {
             "label": "Fryderyk Chopin",
-            "value": 3.3
+            "value": 3.4
           },
           {
             "label": "Wolfgang Amadeus Mozart",
@@ -3503,7 +3503,7 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 15.1
+            "value": 15.3
           },
           {
             "label": "20th Century",
@@ -3573,7 +3573,7 @@
           },
           {
             "label": "Fryderyk Chopin",
-            "value": 3.3
+            "value": 3.4
           },
           {
             "label": "Wolfgang Amadeus Mozart",
@@ -3860,7 +3860,7 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 15.1
+            "value": 15.3
           },
           {
             "label": "20th Century",
@@ -3921,7 +3921,7 @@
           },
           {
             "label": "Fryderyk Chopin",
-            "value": 3.3
+            "value": 3.4
           },
           {
             "label": "Wolfgang Amadeus Mozart",
