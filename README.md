@@ -244,6 +244,43 @@ count **0.1**, everything else **1**. Enter a number (0 < weight ≤ 1) to overr
 e.g. `0.5` for a half-work, or `0.1` for a Lieder excerpt or a single dance/movement from a suite/set. Rating statistics are
 never weighted: each performance is a complete experience.
 
+### Period conventions
+
+`period` is a **pragmatic, style-first** classification, not a single
+"official" chronology. The standard music-history periods are Medieval,
+Renaissance, Baroque, Classical, Romantic, and 20th-century/Modern, with
+Contemporary usually beginning around 1945; **Post-Romantic / Late Romantic is
+a transitional sub-period (c. 1880–1920)**, not a peer of the 20th century.
+This log is centred on the 18th–21st centuries and uses these categories:
+
+| Period | Used for | Approx. dates |
+|--------|----------|---------------|
+| `Classical` | Haydn, Mozart, early Beethoven | c. 1750–1820 |
+| `Romantic` | 19th-century tonal and expressive works | c. 1800–1910 |
+| `Post-Romantic` | late-Romantic / transitional works (Mahler, R. Strauss, Sibelius, Puccini) | c. 1880–1920 |
+| `20th Century` | modernist, neoclassical or nationalist works (Stravinsky, Bartók, Shostakovich, Ravel, Falla) | c. 1890/1900–2000 |
+| `Contemporary` | post-1945 / living composers | c. 1945–present |
+| `World` | non-Western or traditional genres — a genre, not a historical period | — |
+
+The boundary is **stylistic, not a hard date**: a work composed in the 20th
+century can still be `Post-Romantic` if its language is late-Romantic (Mahler 8,
+1906; Sibelius 5, 1919), while *The Rite of Spring* (1913) is `20th Century`.
+When in doubt, classify by how the music behaves, not by the composer's birth
+year. `World` rows also use `period = World` because the field doubles as the
+event-genre marker for non-classical programmes, not because "World" is a
+chronological era.
+
+The conventional scheme is summarised by [Britannica, "Western
+music"](https://www.britannica.com/art/Western-music) and [Britannica,
+"Classical music"](https://www.britannica.com/art/classical-music), and by
+[Wikipedia, "Romantic music"](https://en.wikipedia.org/wiki/Romantic_music)
+(whose period infobox places **Post-romanticism** as the transition to
+Modernism and dates Modernism from c. 1890 and Contemporary from c. 1945; see
+also [Wikipedia, "Post-romanticism"](https://en.wikipedia.org/wiki/Post-romanticism)).
+For the academic standard, see [Grove Music Online](https://www.oxfordmusiconline.com),
+Richard Taruskin's *The Oxford History of Western Music*, and
+Grout/Palisca's *A History of Western Music*.
+
 ## Rating rubric
 
 Ratings are **per piece**, on a **0–5** scale (0.5 steps are enough; `0` = unacceptable).

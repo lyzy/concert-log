@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:55:24.380Z",
+  "generatedAt": "2026-12-07T09:36:26.748Z",
   "counts": {
     "events": 23,
     "programmes": 84,
@@ -2673,6 +2673,44 @@
       "section": "",
       "weight": 1,
       "encore": false
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "17",
+      "composer": "Paderewski",
+      "composer_full": "",
+      "work_title": "6 Humoresques de concert, Op. 14: I. Minuet in G",
+      "opus": "Op. 14/1",
+      "catalog": "",
+      "period": "",
+      "conductor": "",
+      "soloists": "Jan Lisiecki",
+      "performers": "",
+      "rating": null,
+      "notes": "",
+      "tag": "",
+      "section": "encore 1",
+      "weight": 0.1,
+      "encore": true
+    },
+    {
+      "concert_id": "23",
+      "piece_order": "18",
+      "composer": "Chopin",
+      "composer_full": "",
+      "work_title": "Waltz in D-flat, 'Minute Waltz'",
+      "opus": "Op. 64/1",
+      "catalog": "",
+      "period": "",
+      "conductor": "",
+      "soloists": "Jan Lisiecki",
+      "performers": "",
+      "rating": null,
+      "notes": "",
+      "tag": "",
+      "section": "encore 2",
+      "weight": 0.1,
+      "encore": true
     }
   ],
   "views": {
