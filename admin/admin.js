@@ -86,7 +86,7 @@
         var active = c.concert_id === state.id ? ' class="active"' : "";
         var bits = [c.date, c.orchestra || c.venue].filter(Boolean).join(" \u00b7 ");
         return "<li" + active + ' data-id="' + esc(c.concert_id) + '">' +
-          "<b>" + esc(c.conductor || c.orchestra || "\u2014") + "</b>" +
+          "<b>" + esc(c.conductor || c.soloists || c.orchestra || "\u2014") + "</b>" +
           '<span class="meta">' + esc(bits) + "</span></li>";
       }).join("");
   }
