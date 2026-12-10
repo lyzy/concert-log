@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:09:18.554Z",
+  "generatedAt": "2026-12-10T14:42:31.228Z",
   "counts": {
     "events": 23,
     "programmes": 84,
@@ -48,7 +48,7 @@
     }
   ],
   "ratings": {
-    "avg": 3.782608695652174
+    "avg": 3.776470588235294
   },
   "charts": {
     "byPeriod": [
@@ -85,7 +85,7 @@
       },
       {
         "label": "Romantic",
-        "value": 4.04,
+        "value": 4.05,
         "count": 32
       },
       {
@@ -95,7 +95,7 @@
       },
       {
         "label": "20th Century",
-        "value": 3.69,
+        "value": 3.57,
         "count": 16
       },
       {
@@ -166,11 +166,6 @@
         "count": 2
       },
       {
-        "label": "Fryderyk Chopin",
-        "value": 4.5,
-        "count": 4
-      },
-      {
         "label": "Jean Sibelius",
         "value": 4.5,
         "count": 2
@@ -184,6 +179,11 @@
         "label": "Gaetano Donizetti",
         "value": 4.33,
         "count": 3
+      },
+      {
+        "label": "Fryderyk Chopin",
+        "value": 4.25,
+        "count": 4
       },
       {
         "label": "Giuseppe Verdi",
@@ -206,6 +206,11 @@
         "count": 2
       },
       {
+        "label": "Manuel de Falla",
+        "value": 4,
+        "count": 2
+      },
+      {
         "label": "Gioachino Rossini",
         "value": 3.75,
         "count": 2
@@ -216,14 +221,14 @@
         "count": 2
       },
       {
+        "label": "Johannes Brahms",
+        "value": 3.75,
+        "count": 2
+      },
+      {
         "label": "Esa-Pekka Salonen",
         "value": 3.5,
         "count": 4
-      },
-      {
-        "label": "Johannes Brahms",
-        "value": 3.5,
-        "count": 2
       },
       {
         "label": "Maurice Ravel",
@@ -330,23 +335,23 @@
       },
       {
         "label": "2.5",
-        "value": 4
+        "value": 6
       },
       {
         "label": "3",
-        "value": 11
+        "value": 12
       },
       {
         "label": "3.5",
-        "value": 16
+        "value": 18
       },
       {
         "label": "4",
-        "value": 21
+        "value": 30
       },
       {
         "label": "4.5",
-        "value": 8
+        "value": 10
       },
       {
         "label": "5",
@@ -750,7 +755,7 @@
       "currency": "",
       "companion": "",
       "notes": "Piano recital; all-dance programme.",
-      "review": "",
+      "review": "My first-time recital (and there will be more next year!).\n\nGenerally, the Eastern Europe works are difficult to understand (except Chopin). Both the shocking strength of the pianist and the wild, rough melody are not comfortable, but still interesting. For the first half, the Schubert's 16 dances are so enjoyable and cute compared with Szymanowski and Bartók. Though I am happy to experience all the 'novel music' to me. Ginastera may be the most balanced one between 'folk', 'wild' dance and 'enjoyable', 'sweet' dance music among them.\n\nThe second half make me know how great Chopin is. I heard many familiar melodies; as they flowed as a well-balanced tea drink: neither too sweet nor too astringent, suitable for most people. The rubato in the familiar melodies is also more acceptable. Moreover, Falla is good; I hardly heard Spanish classicals, but his work clearly tells me it is unique and makes me want to watch his whole opera.\n\nIn short, it is an interesting enough piano recital (as I worried that I may feel boring). Lisiecki's touching keys is so strong and I cannot hear such comparison (chiaroscuro) in recording. Maybe his performance is really extreme, or it is the difference between scene and recording. Let me check next month (for Lang Lang!).",
       "venue_display": "HK City Hall Concert Hall"
     }
   ],
@@ -2382,7 +2387,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 2.5,
       "notes": "Complete set of three dances.",
       "tag": "",
       "section": "",
@@ -2401,7 +2406,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 3.5,
       "notes": "Excerpt from the opera La vida breve.",
       "tag": "",
       "section": "",
@@ -2420,7 +2425,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 3.5,
       "notes": "Excerpt from the opera La vida breve.",
       "tag": "",
       "section": "",
@@ -2439,7 +2444,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 2.5,
       "notes": "Complete set of four dances.",
       "tag": "",
       "section": "",
@@ -2458,7 +2463,7 @@
       "conductor": "",
       "soloists": "",
       "performers": "",
-      "rating": null,
+      "rating": 4,
       "notes": "Complete set of sixteen dances.",
       "tag": "",
       "section": "",
@@ -2477,7 +2482,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 3,
       "notes": "Complete set of six dances.",
       "tag": "",
       "section": "",
@@ -2496,7 +2501,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 4,
       "notes": "Complete set of three dances.",
       "tag": "",
       "section": "",
@@ -2515,7 +2520,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 4,
       "notes": "Standalone.",
       "tag": "",
       "section": "",
@@ -2534,7 +2539,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 4,
       "notes": "No. 3 of 16 Waltzes, Op. 39.",
       "tag": "",
       "section": "",
@@ -2553,7 +2558,7 @@
       "conductor": "",
       "soloists": "",
       "performers": "",
-      "rating": null,
+      "rating": 4,
       "notes": "No. 1 of 3 Waltzes, Op. 34.",
       "tag": "",
       "section": "",
@@ -2572,7 +2577,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 4,
       "notes": "No. 2 of 3 Waltzes, Op. 34.",
       "tag": "",
       "section": "",
@@ -2591,7 +2596,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 4,
       "notes": "No. 15 of 16 Waltzes, Op. 39.",
       "tag": "",
       "section": "",
@@ -2610,7 +2615,7 @@
       "conductor": "",
       "soloists": "",
       "performers": "",
-      "rating": null,
+      "rating": 4,
       "notes": "Standalone; arranged for piano by Nikolay Kuznetsov.",
       "tag": "",
       "section": "",
@@ -2629,7 +2634,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 4,
       "notes": "No. 2 from the suite España.",
       "tag": "",
       "section": "",
@@ -2648,7 +2653,7 @@
       "conductor": "",
       "soloists": "Jan Lisiecki (piano)",
       "performers": "",
-      "rating": null,
+      "rating": 4.5,
       "notes": "Excerpt from the ballet El amor brujo.",
       "tag": "",
       "section": "",
@@ -2667,7 +2672,7 @@
       "conductor": "",
       "soloists": "",
       "performers": "",
-      "rating": null,
+      "rating": 4.5,
       "notes": "Standalone.",
       "tag": "",
       "section": "",
@@ -2758,7 +2763,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.782608695652174
+        "avg": 3.776470588235294
       },
       "charts": {
         "byPeriod": [
@@ -2795,7 +2800,7 @@
           },
           {
             "label": "Romantic",
-            "value": 4.04,
+            "value": 4.05,
             "count": 32
           },
           {
@@ -2805,7 +2810,7 @@
           },
           {
             "label": "20th Century",
-            "value": 3.69,
+            "value": 3.57,
             "count": 16
           },
           {
@@ -2876,11 +2881,6 @@
             "count": 2
           },
           {
-            "label": "Fryderyk Chopin",
-            "value": 4.5,
-            "count": 4
-          },
-          {
             "label": "Jean Sibelius",
             "value": 4.5,
             "count": 2
@@ -2894,6 +2894,11 @@
             "label": "Gaetano Donizetti",
             "value": 4.33,
             "count": 3
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 4.25,
+            "count": 4
           },
           {
             "label": "Giuseppe Verdi",
@@ -2916,6 +2921,11 @@
             "count": 2
           },
           {
+            "label": "Manuel de Falla",
+            "value": 4,
+            "count": 2
+          },
+          {
             "label": "Gioachino Rossini",
             "value": 3.75,
             "count": 2
@@ -2926,14 +2936,14 @@
             "count": 2
           },
           {
+            "label": "Johannes Brahms",
+            "value": 3.75,
+            "count": 2
+          },
+          {
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
-          },
-          {
-            "label": "Johannes Brahms",
-            "value": 3.5,
-            "count": 2
           },
           {
             "label": "Maurice Ravel",
@@ -3040,23 +3050,23 @@
           },
           {
             "label": "2.5",
-            "value": 4
+            "value": 6
           },
           {
             "label": "3",
-            "value": 11
+            "value": 12
           },
           {
             "label": "3.5",
-            "value": 16
+            "value": 18
           },
           {
             "label": "4",
-            "value": 21
+            "value": 30
           },
           {
             "label": "4.5",
-            "value": 8
+            "value": 10
           },
           {
             "label": "5",
@@ -3139,7 +3149,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.8114754098360657
+        "avg": 3.7987012987012987
       },
       "charts": {
         "byPeriod": [
@@ -3172,7 +3182,7 @@
           },
           {
             "label": "Romantic",
-            "value": 4.04,
+            "value": 4.05,
             "count": 32
           },
           {
@@ -3182,7 +3192,7 @@
           },
           {
             "label": "20th Century",
-            "value": 3.69,
+            "value": 3.57,
             "count": 16
           },
           {
@@ -3248,11 +3258,6 @@
             "count": 2
           },
           {
-            "label": "Fryderyk Chopin",
-            "value": 4.5,
-            "count": 4
-          },
-          {
             "label": "Jean Sibelius",
             "value": 4.5,
             "count": 2
@@ -3266,6 +3271,11 @@
             "label": "Gaetano Donizetti",
             "value": 4.33,
             "count": 3
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 4.25,
+            "count": 4
           },
           {
             "label": "Giuseppe Verdi",
@@ -3288,7 +3298,17 @@
             "count": 2
           },
           {
+            "label": "Manuel de Falla",
+            "value": 4,
+            "count": 2
+          },
+          {
             "label": "Gioachino Rossini",
+            "value": 3.75,
+            "count": 2
+          },
+          {
+            "label": "Johannes Brahms",
             "value": 3.75,
             "count": 2
           },
@@ -3296,11 +3316,6 @@
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
-          },
-          {
-            "label": "Johannes Brahms",
-            "value": 3.5,
-            "count": 2
           },
           {
             "label": "Maurice Ravel",
@@ -3398,23 +3413,23 @@
           },
           {
             "label": "2.5",
-            "value": 4
+            "value": 6
           },
           {
             "label": "3",
-            "value": 8
+            "value": 9
           },
           {
             "label": "3.5",
-            "value": 14
+            "value": 16
           },
           {
             "label": "4",
-            "value": 19
+            "value": 28
           },
           {
             "label": "4.5",
-            "value": 7
+            "value": 9
           },
           {
             "label": "5",
@@ -3477,7 +3492,7 @@
         },
         {
           "label": "Avg rating",
-          "value": "3.6"
+          "value": "3.7"
         },
         {
           "label": "Composers",
@@ -3497,7 +3512,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.65
+        "avg": 3.6742424242424243
       },
       "charts": {
         "byPeriod": [
@@ -3534,7 +3549,7 @@
           },
           {
             "label": "Romantic",
-            "value": 3.8,
+            "value": 3.91,
             "count": 17
           },
           {
@@ -3544,7 +3559,7 @@
           },
           {
             "label": "20th Century",
-            "value": 3.69,
+            "value": 3.57,
             "count": 16
           },
           {
@@ -3610,11 +3625,6 @@
         ],
         "byComposerRating": [
           {
-            "label": "Fryderyk Chopin",
-            "value": 4.5,
-            "count": 4
-          },
-          {
             "label": "Jean Sibelius",
             "value": 4.5,
             "count": 2
@@ -3623,6 +3633,11 @@
             "label": "Richard Strauss",
             "value": 4.5,
             "count": 3
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 4.25,
+            "count": 4
           },
           {
             "label": "Dmitri Shostakovich",
@@ -3640,7 +3655,17 @@
             "count": 2
           },
           {
+            "label": "Manuel de Falla",
+            "value": 4,
+            "count": 2
+          },
+          {
             "label": "I Wayan Sudirana",
+            "value": 3.75,
+            "count": 2
+          },
+          {
+            "label": "Johannes Brahms",
             "value": 3.75,
             "count": 2
           },
@@ -3648,11 +3673,6 @@
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
-          },
-          {
-            "label": "Johannes Brahms",
-            "value": 3.5,
-            "count": 2
           },
           {
             "label": "Maurice Ravel",
@@ -3755,23 +3775,23 @@
           },
           {
             "label": "2.5",
-            "value": 4
+            "value": 6
           },
           {
             "label": "3",
-            "value": 10
+            "value": 11
           },
           {
             "label": "3.5",
-            "value": 12
-          },
-          {
-            "label": "4",
             "value": 14
           },
           {
+            "label": "4",
+            "value": 23
+          },
+          {
             "label": "4.5",
-            "value": 5
+            "value": 7
           },
           {
             "label": "5",
@@ -3854,7 +3874,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.6666666666666665
+        "avg": 3.689655172413793
       },
       "charts": {
         "byPeriod": [
@@ -3887,7 +3907,7 @@
           },
           {
             "label": "Romantic",
-            "value": 3.8,
+            "value": 3.91,
             "count": 17
           },
           {
@@ -3897,7 +3917,7 @@
           },
           {
             "label": "20th Century",
-            "value": 3.69,
+            "value": 3.57,
             "count": 16
           },
           {
@@ -3958,11 +3978,6 @@
         ],
         "byComposerRating": [
           {
-            "label": "Fryderyk Chopin",
-            "value": 4.5,
-            "count": 4
-          },
-          {
             "label": "Jean Sibelius",
             "value": 4.5,
             "count": 2
@@ -3971,6 +3986,11 @@
             "label": "Richard Strauss",
             "value": 4.5,
             "count": 3
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 4.25,
+            "count": 4
           },
           {
             "label": "Dmitri Shostakovich",
@@ -3988,14 +4008,19 @@
             "count": 2
           },
           {
-            "label": "Esa-Pekka Salonen",
-            "value": 3.5,
-            "count": 4
+            "label": "Manuel de Falla",
+            "value": 4,
+            "count": 2
           },
           {
             "label": "Johannes Brahms",
-            "value": 3.5,
+            "value": 3.75,
             "count": 2
+          },
+          {
+            "label": "Esa-Pekka Salonen",
+            "value": 3.5,
+            "count": 4
           },
           {
             "label": "Maurice Ravel",
@@ -4089,23 +4114,23 @@
           },
           {
             "label": "2.5",
-            "value": 4
+            "value": 6
           },
           {
             "label": "3",
-            "value": 7
+            "value": 8
           },
           {
             "label": "3.5",
-            "value": 10
-          },
-          {
-            "label": "4",
             "value": 12
           },
           {
+            "label": "4",
+            "value": 21
+          },
+          {
             "label": "4.5",
-            "value": 4
+            "value": 6
           },
           {
             "label": "5",
