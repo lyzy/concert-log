@@ -20,10 +20,10 @@
 6,2,Beethoven,Ludwig van Beethoven,"Piano Concerto No. 5 ""Emperor""",Op. 73,,Classical,Francois-Frederic Guy,Francois-Frederic Guy (piano),,3.5,,,,
 7,1,Salonen,Esa-Pekka Salonen,Pollux,,,Contemporary,Tarmo Peltokoski,,,3,Composed for LA Philharmonic centennial.,,,
 7,2,Vaughan Williams,Ralph Vaughan Williams,A Sea Symphony,,,20th Century,Tarmo Peltokoski,"Chen Reiss (soprano), Andre Schuen (bass-baritone)","Hong Kong Philharmonic Chorus, Hong Kong Young Philharmonic Chorus",3.5,Symphony with chorus.,,,
-8,1,Mussorgsky,Modest Mussorgsky,Dawn on the Moscow River,,,Romantic,Yu Long,,,4,From Khovanshchina Prelude.,,,
-8,2,Rachmaninoff,Sergei Rachmaninoff,Piano Concerto No. 2,Op. 18,,Romantic,Yu Long,Behzod Abduraimov (piano),,2.5,,,,
-8,3,Rachmaninoff,Sergei Rachmaninoff,"13 Preludes: V. Prelude in G, Moderato",Op. 32,,Romantic,,Behzod Abduraimov (piano),,,,,encore,
-8,4,Rimsky-Korsakov,Nikolai Rimsky-Korsakov,Scheherazade,Op. 35,,Romantic,Yu Long,,,4,Symphonic suite.,,,
+8,1,Mussorgsky,Modest Mussorgsky,Dawn on the Moscow River,,,Romantic,Long Yu,,,4,From Khovanshchina Prelude.,,,1
+8,2,Rachmaninoff,Sergei Rachmaninoff,Piano Concerto No. 2,Op. 18,,Romantic,Long Yu,Behzod Abduraimov (piano),,2.5,,,,1
+8,3,Rachmaninoff,Sergei Rachmaninoff,"13 Preludes: V. Prelude in G, Moderato",Op. 32,,Romantic,,Behzod Abduraimov (piano),,,,,encore,0.1
+8,4,Rimsky-Korsakov,Nikolai Rimsky-Korsakov,Scheherazade,Op. 35,,Romantic,Long Yu,,,4,Symphonic suite.,,,1
 9,1,Salonen,Esa-Pekka Salonen,Castor,,,Contemporary,Tarmo Peltokoski,,,3,Composed for Bicentennial of the LA Philharmonic.,,,
 9,2,Grieg,Edvard Grieg,Piano Concerto,Op. 16,,Romantic,Tarmo Peltokoski,Lang Lang (piano),,4,,,,
 9,3,Brahms,Johannes Brahms,21 Hungarian Dance: No. 1 in G minor,,,Romantic,,"Lang Lang, Tarmo Peltokoski (piano)",,,,,encore,

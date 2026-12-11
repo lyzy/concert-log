@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:14:43.204Z",
+  "generatedAt": "2026-12-11T19:23:14.425Z",
   "counts": {
     "events": 24,
     "programmes": 85,
@@ -270,6 +270,10 @@
         "value": 2
       },
       {
+        "label": "Long Yu",
+        "value": 2
+      },
+      {
         "label": "Robert Kružík",
         "value": 2
       },
@@ -295,10 +299,6 @@
       },
       {
         "label": "Lio Kuokman",
-        "value": 1
-      },
-      {
-        "label": "Long Yu",
         "value": 1
       },
       {
@@ -380,7 +380,7 @@
       "performances": [
         {
           "date": "2025-09-27",
-          "conductor": "Yu Long"
+          "conductor": "Long Yu"
         },
         {
           "date": "2026-06-03",
@@ -508,7 +508,7 @@
       "venue": "Hong Kong Cultural Centre Concert Hall",
       "city": "Hong Kong",
       "orchestra": "Hong Kong Philharmonic Orchestra",
-      "conductor": "Yu Long",
+      "conductor": "Long Yu",
       "soloists": "Behzod Abduraimov (piano)",
       "event_type": "Concert",
       "ticket_price": "",
@@ -1184,7 +1184,7 @@
       "opus": "",
       "catalog": "",
       "period": "Romantic",
-      "conductor": "Yu Long",
+      "conductor": "Long Yu",
       "soloists": "",
       "performers": "",
       "rating": 4,
@@ -1203,7 +1203,7 @@
       "opus": "Op. 18",
       "catalog": "",
       "period": "Romantic",
-      "conductor": "Yu Long",
+      "conductor": "Long Yu",
       "soloists": "Behzod Abduraimov (piano)",
       "performers": "",
       "rating": 2.5,
@@ -1241,7 +1241,7 @@
       "opus": "Op. 35",
       "catalog": "",
       "period": "Romantic",
-      "conductor": "Yu Long",
+      "conductor": "Long Yu",
       "soloists": "",
       "performers": "",
       "rating": 4,
@@ -3020,6 +3020,10 @@
             "value": 2
           },
           {
+            "label": "Long Yu",
+            "value": 2
+          },
+          {
             "label": "Robert Kružík",
             "value": 2
           },
@@ -3045,10 +3049,6 @@
           },
           {
             "label": "Lio Kuokman",
-            "value": 1
-          },
-          {
-            "label": "Long Yu",
             "value": 1
           },
           {
@@ -3130,7 +3130,7 @@
           "performances": [
             {
               "date": "2025-09-27",
-              "conductor": "Yu Long"
+              "conductor": "Long Yu"
             },
             {
               "date": "2026-06-03",
@@ -3387,6 +3387,10 @@
             "value": 2
           },
           {
+            "label": "Long Yu",
+            "value": 2
+          },
+          {
             "label": "Robert Kružík",
             "value": 2
           },
@@ -3412,10 +3416,6 @@
           },
           {
             "label": "Lio Kuokman",
-            "value": 1
-          },
-          {
-            "label": "Long Yu",
             "value": 1
           },
           {
@@ -3493,7 +3493,7 @@
           "performances": [
             {
               "date": "2025-09-27",
-              "conductor": "Yu Long"
+              "conductor": "Long Yu"
             },
             {
               "date": "2026-06-03",
@@ -3773,15 +3773,15 @@
             "value": 1
           },
           {
+            "label": "Long Yu",
+            "value": 1
+          },
+          {
             "label": "Manfred Honeck",
             "value": 1
           },
           {
             "label": "Michael Sanderling",
-            "value": 1
-          },
-          {
-            "label": "Robert Kružík",
             "value": 1
           }
         ],
@@ -3855,7 +3855,7 @@
           "performances": [
             {
               "date": "2025-09-27",
-              "conductor": "Yu Long"
+              "conductor": "Long Yu"
             },
             {
               "date": "2026-06-03",
@@ -4116,15 +4116,15 @@
             "value": 1
           },
           {
+            "label": "Long Yu",
+            "value": 1
+          },
+          {
             "label": "Manfred Honeck",
             "value": 1
           },
           {
             "label": "Michael Sanderling",
-            "value": 1
-          },
-          {
-            "label": "Robert Kružík",
             "value": 1
           }
         ],
@@ -4194,7 +4194,7 @@
           "performances": [
             {
               "date": "2025-09-27",
-              "conductor": "Yu Long"
+              "conductor": "Long Yu"
             },
             {
               "date": "2026-06-03",
