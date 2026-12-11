@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-10T14:42:31.228Z",
+  "generatedAt": "2026-12-11T19:14:43.204Z",
   "counts": {
-    "events": 23,
-    "programmes": 84,
-    "composers": 47,
-    "works": 82,
-    "orchestras": 6,
+    "events": 24,
+    "programmes": 85,
+    "composers": 48,
+    "works": 83,
+    "orchestras": 7,
     "years": 2
   },
   "byType": {
     "Concert": 20,
-    "Opera": 2,
+    "Opera": 3,
     "World": 1
   },
   "dateRange": {
     "from": "2025-05-08",
-    "to": "2026-12-06"
+    "to": "2026-12-11"
   },
   "stats": [
     {
       "label": "Events",
-      "value": 23
+      "value": 24
     },
     {
       "label": "Pieces heard",
-      "value": 84
+      "value": 85
     },
     {
       "label": "Avg rating",
@@ -32,15 +32,15 @@
     },
     {
       "label": "Composers",
-      "value": 47
+      "value": 48
     },
     {
       "label": "Unique works",
-      "value": 82
+      "value": 83
     },
     {
       "label": "Orchestras",
-      "value": 6
+      "value": 7
     },
     {
       "label": "Years",
@@ -48,7 +48,7 @@
     }
   ],
   "ratings": {
-    "avg": 3.776470588235294
+    "avg": 3.7848837209302326
   },
   "charts": {
     "byPeriod": [
@@ -66,7 +66,7 @@
       },
       {
         "label": "Post-Romantic",
-        "value": 9.1
+        "value": 10.1
       },
       {
         "label": "World",
@@ -80,8 +80,8 @@
     "byPeriodRating": [
       {
         "label": "Post-Romantic",
-        "value": 4.22,
-        "count": 9
+        "value": 4.25,
+        "count": 10
       },
       {
         "label": "Romantic",
@@ -298,11 +298,11 @@
         "value": 1
       },
       {
-        "label": "Manfred Honeck",
+        "label": "Long Yu",
         "value": 1
       },
       {
-        "label": "Michael Sanderling",
+        "label": "Manfred Honeck",
         "value": 1
       }
     ],
@@ -313,7 +313,7 @@
       },
       {
         "label": "HK City Hall Concert Hall",
-        "value": 3
+        "value": 4
       },
       {
         "label": "HK Cultural Centre Grand Theatre",
@@ -351,7 +351,7 @@
       },
       {
         "label": "4.5",
-        "value": 10
+        "value": 11
       },
       {
         "label": "5",
@@ -756,6 +756,22 @@
       "companion": "",
       "notes": "Piano recital; all-dance programme.",
       "review": "My first-time recital (and there will be more next year!).\n\nGenerally, the Eastern Europe works are difficult to understand (except Chopin). Both the shocking strength of the pianist and the wild, rough melody are not comfortable, but still interesting. For the first half, the Schubert's 16 dances are so enjoyable and cute compared with Szymanowski and Bartók. Though I am happy to experience all the 'novel music' to me. Ginastera may be the most balanced one between 'folk', 'wild' dance and 'enjoyable', 'sweet' dance music among them.\n\nThe second half make me know how great Chopin is. I heard many familiar melodies; as they flowed as a well-balanced tea drink: neither too sweet nor too astringent, suitable for most people. The rubato in the familiar melodies is also more acceptable. Moreover, Falla is good; I hardly heard Spanish classicals, but his work clearly tells me it is unique and makes me want to watch his whole opera.\n\nIn short, it is an interesting enough piano recital (as I worried that I may feel boring). Lisiecki's touching keys is so strong and I cannot hear such comparison (chiaroscuro) in recording. Maybe his performance is really extreme, or it is the difference between scene and recording. Let me check next month (for Lang Lang!).",
+      "venue_display": "HK City Hall Concert Hall"
+    },
+    {
+      "concert_id": "24",
+      "date": "2026-12-11",
+      "venue": "Hong Kong City Hall Concert Hall",
+      "city": "Hong Kong",
+      "orchestra": "Musica Viva",
+      "conductor": "Long Yu",
+      "soloists": "Konstantin Lee (Rodolfo); Diana Alexe (Mimì); Laura del Río (Musetta); Alexey Bogdanchikov (Marcello); Lam Kwok Ho (Schaunard); Rocco Cavalluzzi (Colline); Isaac Droscha (Benoit/Alcindoro); Wesley Lam (Parpignol)",
+      "event_type": "Opera",
+      "ticket_price": "",
+      "currency": "",
+      "companion": "",
+      "notes": "",
+      "review": "",
       "venue_display": "HK City Hall Concert Hall"
     }
   ],
@@ -2716,30 +2732,49 @@
       "section": "encore 2",
       "weight": 0.1,
       "encore": true
+    },
+    {
+      "concert_id": "24",
+      "piece_order": "1",
+      "composer": "Puccini",
+      "composer_full": "Giacomo Puccini",
+      "work_title": "La bohème",
+      "opus": "",
+      "catalog": "",
+      "period": "Post-Romantic",
+      "conductor": "Long Yu",
+      "soloists": "Konstantin Lee (Rodolfo); Diana Alexe (Mimì); Laura del Río (Musetta); Alexey Bogdanchikov (Marcello); Lam Kwok Ho (Schaunard); Rocco Cavalluzzi (Colline); Isaac Droscha (Benoit/Alcindoro); Wesley Lam (Parpignol)",
+      "performers": "Musica Viva",
+      "rating": 4.5,
+      "notes": "Opera in four acts; libretto by L. Illica & G. Giacosa; after Henri Murger.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
     }
   ],
   "views": {
     "all": {
       "counts": {
-        "events": 23,
-        "programmes": 84,
-        "composers": 47,
-        "works": 82,
-        "orchestras": 6,
+        "events": 24,
+        "programmes": 85,
+        "composers": 48,
+        "works": 83,
+        "orchestras": 7,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-06"
+        "to": "2026-12-11"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 23
+          "value": 24
         },
         {
           "label": "Pieces heard",
-          "value": 84
+          "value": 85
         },
         {
           "label": "Avg rating",
@@ -2747,15 +2782,15 @@
         },
         {
           "label": "Composers",
-          "value": 47
+          "value": 48
         },
         {
           "label": "Unique works",
-          "value": 82
+          "value": 83
         },
         {
           "label": "Orchestras",
-          "value": 6
+          "value": 7
         },
         {
           "label": "Years",
@@ -2763,7 +2798,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.776470588235294
+        "avg": 3.7848837209302326
       },
       "charts": {
         "byPeriod": [
@@ -2781,7 +2816,7 @@
           },
           {
             "label": "Post-Romantic",
-            "value": 9.1
+            "value": 10.1
           },
           {
             "label": "World",
@@ -2795,8 +2830,8 @@
         "byPeriodRating": [
           {
             "label": "Post-Romantic",
-            "value": 4.22,
-            "count": 9
+            "value": 4.25,
+            "count": 10
           },
           {
             "label": "Romantic",
@@ -3013,11 +3048,11 @@
             "value": 1
           },
           {
-            "label": "Manfred Honeck",
+            "label": "Long Yu",
             "value": 1
           },
           {
-            "label": "Michael Sanderling",
+            "label": "Manfred Honeck",
             "value": 1
           }
         ],
@@ -3028,7 +3063,7 @@
           },
           {
             "label": "HK City Hall Concert Hall",
-            "value": 3
+            "value": 4
           },
           {
             "label": "HK Cultural Centre Grand Theatre",
@@ -3066,7 +3101,7 @@
           },
           {
             "label": "4.5",
-            "value": 10
+            "value": 11
           },
           {
             "label": "5",
@@ -3107,25 +3142,25 @@
     },
     "noWorld": {
       "counts": {
-        "events": 22,
-        "programmes": 76,
-        "composers": 42,
-        "works": 74,
-        "orchestras": 5,
+        "events": 23,
+        "programmes": 77,
+        "composers": 43,
+        "works": 75,
+        "orchestras": 6,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-06"
+        "to": "2026-12-11"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 22
+          "value": 23
         },
         {
           "label": "Pieces heard",
-          "value": 76
+          "value": 77
         },
         {
           "label": "Avg rating",
@@ -3133,15 +3168,15 @@
         },
         {
           "label": "Composers",
-          "value": 42
+          "value": 43
         },
         {
           "label": "Unique works",
-          "value": 74
+          "value": 75
         },
         {
           "label": "Orchestras",
-          "value": 5
+          "value": 6
         },
         {
           "label": "Years",
@@ -3149,7 +3184,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.7987012987012987
+        "avg": 3.8076923076923075
       },
       "charts": {
         "byPeriod": [
@@ -3167,7 +3202,7 @@
           },
           {
             "label": "Post-Romantic",
-            "value": 9.1
+            "value": 10.1
           },
           {
             "label": "Contemporary",
@@ -3177,8 +3212,8 @@
         "byPeriodRating": [
           {
             "label": "Post-Romantic",
-            "value": 4.22,
-            "count": 9
+            "value": 4.25,
+            "count": 10
           },
           {
             "label": "Romantic",
@@ -3380,11 +3415,11 @@
             "value": 1
           },
           {
-            "label": "Manfred Honeck",
+            "label": "Long Yu",
             "value": 1
           },
           {
-            "label": "Michael Sanderling",
+            "label": "Manfred Honeck",
             "value": 1
           }
         ],
@@ -3395,7 +3430,7 @@
           },
           {
             "label": "HK City Hall Concert Hall",
-            "value": 3
+            "value": 4
           },
           {
             "label": "HK Cultural Centre Grand Theatre",
@@ -3429,7 +3464,7 @@
           },
           {
             "label": "4.5",
-            "value": 9
+            "value": 10
           },
           {
             "label": "5",
