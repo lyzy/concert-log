@@ -1,30 +1,31 @@
 {
-  "generatedAt": "2026-12-12T14:18:33.557Z",
+  "generatedAt": "2026-12-16T13:16:13.147Z",
   "counts": {
-    "events": 24,
-    "programmes": 85,
+    "events": 25,
+    "programmes": 86,
     "composers": 48,
-    "works": 83,
-    "orchestras": 7,
+    "works": 84,
+    "orchestras": 8,
     "years": 2
   },
   "byType": {
     "Concert": 20,
     "Opera": 3,
-    "World": 1
+    "World": 1,
+    "Ballet": 1
   },
   "dateRange": {
     "from": "2025-05-08",
-    "to": "2026-12-11"
+    "to": "2026-12-13"
   },
   "stats": [
     {
       "label": "Events",
-      "value": 24
+      "value": 25
     },
     {
       "label": "Pieces heard",
-      "value": 85
+      "value": 86
     },
     {
       "label": "Avg rating",
@@ -36,11 +37,11 @@
     },
     {
       "label": "Unique works",
-      "value": 83
+      "value": 84
     },
     {
       "label": "Orchestras",
-      "value": 7
+      "value": 8
     },
     {
       "label": "Years",
@@ -54,7 +55,7 @@
     "byPeriod": [
       {
         "label": "Romantic",
-        "value": 17.9
+        "value": 18.9
       },
       {
         "label": "20th Century",
@@ -86,7 +87,7 @@
       {
         "label": "Romantic",
         "value": 4.05,
-        "count": 32
+        "count": 33
       },
       {
         "label": "Contemporary",
@@ -211,6 +212,11 @@
         "count": 2
       },
       {
+        "label": "Pyotr Ilyich Tchaikovsky",
+        "value": 4,
+        "count": 2
+      },
+      {
         "label": "Gioachino Rossini",
         "value": 3.75,
         "count": 2
@@ -317,7 +323,7 @@
       },
       {
         "label": "HK Cultural Centre Grand Theatre",
-        "value": 2
+        "value": 3
       },
       {
         "label": "Shenzhen Concert Hall",
@@ -773,6 +779,22 @@
       "notes": "",
       "review": "My second opera, and first-time full four-act opera.\nI found that when I am really into the story, the four-act opera is not lengthy but still too fast: Rodolfo and Mimi fall in love so quick by just one act! And the opera needs to exhibit the lifestyle of Bohemians in very limited time from the edge of the main love story.\nGood music, great scenography. Musetta is extremely good that her aria 'Quando me'n vo'' is so astonishing; the flamingo-like, lunatic feeling of the soprano perfectly match with the character. Mimi is also great. While sometimes Roldolfo's voice is kinda vague to hear clearly: I don't want to simply attribute this to gender or race.\n\nThe Musica Viva is better than expected: it is reported that 🐉 is good at operas; it is true! The scenography is fascinating to express the great preparation of the director (though the wall of 'the Momus restaurant' is slightly swinging during the performance). \n\nThe audience in Hong Kong City Hall is noisy as always.",
       "venue_display": "HK City Hall Concert Hall"
+    },
+    {
+      "concert_id": "25",
+      "date": "2026-12-13",
+      "venue": "Hong Kong Cultural Centre Grand Theatre",
+      "city": "Hong Kong",
+      "orchestra": "Hong Kong Ballet, Hong Kong Sinfonietta",
+      "conductor": "Matthew Rowe",
+      "soloists": "Julian MacKay (Sugar Plum Cavalier)",
+      "event_type": "Ballet",
+      "ticket_price": "",
+      "currency": "",
+      "companion": "",
+      "notes": "7:30pm performance; Henderson Land Proudly Presents The Nutcracker; live music by Hong Kong Sinfonietta; ~2h05 including 1 intermission; choreography by Septime Webre.",
+      "review": "",
+      "venue_display": "HK Cultural Centre Grand Theatre"
     }
   ],
   "programmes": [
@@ -2751,30 +2773,49 @@
       "section": "",
       "weight": 1,
       "encore": false
+    },
+    {
+      "concert_id": "25",
+      "piece_order": "1",
+      "composer": "Tchaikovsky",
+      "composer_full": "Pyotr Ilyich Tchaikovsky",
+      "work_title": "The Nutcracker",
+      "opus": "Op. 71",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Matthew Rowe",
+      "soloists": "Julian MacKay (Sugar Plum Cavalier)",
+      "performers": "Hong Kong Ballet; Hong Kong Sinfonietta",
+      "rating": null,
+      "notes": "Choreography by Septime Webre; set & costume design by Gabriela Tylesova; live music by Hong Kong Sinfonietta; ~2h05 including 1 intermission.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
     }
   ],
   "views": {
     "all": {
       "counts": {
-        "events": 24,
-        "programmes": 85,
+        "events": 25,
+        "programmes": 86,
         "composers": 48,
-        "works": 83,
-        "orchestras": 7,
+        "works": 84,
+        "orchestras": 8,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-11"
+        "to": "2026-12-13"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 24
+          "value": 25
         },
         {
           "label": "Pieces heard",
-          "value": 85
+          "value": 86
         },
         {
           "label": "Avg rating",
@@ -2786,11 +2827,11 @@
         },
         {
           "label": "Unique works",
-          "value": 83
+          "value": 84
         },
         {
           "label": "Orchestras",
-          "value": 7
+          "value": 8
         },
         {
           "label": "Years",
@@ -2804,7 +2845,7 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 17.9
+            "value": 18.9
           },
           {
             "label": "20th Century",
@@ -2836,7 +2877,7 @@
           {
             "label": "Romantic",
             "value": 4.05,
-            "count": 32
+            "count": 33
           },
           {
             "label": "Contemporary",
@@ -2961,6 +3002,11 @@
             "count": 2
           },
           {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 4,
+            "count": 2
+          },
+          {
             "label": "Gioachino Rossini",
             "value": 3.75,
             "count": 2
@@ -3067,7 +3113,7 @@
           },
           {
             "label": "HK Cultural Centre Grand Theatre",
-            "value": 2
+            "value": 3
           },
           {
             "label": "Shenzhen Concert Hall",
@@ -3142,25 +3188,25 @@
     },
     "noWorld": {
       "counts": {
-        "events": 23,
-        "programmes": 77,
+        "events": 24,
+        "programmes": 78,
         "composers": 43,
-        "works": 75,
-        "orchestras": 6,
+        "works": 76,
+        "orchestras": 7,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-11"
+        "to": "2026-12-13"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 23
+          "value": 24
         },
         {
           "label": "Pieces heard",
-          "value": 77
+          "value": 78
         },
         {
           "label": "Avg rating",
@@ -3172,11 +3218,11 @@
         },
         {
           "label": "Unique works",
-          "value": 75
+          "value": 76
         },
         {
           "label": "Orchestras",
-          "value": 6
+          "value": 7
         },
         {
           "label": "Years",
@@ -3190,7 +3236,7 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 17.9
+            "value": 18.9
           },
           {
             "label": "20th Century",
@@ -3218,7 +3264,7 @@
           {
             "label": "Romantic",
             "value": 4.05,
-            "count": 32
+            "count": 33
           },
           {
             "label": "Contemporary",
@@ -3282,8 +3328,8 @@
             "value": 2
           },
           {
-            "label": "Johannes Brahms",
-            "value": 1.3
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 2
           }
         ],
         "byComposerRating": [
@@ -3334,6 +3380,11 @@
           },
           {
             "label": "Manuel de Falla",
+            "value": 4,
+            "count": 2
+          },
+          {
+            "label": "Pyotr Ilyich Tchaikovsky",
             "value": 4,
             "count": 2
           },
@@ -3434,7 +3485,7 @@
           },
           {
             "label": "HK Cultural Centre Grand Theatre",
-            "value": 2
+            "value": 3
           },
           {
             "label": "Shenzhen Concert Hall",
@@ -3505,25 +3556,25 @@
     },
     "noOpera": {
       "counts": {
-        "events": 20,
-        "programmes": 67,
-        "composers": 35,
-        "works": 65,
-        "orchestras": 6,
+        "events": 21,
+        "programmes": 68,
+        "composers": 36,
+        "works": 66,
+        "orchestras": 7,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-06"
+        "to": "2026-12-13"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 20
+          "value": 21
         },
         {
           "label": "Pieces heard",
-          "value": 67
+          "value": 68
         },
         {
           "label": "Avg rating",
@@ -3531,15 +3582,15 @@
         },
         {
           "label": "Composers",
-          "value": 35
+          "value": 36
         },
         {
           "label": "Unique works",
-          "value": 65
+          "value": 66
         },
         {
           "label": "Orchestras",
-          "value": 6
+          "value": 7
         },
         {
           "label": "Years",
@@ -3553,7 +3604,7 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 15.3
+            "value": 16.3
           },
           {
             "label": "20th Century",
@@ -3585,7 +3636,7 @@
           {
             "label": "Romantic",
             "value": 3.91,
-            "count": 17
+            "count": 18
           },
           {
             "label": "Contemporary",
@@ -3781,7 +3832,7 @@
             "value": 1
           },
           {
-            "label": "Michael Sanderling",
+            "label": "Matthew Rowe",
             "value": 1
           }
         ],
@@ -3797,6 +3848,10 @@
           {
             "label": "Shenzhen Concert Hall",
             "value": 2
+          },
+          {
+            "label": "HK Cultural Centre Grand Theatre",
+            "value": 1
           },
           {
             "label": "Sha Tin Town Hall",
@@ -3867,25 +3922,25 @@
     },
     "none": {
       "counts": {
-        "events": 19,
-        "programmes": 59,
-        "composers": 30,
-        "works": 57,
-        "orchestras": 5,
+        "events": 20,
+        "programmes": 60,
+        "composers": 31,
+        "works": 58,
+        "orchestras": 6,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-06"
+        "to": "2026-12-13"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 19
+          "value": 20
         },
         {
           "label": "Pieces heard",
-          "value": 59
+          "value": 60
         },
         {
           "label": "Avg rating",
@@ -3893,15 +3948,15 @@
         },
         {
           "label": "Composers",
-          "value": 30
+          "value": 31
         },
         {
           "label": "Unique works",
-          "value": 57
+          "value": 58
         },
         {
           "label": "Orchestras",
-          "value": 5
+          "value": 6
         },
         {
           "label": "Years",
@@ -3915,7 +3970,7 @@
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 15.3
+            "value": 16.3
           },
           {
             "label": "20th Century",
@@ -3943,7 +3998,7 @@
           {
             "label": "Romantic",
             "value": 3.91,
-            "count": 17
+            "count": 18
           },
           {
             "label": "Contemporary",
@@ -4124,7 +4179,7 @@
             "value": 1
           },
           {
-            "label": "Michael Sanderling",
+            "label": "Matthew Rowe",
             "value": 1
           }
         ],
@@ -4140,6 +4195,10 @@
           {
             "label": "Shenzhen Concert Hall",
             "value": 2
+          },
+          {
+            "label": "HK Cultural Centre Grand Theatre",
+            "value": 1
           }
         ],
         "byRating": [
