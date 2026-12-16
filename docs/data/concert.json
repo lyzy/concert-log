@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:16:13.147Z",
+  "generatedAt": "2026-12-16T14:11:55.476Z",
   "counts": {
     "events": 25,
     "programmes": 86,
@@ -49,7 +49,7 @@
     }
   ],
   "ratings": {
-    "avg": 3.7848837209302326
+    "avg": 3.781609195402299
   },
   "charts": {
     "byPeriod": [
@@ -86,7 +86,7 @@
       },
       {
         "label": "Romantic",
-        "value": 4.05,
+        "value": 4.03,
         "count": 33
       },
       {
@@ -212,11 +212,6 @@
         "count": 2
       },
       {
-        "label": "Pyotr Ilyich Tchaikovsky",
-        "value": 4,
-        "count": 2
-      },
-      {
         "label": "Gioachino Rossini",
         "value": 3.75,
         "count": 2
@@ -228,6 +223,11 @@
       },
       {
         "label": "Johannes Brahms",
+        "value": 3.75,
+        "count": 2
+      },
+      {
+        "label": "Pyotr Ilyich Tchaikovsky",
         "value": 3.75,
         "count": 2
       },
@@ -349,7 +349,7 @@
       },
       {
         "label": "3.5",
-        "value": 18
+        "value": 19
       },
       {
         "label": "4",
@@ -793,7 +793,7 @@
       "currency": "",
       "companion": "",
       "notes": "7:30pm performance; Henderson Land Proudly Presents The Nutcracker; live music by Hong Kong Sinfonietta; ~2h05 including 1 intermission; choreography by Septime Webre.",
-      "review": "",
+      "review": "First ballet.\n\nThe Nutcracker is the Christmas program all around the world, while this one by HK Ballet has introduced more HK local elements. Given that I knew this adoption in advance, it is okay, not too astonishing and weird. \n\nThe first act made me feel uncomfortable (maybe right after I watched an opera): why they haven't started to sing? Dancers dance in the music, with only some sounds by their steps. I have the feeling that audience should read the story in advance, or they will face difficulty in understand the details of the ballet. But the Nutcracker is too famous, so maybe this time it is okay (except those additional HK elements). \n\nAnd, the 'story parts' and 'skill parts' are very clearly different. Some parts obviously do not need to follow a story, but just showing off the ballet skills, like a short dance program. Most of the second act is storyless and like a showing-off cadenza, by group, duo or single. Though I cannot comment on the dance: not fantastic in the sense of difficulty level from my vulgar view.\n\nTchaikovsky's music is great. Now I understand that the variation ‘Dance of the Sugar Plum Fairy’ is like a cadenza for solo dancer to perform. Also first-time listened to HK Sinfonietta (maybe sometimes should give a try).",
       "venue_display": "HK Cultural Centre Grand Theatre"
     }
   ],
@@ -2786,7 +2786,7 @@
       "conductor": "Matthew Rowe",
       "soloists": "Julian MacKay (Sugar Plum Cavalier)",
       "performers": "Hong Kong Ballet; Hong Kong Sinfonietta",
-      "rating": null,
+      "rating": 3.5,
       "notes": "Choreography by Septime Webre; set & costume design by Gabriela Tylesova; live music by Hong Kong Sinfonietta; ~2h05 including 1 intermission.",
       "tag": "",
       "section": "",
@@ -2839,7 +2839,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.7848837209302326
+        "avg": 3.781609195402299
       },
       "charts": {
         "byPeriod": [
@@ -2876,7 +2876,7 @@
           },
           {
             "label": "Romantic",
-            "value": 4.05,
+            "value": 4.03,
             "count": 33
           },
           {
@@ -3002,11 +3002,6 @@
             "count": 2
           },
           {
-            "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 4,
-            "count": 2
-          },
-          {
             "label": "Gioachino Rossini",
             "value": 3.75,
             "count": 2
@@ -3018,6 +3013,11 @@
           },
           {
             "label": "Johannes Brahms",
+            "value": 3.75,
+            "count": 2
+          },
+          {
+            "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3.75,
             "count": 2
           },
@@ -3139,7 +3139,7 @@
           },
           {
             "label": "3.5",
-            "value": 18
+            "value": 19
           },
           {
             "label": "4",
@@ -3230,7 +3230,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.8076923076923075
+        "avg": 3.8037974683544302
       },
       "charts": {
         "byPeriod": [
@@ -3263,7 +3263,7 @@
           },
           {
             "label": "Romantic",
-            "value": 4.05,
+            "value": 4.03,
             "count": 33
           },
           {
@@ -3384,17 +3384,17 @@
             "count": 2
           },
           {
-            "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 4,
-            "count": 2
-          },
-          {
             "label": "Gioachino Rossini",
             "value": 3.75,
             "count": 2
           },
           {
             "label": "Johannes Brahms",
+            "value": 3.75,
+            "count": 2
+          },
+          {
+            "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3.75,
             "count": 2
           },
@@ -3507,7 +3507,7 @@
           },
           {
             "label": "3.5",
-            "value": 16
+            "value": 17
           },
           {
             "label": "4",
@@ -3598,7 +3598,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.6742424242424243
+        "avg": 3.671641791044776
       },
       "charts": {
         "byPeriod": [
@@ -3635,7 +3635,7 @@
           },
           {
             "label": "Romantic",
-            "value": 3.91,
+            "value": 3.88,
             "count": 18
           },
           {
@@ -3873,7 +3873,7 @@
           },
           {
             "label": "3.5",
-            "value": 14
+            "value": 15
           },
           {
             "label": "4",
@@ -3964,7 +3964,7 @@
         }
       ],
       "ratings": {
-        "avg": 3.689655172413793
+        "avg": 3.6864406779661016
       },
       "charts": {
         "byPeriod": [
@@ -3997,7 +3997,7 @@
           },
           {
             "label": "Romantic",
-            "value": 3.91,
+            "value": 3.88,
             "count": 18
           },
           {
@@ -4216,7 +4216,7 @@
           },
           {
             "label": "3.5",
-            "value": 12
+            "value": 13
           },
           {
             "label": "4",
