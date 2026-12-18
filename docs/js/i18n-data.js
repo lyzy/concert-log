@@ -99,7 +99,7 @@ window.ConcertDataI18n = {
       "Kecak Modern": "《现代猴子圣歌》",
       "Kinderszenen: Träumerei": "《童年情景》：梦幻曲",
       "L'elisir d'amore: Una furtiva lagrima": "《爱之甘醇》：一滴隐秘的眼泪",
-      "La Bohème": "《波希米亚人》",
+      "La bohème": "《波希米亚人》",
       "La Cenerentola: Overture": "《灰姑娘》：序曲",
       "La Cenerentola: Sì, ritrovarla io giuro": "《灰姑娘》：是的，我发誓要找回她",
       "La Valse": "《圆舞曲》",
@@ -181,7 +181,7 @@ window.ConcertDataI18n = {
       "Robert Kružík": "罗伯特·克鲁日克",
       "Roberto Gianola": "罗伯托·贾诺拉",
       "Tarmo Peltokoski": "塔尔莫·佩尔托科斯基",
-      "Yu Long": "余隆"
+      "Long Yu": "余隆"
     },
     orchestras: {
       "Atlas Ensemble": "阿特拉斯合奏团",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:56:32.415Z",
+  "generatedAt": "2026-12-18T16:01:15.796Z",
   "counts": {
     "events": 26,
     "programmes": 89,
@@ -785,7 +785,7 @@
       "city": "Hong Kong",
       "orchestra": "Musica Viva",
       "conductor": "Long Yu",
-      "soloists": "Konstantin Lee (Rodolfo); Diana Alexe (Mimì); Laura del Río (Musetta); Alexey Bogdanchikov (Marcello); Lam Kwok Ho (Schaunard); Rocco Cavalluzzi (Colline); Isaac Droscha (Benoit/Alcindoro); Wesley Lam (Parpignol)",
+      "soloists": "Konstantin Lee (Rodolfo); Diana Alexe (Mimì); Laura del Río (Musetta); Alexey Bogdanchikov (Marcello); Lam Kwok Ho (Schaunard); Rocco Cavalluzzi (Colline); Isaac Droscha (Benoît/Alcindoro); Wesley Lam (Parpignol)",
       "event_type": "Opera",
       "ticket_price": "",
       "currency": "",
@@ -2795,7 +2795,7 @@
       "catalog": "",
       "period": "Post-Romantic",
       "conductor": "Long Yu",
-      "soloists": "Konstantin Lee (Rodolfo); Diana Alexe (Mimì); Laura del Río (Musetta); Alexey Bogdanchikov (Marcello); Lam Kwok Ho (Schaunard); Rocco Cavalluzzi (Colline); Isaac Droscha (Benoit/Alcindoro); Wesley Lam (Parpignol)",
+      "soloists": "Konstantin Lee (Rodolfo); Diana Alexe (Mimì); Laura del Río (Musetta); Alexey Bogdanchikov (Marcello); Lam Kwok Ho (Schaunard); Rocco Cavalluzzi (Colline); Isaac Droscha (Benoît/Alcindoro); Wesley Lam (Parpignol)",
       "performers": "Musica Viva",
       "rating": 4.5,
       "notes": "Opera in four acts; libretto by L. Illica & G. Giacosa; after Henri Murger.",
