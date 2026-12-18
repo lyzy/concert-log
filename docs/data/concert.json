@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-16T14:11:55.476Z",
+  "generatedAt": "2026-12-18T15:56:32.415Z",
   "counts": {
-    "events": 25,
-    "programmes": 86,
+    "events": 26,
+    "programmes": 89,
     "composers": 48,
-    "works": 84,
+    "works": 86,
     "orchestras": 8,
     "years": 2
   },
   "byType": {
-    "Concert": 20,
+    "Concert": 21,
     "Opera": 3,
     "World": 1,
     "Ballet": 1
   },
   "dateRange": {
     "from": "2025-05-08",
-    "to": "2026-12-13"
+    "to": "2026-12-18"
   },
   "stats": [
     {
       "label": "Events",
-      "value": 25
+      "value": 26
     },
     {
       "label": "Pieces heard",
-      "value": 86
+      "value": 89
     },
     {
       "label": "Avg rating",
@@ -37,7 +37,7 @@
     },
     {
       "label": "Unique works",
-      "value": 84
+      "value": 86
     },
     {
       "label": "Orchestras",
@@ -49,13 +49,13 @@
     }
   ],
   "ratings": {
-    "avg": 3.781609195402299
+    "avg": 3.783333333333333
   },
   "charts": {
     "byPeriod": [
       {
         "label": "Romantic",
-        "value": 18.9
+        "value": 20.9
       },
       {
         "label": "20th Century",
@@ -63,7 +63,7 @@
       },
       {
         "label": "Classical",
-        "value": 12.2
+        "value": 13.2
       },
       {
         "label": "Post-Romantic",
@@ -87,7 +87,7 @@
       {
         "label": "Romantic",
         "value": 4.03,
-        "count": 33
+        "count": 35
       },
       {
         "label": "Contemporary",
@@ -106,8 +106,8 @@
       },
       {
         "label": "Classical",
-        "value": 3,
-        "count": 12
+        "value": 3.05,
+        "count": 13
       }
     ],
     "byComposer": [
@@ -124,12 +124,16 @@
         "value": 4.1
       },
       {
-        "label": "Fryderyk Chopin",
-        "value": 3.4
+        "label": "Wolfgang Amadeus Mozart",
+        "value": 4.1
       },
       {
-        "label": "Wolfgang Amadeus Mozart",
-        "value": 3.1
+        "label": "Pyotr Ilyich Tchaikovsky",
+        "value": 4
+      },
+      {
+        "label": "Fryderyk Chopin",
+        "value": 3.4
       },
       {
         "label": "Maurice Ravel",
@@ -153,10 +157,6 @@
       },
       {
         "label": "Felix Mendelssohn",
-        "value": 2
-      },
-      {
-        "label": "Gustav Mahler",
         "value": 2
       }
     ],
@@ -212,6 +212,11 @@
         "count": 2
       },
       {
+        "label": "Pyotr Ilyich Tchaikovsky",
+        "value": 3.88,
+        "count": 4
+      },
+      {
         "label": "Gioachino Rossini",
         "value": 3.75,
         "count": 2
@@ -223,11 +228,6 @@
       },
       {
         "label": "Johannes Brahms",
-        "value": 3.75,
-        "count": 2
-      },
-      {
-        "label": "Pyotr Ilyich Tchaikovsky",
         "value": 3.75,
         "count": 2
       },
@@ -248,8 +248,8 @@
       },
       {
         "label": "Wolfgang Amadeus Mozart",
-        "value": 3.17,
-        "count": 3
+        "value": 3.25,
+        "count": 4
       },
       {
         "label": "Sergei Rachmaninoff",
@@ -315,7 +315,7 @@
     "byVenue": [
       {
         "label": "HK Cultural Centre Concert Hall",
-        "value": 15
+        "value": 16
       },
       {
         "label": "HK City Hall Concert Hall",
@@ -349,7 +349,7 @@
       },
       {
         "label": "3.5",
-        "value": 19
+        "value": 21
       },
       {
         "label": "4",
@@ -357,7 +357,7 @@
       },
       {
         "label": "4.5",
-        "value": 11
+        "value": 12
       },
       {
         "label": "5",
@@ -391,6 +391,20 @@
         {
           "date": "2026-06-03",
           "conductor": "Andris Nelsons"
+        }
+      ]
+    },
+    {
+      "title": "Wolfgang Amadeus Mozart — Piano Concerto No. 23 in A major",
+      "count": 2,
+      "performances": [
+        {
+          "date": "2026-12-05",
+          "conductor": "KaJeng Wong"
+        },
+        {
+          "date": "2026-12-18",
+          "conductor": "Maxim Emelyanychev"
         }
       ]
     }
@@ -795,6 +809,22 @@
       "notes": "7:30pm performance; Henderson Land Proudly Presents The Nutcracker; live music by Hong Kong Sinfonietta; ~2h05 including 1 intermission; choreography by Septime Webre.",
       "review": "First ballet.\n\nThe Nutcracker is the Christmas program all around the world, while this one by HK Ballet has introduced more HK local elements. Given that I knew this adoption in advance, it is okay, not too astonishing and weird. \n\nThe first act made me feel uncomfortable (maybe right after I watched an opera): why they haven't started to sing? Dancers dance in the music, with only some sounds by their steps. I have the feeling that audience should read the story in advance, or they will face difficulty in understand the details of the ballet. But the Nutcracker is too famous, so maybe this time it is okay (except those additional HK elements). \n\nAnd, the 'story parts' and 'skill parts' are very clearly different. Some parts obviously do not need to follow a story, but just showing off the ballet skills, like a short dance program. Most of the second act is storyless and like a showing-off cadenza, by group, duo or single. Though I cannot comment on the dance: not fantastic in the sense of difficulty level from my vulgar view.\n\nTchaikovsky's music is great. Now I understand that the variation ‘Dance of the Sugar Plum Fairy’ is like a cadenza for solo dancer to perform. Also first-time listened to HK Sinfonietta (maybe sometimes should give a try).",
       "venue_display": "HK Cultural Centre Grand Theatre"
+    },
+    {
+      "concert_id": "26",
+      "date": "2026-12-18",
+      "venue": "Hong Kong Cultural Centre Concert Hall",
+      "city": "Hong Kong",
+      "orchestra": "Hong Kong Philharmonic Orchestra",
+      "conductor": "Maxim Emelyanychev",
+      "soloists": "Maxim Emelyanychev (piano)",
+      "event_type": "Concert",
+      "ticket_price": "",
+      "currency": "",
+      "companion": "",
+      "notes": "7:30pm performance; UniCom Proudly Presents: Maxim Emelyanychev Conducts The Nutcracker; also performed on 2026-12-19 5:00pm; ~2h30 including one intermission; free pre-concert talk 6:45pm (Cantonese).",
+      "review": "",
+      "venue_display": "HK Cultural Centre Concert Hall"
     }
   ],
   "programmes": [
@@ -2792,30 +2822,87 @@
       "section": "",
       "weight": 1,
       "encore": false
+    },
+    {
+      "concert_id": "26",
+      "piece_order": "1",
+      "composer": "Tchaikovsky",
+      "composer_full": "Pyotr Ilyich Tchaikovsky",
+      "work_title": "The Sleeping Beauty: Selections",
+      "opus": "Op. 66",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Maxim Emelyanychev",
+      "soloists": "",
+      "performers": "",
+      "rating": 3.5,
+      "notes": "Selections from the ballet, chosen by the conductor.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "26",
+      "piece_order": "2",
+      "composer": "Mozart",
+      "composer_full": "Wolfgang Amadeus Mozart",
+      "work_title": "Piano Concerto No. 23 in A major",
+      "opus": "K. 488",
+      "catalog": "",
+      "period": "Classical",
+      "conductor": "Maxim Emelyanychev",
+      "soloists": "Maxim Emelyanychev (piano)",
+      "performers": "",
+      "rating": 3.5,
+      "notes": "Emelyanychev directs from the piano.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "26",
+      "piece_order": "3",
+      "composer": "Tchaikovsky",
+      "composer_full": "Pyotr Ilyich Tchaikovsky",
+      "work_title": "The Nutcracker Suite No. 1",
+      "opus": "Op. 71a",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Maxim Emelyanychev",
+      "soloists": "",
+      "performers": "",
+      "rating": 4.5,
+      "notes": "Suite from the ballet.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
     }
   ],
   "views": {
     "all": {
       "counts": {
-        "events": 25,
-        "programmes": 86,
+        "events": 26,
+        "programmes": 89,
         "composers": 48,
-        "works": 84,
+        "works": 86,
         "orchestras": 8,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-13"
+        "to": "2026-12-18"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 25
+          "value": 26
         },
         {
           "label": "Pieces heard",
-          "value": 86
+          "value": 89
         },
         {
           "label": "Avg rating",
@@ -2827,7 +2914,7 @@
         },
         {
           "label": "Unique works",
-          "value": 84
+          "value": 86
         },
         {
           "label": "Orchestras",
@@ -2839,13 +2926,13 @@
         }
       ],
       "ratings": {
-        "avg": 3.781609195402299
+        "avg": 3.783333333333333
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 18.9
+            "value": 20.9
           },
           {
             "label": "20th Century",
@@ -2853,7 +2940,7 @@
           },
           {
             "label": "Classical",
-            "value": 12.2
+            "value": 13.2
           },
           {
             "label": "Post-Romantic",
@@ -2877,7 +2964,7 @@
           {
             "label": "Romantic",
             "value": 4.03,
-            "count": 33
+            "count": 35
           },
           {
             "label": "Contemporary",
@@ -2896,8 +2983,8 @@
           },
           {
             "label": "Classical",
-            "value": 3,
-            "count": 12
+            "value": 3.05,
+            "count": 13
           }
         ],
         "byComposer": [
@@ -2914,12 +3001,16 @@
             "value": 4.1
           },
           {
-            "label": "Fryderyk Chopin",
-            "value": 3.4
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 4.1
           },
           {
-            "label": "Wolfgang Amadeus Mozart",
-            "value": 3.1
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 4
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 3.4
           },
           {
             "label": "Maurice Ravel",
@@ -2931,6 +3022,398 @@
           },
           {
             "label": "Zamzuriah Zahari",
+            "value": 3
+          },
+          {
+            "label": "Jean Sibelius",
+            "value": 2.1
+          },
+          {
+            "label": "Sergei Rachmaninoff",
+            "value": 2.1
+          },
+          {
+            "label": "Felix Mendelssohn",
+            "value": 2
+          }
+        ],
+        "byComposerRating": [
+          {
+            "label": "Jacques Offenbach",
+            "value": 4.75,
+            "count": 2
+          },
+          {
+            "label": "Jean Sibelius",
+            "value": 4.5,
+            "count": 2
+          },
+          {
+            "label": "Richard Strauss",
+            "value": 4.5,
+            "count": 3
+          },
+          {
+            "label": "Gaetano Donizetti",
+            "value": 4.33,
+            "count": 3
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 4.25,
+            "count": 4
+          },
+          {
+            "label": "Giuseppe Verdi",
+            "value": 4.25,
+            "count": 2
+          },
+          {
+            "label": "Dmitri Shostakovich",
+            "value": 4.17,
+            "count": 4
+          },
+          {
+            "label": "Felix Mendelssohn",
+            "value": 4,
+            "count": 2
+          },
+          {
+            "label": "Gustav Mahler",
+            "value": 4,
+            "count": 2
+          },
+          {
+            "label": "Manuel de Falla",
+            "value": 4,
+            "count": 2
+          },
+          {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 3.88,
+            "count": 4
+          },
+          {
+            "label": "Gioachino Rossini",
+            "value": 3.75,
+            "count": 2
+          },
+          {
+            "label": "I Wayan Sudirana",
+            "value": 3.75,
+            "count": 2
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 3.75,
+            "count": 2
+          },
+          {
+            "label": "Esa-Pekka Salonen",
+            "value": 3.5,
+            "count": 4
+          },
+          {
+            "label": "Maurice Ravel",
+            "value": 3.5,
+            "count": 3
+          },
+          {
+            "label": "Zamzuriah Zahari",
+            "value": 3.33,
+            "count": 3
+          },
+          {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3.25,
+            "count": 4
+          },
+          {
+            "label": "Sergei Rachmaninoff",
+            "value": 3,
+            "count": 2
+          },
+          {
+            "label": "Ludwig van Beethoven",
+            "value": 2.93,
+            "count": 9
+          }
+        ],
+        "byConductor": [
+          {
+            "label": "Tarmo Peltokoski",
+            "value": 4
+          },
+          {
+            "label": "Andris Nelsons",
+            "value": 2
+          },
+          {
+            "label": "Francois-Frederic Guy",
+            "value": 2
+          },
+          {
+            "label": "Long Yu",
+            "value": 2
+          },
+          {
+            "label": "Robert Kružík",
+            "value": 2
+          },
+          {
+            "label": "Christoph Koncz",
+            "value": 1
+          },
+          {
+            "label": "Esa-Pekka Salonen",
+            "value": 1
+          },
+          {
+            "label": "Hannu Lintu",
+            "value": 1
+          },
+          {
+            "label": "Kahchun Wong",
+            "value": 1
+          },
+          {
+            "label": "KaJeng Wong",
+            "value": 1
+          },
+          {
+            "label": "Lio Kuokman",
+            "value": 1
+          },
+          {
+            "label": "Manfred Honeck",
+            "value": 1
+          }
+        ],
+        "byVenue": [
+          {
+            "label": "HK Cultural Centre Concert Hall",
+            "value": 16
+          },
+          {
+            "label": "HK City Hall Concert Hall",
+            "value": 4
+          },
+          {
+            "label": "HK Cultural Centre Grand Theatre",
+            "value": 3
+          },
+          {
+            "label": "Shenzhen Concert Hall",
+            "value": 2
+          },
+          {
+            "label": "Sha Tin Town Hall",
+            "value": 1
+          }
+        ],
+        "byRating": [
+          {
+            "label": "2",
+            "value": 1
+          },
+          {
+            "label": "2.5",
+            "value": 6
+          },
+          {
+            "label": "3",
+            "value": 12
+          },
+          {
+            "label": "3.5",
+            "value": 21
+          },
+          {
+            "label": "4",
+            "value": 30
+          },
+          {
+            "label": "4.5",
+            "value": 12
+          },
+          {
+            "label": "5",
+            "value": 8
+          }
+        ]
+      },
+      "repeatedWorks": [
+        {
+          "title": "Ludwig van Beethoven — Piano Concerto No. 5 \"Emperor\"",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-05-23",
+              "conductor": "Francois-Frederic Guy"
+            },
+            {
+              "date": "2026-06-02",
+              "conductor": "Andris Nelsons"
+            }
+          ]
+        },
+        {
+          "title": "Sergei Rachmaninoff — Piano Concerto No. 2",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2025-09-27",
+              "conductor": "Long Yu"
+            },
+            {
+              "date": "2026-06-03",
+              "conductor": "Andris Nelsons"
+            }
+          ]
+        },
+        {
+          "title": "Wolfgang Amadeus Mozart — Piano Concerto No. 23 in A major",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-12-05",
+              "conductor": "KaJeng Wong"
+            },
+            {
+              "date": "2026-12-18",
+              "conductor": "Maxim Emelyanychev"
+            }
+          ]
+        }
+      ]
+    },
+    "noWorld": {
+      "counts": {
+        "events": 25,
+        "programmes": 81,
+        "composers": 43,
+        "works": 78,
+        "orchestras": 7,
+        "years": 2
+      },
+      "dateRange": {
+        "from": "2025-05-08",
+        "to": "2026-12-18"
+      },
+      "stats": [
+        {
+          "label": "Events",
+          "value": 25
+        },
+        {
+          "label": "Pieces heard",
+          "value": 81
+        },
+        {
+          "label": "Avg rating",
+          "value": "3.8"
+        },
+        {
+          "label": "Composers",
+          "value": 43
+        },
+        {
+          "label": "Unique works",
+          "value": 78
+        },
+        {
+          "label": "Orchestras",
+          "value": 7
+        },
+        {
+          "label": "Years",
+          "value": 2
+        }
+      ],
+      "ratings": {
+        "avg": 3.8048780487804876
+      },
+      "charts": {
+        "byPeriod": [
+          {
+            "label": "Romantic",
+            "value": 20.9
+          },
+          {
+            "label": "20th Century",
+            "value": 14.5
+          },
+          {
+            "label": "Classical",
+            "value": 13.2
+          },
+          {
+            "label": "Post-Romantic",
+            "value": 10.1
+          },
+          {
+            "label": "Contemporary",
+            "value": 7.1
+          }
+        ],
+        "byPeriodRating": [
+          {
+            "label": "Post-Romantic",
+            "value": 4.25,
+            "count": 10
+          },
+          {
+            "label": "Romantic",
+            "value": 4.03,
+            "count": 35
+          },
+          {
+            "label": "Contemporary",
+            "value": 3.71,
+            "count": 7
+          },
+          {
+            "label": "20th Century",
+            "value": 3.57,
+            "count": 16
+          },
+          {
+            "label": "Classical",
+            "value": 3.05,
+            "count": 13
+          }
+        ],
+        "byComposer": [
+          {
+            "label": "Ludwig van Beethoven",
+            "value": 9
+          },
+          {
+            "label": "Dmitri Shostakovich",
+            "value": 4.1
+          },
+          {
+            "label": "Esa-Pekka Salonen",
+            "value": 4.1
+          },
+          {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 4.1
+          },
+          {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 4
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 3.4
+          },
+          {
+            "label": "Maurice Ravel",
+            "value": 3
+          },
+          {
+            "label": "Richard Strauss",
             "value": 3
           },
           {
@@ -3002,22 +3485,17 @@
             "count": 2
           },
           {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 3.88,
+            "count": 4
+          },
+          {
             "label": "Gioachino Rossini",
             "value": 3.75,
             "count": 2
           },
           {
-            "label": "I Wayan Sudirana",
-            "value": 3.75,
-            "count": 2
-          },
-          {
             "label": "Johannes Brahms",
-            "value": 3.75,
-            "count": 2
-          },
-          {
-            "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3.75,
             "count": 2
           },
@@ -3032,14 +3510,9 @@
             "count": 3
           },
           {
-            "label": "Zamzuriah Zahari",
-            "value": 3.33,
-            "count": 3
-          },
-          {
             "label": "Wolfgang Amadeus Mozart",
-            "value": 3.17,
-            "count": 3
+            "value": 3.25,
+            "count": 4
           },
           {
             "label": "Sergei Rachmaninoff",
@@ -3105,7 +3578,7 @@
         "byVenue": [
           {
             "label": "HK Cultural Centre Concert Hall",
-            "value": 15
+            "value": 16
           },
           {
             "label": "HK City Hall Concert Hall",
@@ -3118,10 +3591,6 @@
           {
             "label": "Shenzhen Concert Hall",
             "value": 2
-          },
-          {
-            "label": "Sha Tin Town Hall",
-            "value": 1
           }
         ],
         "byRating": [
@@ -3135,7 +3604,7 @@
           },
           {
             "label": "3",
-            "value": 12
+            "value": 9
           },
           {
             "label": "3.5",
@@ -3143,7 +3612,7 @@
           },
           {
             "label": "4",
-            "value": 30
+            "value": 28
           },
           {
             "label": "4.5",
@@ -3183,372 +3652,18 @@
               "conductor": "Andris Nelsons"
             }
           ]
-        }
-      ]
-    },
-    "noWorld": {
-      "counts": {
-        "events": 24,
-        "programmes": 78,
-        "composers": 43,
-        "works": 76,
-        "orchestras": 7,
-        "years": 2
-      },
-      "dateRange": {
-        "from": "2025-05-08",
-        "to": "2026-12-13"
-      },
-      "stats": [
-        {
-          "label": "Events",
-          "value": 24
         },
         {
-          "label": "Pieces heard",
-          "value": 78
-        },
-        {
-          "label": "Avg rating",
-          "value": "3.8"
-        },
-        {
-          "label": "Composers",
-          "value": 43
-        },
-        {
-          "label": "Unique works",
-          "value": 76
-        },
-        {
-          "label": "Orchestras",
-          "value": 7
-        },
-        {
-          "label": "Years",
-          "value": 2
-        }
-      ],
-      "ratings": {
-        "avg": 3.8037974683544302
-      },
-      "charts": {
-        "byPeriod": [
-          {
-            "label": "Romantic",
-            "value": 18.9
-          },
-          {
-            "label": "20th Century",
-            "value": 14.5
-          },
-          {
-            "label": "Classical",
-            "value": 12.2
-          },
-          {
-            "label": "Post-Romantic",
-            "value": 10.1
-          },
-          {
-            "label": "Contemporary",
-            "value": 7.1
-          }
-        ],
-        "byPeriodRating": [
-          {
-            "label": "Post-Romantic",
-            "value": 4.25,
-            "count": 10
-          },
-          {
-            "label": "Romantic",
-            "value": 4.03,
-            "count": 33
-          },
-          {
-            "label": "Contemporary",
-            "value": 3.71,
-            "count": 7
-          },
-          {
-            "label": "20th Century",
-            "value": 3.57,
-            "count": 16
-          },
-          {
-            "label": "Classical",
-            "value": 3,
-            "count": 12
-          }
-        ],
-        "byComposer": [
-          {
-            "label": "Ludwig van Beethoven",
-            "value": 9
-          },
-          {
-            "label": "Dmitri Shostakovich",
-            "value": 4.1
-          },
-          {
-            "label": "Esa-Pekka Salonen",
-            "value": 4.1
-          },
-          {
-            "label": "Fryderyk Chopin",
-            "value": 3.4
-          },
-          {
-            "label": "Wolfgang Amadeus Mozart",
-            "value": 3.1
-          },
-          {
-            "label": "Maurice Ravel",
-            "value": 3
-          },
-          {
-            "label": "Richard Strauss",
-            "value": 3
-          },
-          {
-            "label": "Jean Sibelius",
-            "value": 2.1
-          },
-          {
-            "label": "Sergei Rachmaninoff",
-            "value": 2.1
-          },
-          {
-            "label": "Felix Mendelssohn",
-            "value": 2
-          },
-          {
-            "label": "Gustav Mahler",
-            "value": 2
-          },
-          {
-            "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 2
-          }
-        ],
-        "byComposerRating": [
-          {
-            "label": "Jacques Offenbach",
-            "value": 4.75,
-            "count": 2
-          },
-          {
-            "label": "Jean Sibelius",
-            "value": 4.5,
-            "count": 2
-          },
-          {
-            "label": "Richard Strauss",
-            "value": 4.5,
-            "count": 3
-          },
-          {
-            "label": "Gaetano Donizetti",
-            "value": 4.33,
-            "count": 3
-          },
-          {
-            "label": "Fryderyk Chopin",
-            "value": 4.25,
-            "count": 4
-          },
-          {
-            "label": "Giuseppe Verdi",
-            "value": 4.25,
-            "count": 2
-          },
-          {
-            "label": "Dmitri Shostakovich",
-            "value": 4.17,
-            "count": 4
-          },
-          {
-            "label": "Felix Mendelssohn",
-            "value": 4,
-            "count": 2
-          },
-          {
-            "label": "Gustav Mahler",
-            "value": 4,
-            "count": 2
-          },
-          {
-            "label": "Manuel de Falla",
-            "value": 4,
-            "count": 2
-          },
-          {
-            "label": "Gioachino Rossini",
-            "value": 3.75,
-            "count": 2
-          },
-          {
-            "label": "Johannes Brahms",
-            "value": 3.75,
-            "count": 2
-          },
-          {
-            "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 3.75,
-            "count": 2
-          },
-          {
-            "label": "Esa-Pekka Salonen",
-            "value": 3.5,
-            "count": 4
-          },
-          {
-            "label": "Maurice Ravel",
-            "value": 3.5,
-            "count": 3
-          },
-          {
-            "label": "Wolfgang Amadeus Mozart",
-            "value": 3.17,
-            "count": 3
-          },
-          {
-            "label": "Sergei Rachmaninoff",
-            "value": 3,
-            "count": 2
-          },
-          {
-            "label": "Ludwig van Beethoven",
-            "value": 2.93,
-            "count": 9
-          }
-        ],
-        "byConductor": [
-          {
-            "label": "Tarmo Peltokoski",
-            "value": 4
-          },
-          {
-            "label": "Andris Nelsons",
-            "value": 2
-          },
-          {
-            "label": "Francois-Frederic Guy",
-            "value": 2
-          },
-          {
-            "label": "Long Yu",
-            "value": 2
-          },
-          {
-            "label": "Robert Kružík",
-            "value": 2
-          },
-          {
-            "label": "Christoph Koncz",
-            "value": 1
-          },
-          {
-            "label": "Esa-Pekka Salonen",
-            "value": 1
-          },
-          {
-            "label": "Hannu Lintu",
-            "value": 1
-          },
-          {
-            "label": "Kahchun Wong",
-            "value": 1
-          },
-          {
-            "label": "KaJeng Wong",
-            "value": 1
-          },
-          {
-            "label": "Lio Kuokman",
-            "value": 1
-          },
-          {
-            "label": "Manfred Honeck",
-            "value": 1
-          }
-        ],
-        "byVenue": [
-          {
-            "label": "HK Cultural Centre Concert Hall",
-            "value": 15
-          },
-          {
-            "label": "HK City Hall Concert Hall",
-            "value": 4
-          },
-          {
-            "label": "HK Cultural Centre Grand Theatre",
-            "value": 3
-          },
-          {
-            "label": "Shenzhen Concert Hall",
-            "value": 2
-          }
-        ],
-        "byRating": [
-          {
-            "label": "2",
-            "value": 1
-          },
-          {
-            "label": "2.5",
-            "value": 6
-          },
-          {
-            "label": "3",
-            "value": 9
-          },
-          {
-            "label": "3.5",
-            "value": 17
-          },
-          {
-            "label": "4",
-            "value": 28
-          },
-          {
-            "label": "4.5",
-            "value": 10
-          },
-          {
-            "label": "5",
-            "value": 8
-          }
-        ]
-      },
-      "repeatedWorks": [
-        {
-          "title": "Ludwig van Beethoven — Piano Concerto No. 5 \"Emperor\"",
+          "title": "Wolfgang Amadeus Mozart — Piano Concerto No. 23 in A major",
           "count": 2,
           "performances": [
             {
-              "date": "2026-05-23",
-              "conductor": "Francois-Frederic Guy"
+              "date": "2026-12-05",
+              "conductor": "KaJeng Wong"
             },
             {
-              "date": "2026-06-02",
-              "conductor": "Andris Nelsons"
-            }
-          ]
-        },
-        {
-          "title": "Sergei Rachmaninoff — Piano Concerto No. 2",
-          "count": 2,
-          "performances": [
-            {
-              "date": "2025-09-27",
-              "conductor": "Long Yu"
-            },
-            {
-              "date": "2026-06-03",
-              "conductor": "Andris Nelsons"
+              "date": "2026-12-18",
+              "conductor": "Maxim Emelyanychev"
             }
           ]
         }
@@ -3556,25 +3671,25 @@
     },
     "noOpera": {
       "counts": {
-        "events": 21,
-        "programmes": 68,
+        "events": 22,
+        "programmes": 71,
         "composers": 36,
-        "works": 66,
+        "works": 68,
         "orchestras": 7,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-13"
+        "to": "2026-12-18"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 21
+          "value": 22
         },
         {
           "label": "Pieces heard",
-          "value": 68
+          "value": 71
         },
         {
           "label": "Avg rating",
@@ -3586,7 +3701,7 @@
         },
         {
           "label": "Unique works",
-          "value": 66
+          "value": 68
         },
         {
           "label": "Orchestras",
@@ -3598,13 +3713,13 @@
         }
       ],
       "ratings": {
-        "avg": 3.671641791044776
+        "avg": 3.6785714285714284
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 16.3
+            "value": 18.3
           },
           {
             "label": "20th Century",
@@ -3612,7 +3727,7 @@
           },
           {
             "label": "Classical",
-            "value": 12.2
+            "value": 13.2
           },
           {
             "label": "World",
@@ -3635,8 +3750,8 @@
           },
           {
             "label": "Romantic",
-            "value": 3.88,
-            "count": 18
+            "value": 3.89,
+            "count": 20
           },
           {
             "label": "Contemporary",
@@ -3655,8 +3770,8 @@
           },
           {
             "label": "Classical",
-            "value": 3,
-            "count": 12
+            "value": 3.05,
+            "count": 13
           }
         ],
         "byComposer": [
@@ -3673,15 +3788,19 @@
             "value": 4.1
           },
           {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 4.1
+          },
+          {
             "label": "Fryderyk Chopin",
             "value": 3.4
           },
           {
-            "label": "Wolfgang Amadeus Mozart",
-            "value": 3.1
+            "label": "Maurice Ravel",
+            "value": 3
           },
           {
-            "label": "Maurice Ravel",
+            "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3
           },
           {
@@ -3702,10 +3821,6 @@
           },
           {
             "label": "Felix Mendelssohn",
-            "value": 2
-          },
-          {
-            "label": "Gustav Mahler",
             "value": 2
           }
         ],
@@ -3744,6 +3859,11 @@
             "label": "Manuel de Falla",
             "value": 4,
             "count": 2
+          },
+          {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 3.83,
+            "count": 3
           },
           {
             "label": "I Wayan Sudirana",
@@ -3772,8 +3892,8 @@
           },
           {
             "label": "Wolfgang Amadeus Mozart",
-            "value": 3.17,
-            "count": 3
+            "value": 3.25,
+            "count": 4
           },
           {
             "label": "Sergei Rachmaninoff",
@@ -3839,7 +3959,7 @@
         "byVenue": [
           {
             "label": "HK Cultural Centre Concert Hall",
-            "value": 14
+            "value": 15
           },
           {
             "label": "HK City Hall Concert Hall",
@@ -3873,11 +3993,373 @@
           },
           {
             "label": "3.5",
-            "value": 15
+            "value": 17
           },
           {
             "label": "4",
             "value": 23
+          },
+          {
+            "label": "4.5",
+            "value": 8
+          },
+          {
+            "label": "5",
+            "value": 4
+          }
+        ]
+      },
+      "repeatedWorks": [
+        {
+          "title": "Ludwig van Beethoven — Piano Concerto No. 5 \"Emperor\"",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-05-23",
+              "conductor": "Francois-Frederic Guy"
+            },
+            {
+              "date": "2026-06-02",
+              "conductor": "Andris Nelsons"
+            }
+          ]
+        },
+        {
+          "title": "Sergei Rachmaninoff — Piano Concerto No. 2",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2025-09-27",
+              "conductor": "Long Yu"
+            },
+            {
+              "date": "2026-06-03",
+              "conductor": "Andris Nelsons"
+            }
+          ]
+        },
+        {
+          "title": "Wolfgang Amadeus Mozart — Piano Concerto No. 23 in A major",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-12-05",
+              "conductor": "KaJeng Wong"
+            },
+            {
+              "date": "2026-12-18",
+              "conductor": "Maxim Emelyanychev"
+            }
+          ]
+        }
+      ]
+    },
+    "none": {
+      "counts": {
+        "events": 21,
+        "programmes": 63,
+        "composers": 31,
+        "works": 60,
+        "orchestras": 6,
+        "years": 2
+      },
+      "dateRange": {
+        "from": "2025-05-08",
+        "to": "2026-12-18"
+      },
+      "stats": [
+        {
+          "label": "Events",
+          "value": 21
+        },
+        {
+          "label": "Pieces heard",
+          "value": 63
+        },
+        {
+          "label": "Avg rating",
+          "value": "3.7"
+        },
+        {
+          "label": "Composers",
+          "value": 31
+        },
+        {
+          "label": "Unique works",
+          "value": 60
+        },
+        {
+          "label": "Orchestras",
+          "value": 6
+        },
+        {
+          "label": "Years",
+          "value": 2
+        }
+      ],
+      "ratings": {
+        "avg": 3.693548387096774
+      },
+      "charts": {
+        "byPeriod": [
+          {
+            "label": "Romantic",
+            "value": 18.3
+          },
+          {
+            "label": "20th Century",
+            "value": 14.5
+          },
+          {
+            "label": "Classical",
+            "value": 13.2
+          },
+          {
+            "label": "Contemporary",
+            "value": 7.1
+          },
+          {
+            "label": "Post-Romantic",
+            "value": 7.1
+          }
+        ],
+        "byPeriodRating": [
+          {
+            "label": "Post-Romantic",
+            "value": 4.36,
+            "count": 7
+          },
+          {
+            "label": "Romantic",
+            "value": 3.89,
+            "count": 20
+          },
+          {
+            "label": "Contemporary",
+            "value": 3.71,
+            "count": 7
+          },
+          {
+            "label": "20th Century",
+            "value": 3.57,
+            "count": 16
+          },
+          {
+            "label": "Classical",
+            "value": 3.05,
+            "count": 13
+          }
+        ],
+        "byComposer": [
+          {
+            "label": "Ludwig van Beethoven",
+            "value": 9
+          },
+          {
+            "label": "Dmitri Shostakovich",
+            "value": 4.1
+          },
+          {
+            "label": "Esa-Pekka Salonen",
+            "value": 4.1
+          },
+          {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 4.1
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 3.4
+          },
+          {
+            "label": "Maurice Ravel",
+            "value": 3
+          },
+          {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 3
+          },
+          {
+            "label": "Richard Strauss",
+            "value": 3
+          },
+          {
+            "label": "Jean Sibelius",
+            "value": 2.1
+          },
+          {
+            "label": "Sergei Rachmaninoff",
+            "value": 2.1
+          },
+          {
+            "label": "Felix Mendelssohn",
+            "value": 2
+          },
+          {
+            "label": "Gustav Mahler",
+            "value": 2
+          }
+        ],
+        "byComposerRating": [
+          {
+            "label": "Jean Sibelius",
+            "value": 4.5,
+            "count": 2
+          },
+          {
+            "label": "Richard Strauss",
+            "value": 4.5,
+            "count": 3
+          },
+          {
+            "label": "Fryderyk Chopin",
+            "value": 4.25,
+            "count": 4
+          },
+          {
+            "label": "Dmitri Shostakovich",
+            "value": 4.17,
+            "count": 4
+          },
+          {
+            "label": "Felix Mendelssohn",
+            "value": 4,
+            "count": 2
+          },
+          {
+            "label": "Gustav Mahler",
+            "value": 4,
+            "count": 2
+          },
+          {
+            "label": "Manuel de Falla",
+            "value": 4,
+            "count": 2
+          },
+          {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 3.83,
+            "count": 3
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 3.75,
+            "count": 2
+          },
+          {
+            "label": "Esa-Pekka Salonen",
+            "value": 3.5,
+            "count": 4
+          },
+          {
+            "label": "Maurice Ravel",
+            "value": 3.5,
+            "count": 3
+          },
+          {
+            "label": "Wolfgang Amadeus Mozart",
+            "value": 3.25,
+            "count": 4
+          },
+          {
+            "label": "Sergei Rachmaninoff",
+            "value": 3,
+            "count": 2
+          },
+          {
+            "label": "Ludwig van Beethoven",
+            "value": 2.93,
+            "count": 9
+          }
+        ],
+        "byConductor": [
+          {
+            "label": "Tarmo Peltokoski",
+            "value": 4
+          },
+          {
+            "label": "Andris Nelsons",
+            "value": 2
+          },
+          {
+            "label": "Francois-Frederic Guy",
+            "value": 2
+          },
+          {
+            "label": "Christoph Koncz",
+            "value": 1
+          },
+          {
+            "label": "Esa-Pekka Salonen",
+            "value": 1
+          },
+          {
+            "label": "Hannu Lintu",
+            "value": 1
+          },
+          {
+            "label": "Kahchun Wong",
+            "value": 1
+          },
+          {
+            "label": "KaJeng Wong",
+            "value": 1
+          },
+          {
+            "label": "Lio Kuokman",
+            "value": 1
+          },
+          {
+            "label": "Long Yu",
+            "value": 1
+          },
+          {
+            "label": "Manfred Honeck",
+            "value": 1
+          },
+          {
+            "label": "Matthew Rowe",
+            "value": 1
+          }
+        ],
+        "byVenue": [
+          {
+            "label": "HK Cultural Centre Concert Hall",
+            "value": 15
+          },
+          {
+            "label": "HK City Hall Concert Hall",
+            "value": 3
+          },
+          {
+            "label": "Shenzhen Concert Hall",
+            "value": 2
+          },
+          {
+            "label": "HK Cultural Centre Grand Theatre",
+            "value": 1
+          }
+        ],
+        "byRating": [
+          {
+            "label": "2",
+            "value": 1
+          },
+          {
+            "label": "2.5",
+            "value": 6
+          },
+          {
+            "label": "3",
+            "value": 8
+          },
+          {
+            "label": "3.5",
+            "value": 15
+          },
+          {
+            "label": "4",
+            "value": 21
           },
           {
             "label": "4.5",
@@ -3917,347 +4399,18 @@
               "conductor": "Andris Nelsons"
             }
           ]
-        }
-      ]
-    },
-    "none": {
-      "counts": {
-        "events": 20,
-        "programmes": 60,
-        "composers": 31,
-        "works": 58,
-        "orchestras": 6,
-        "years": 2
-      },
-      "dateRange": {
-        "from": "2025-05-08",
-        "to": "2026-12-13"
-      },
-      "stats": [
-        {
-          "label": "Events",
-          "value": 20
         },
         {
-          "label": "Pieces heard",
-          "value": 60
-        },
-        {
-          "label": "Avg rating",
-          "value": "3.7"
-        },
-        {
-          "label": "Composers",
-          "value": 31
-        },
-        {
-          "label": "Unique works",
-          "value": 58
-        },
-        {
-          "label": "Orchestras",
-          "value": 6
-        },
-        {
-          "label": "Years",
-          "value": 2
-        }
-      ],
-      "ratings": {
-        "avg": 3.6864406779661016
-      },
-      "charts": {
-        "byPeriod": [
-          {
-            "label": "Romantic",
-            "value": 16.3
-          },
-          {
-            "label": "20th Century",
-            "value": 14.5
-          },
-          {
-            "label": "Classical",
-            "value": 12.2
-          },
-          {
-            "label": "Contemporary",
-            "value": 7.1
-          },
-          {
-            "label": "Post-Romantic",
-            "value": 7.1
-          }
-        ],
-        "byPeriodRating": [
-          {
-            "label": "Post-Romantic",
-            "value": 4.36,
-            "count": 7
-          },
-          {
-            "label": "Romantic",
-            "value": 3.88,
-            "count": 18
-          },
-          {
-            "label": "Contemporary",
-            "value": 3.71,
-            "count": 7
-          },
-          {
-            "label": "20th Century",
-            "value": 3.57,
-            "count": 16
-          },
-          {
-            "label": "Classical",
-            "value": 3,
-            "count": 12
-          }
-        ],
-        "byComposer": [
-          {
-            "label": "Ludwig van Beethoven",
-            "value": 9
-          },
-          {
-            "label": "Dmitri Shostakovich",
-            "value": 4.1
-          },
-          {
-            "label": "Esa-Pekka Salonen",
-            "value": 4.1
-          },
-          {
-            "label": "Fryderyk Chopin",
-            "value": 3.4
-          },
-          {
-            "label": "Wolfgang Amadeus Mozart",
-            "value": 3.1
-          },
-          {
-            "label": "Maurice Ravel",
-            "value": 3
-          },
-          {
-            "label": "Richard Strauss",
-            "value": 3
-          },
-          {
-            "label": "Jean Sibelius",
-            "value": 2.1
-          },
-          {
-            "label": "Sergei Rachmaninoff",
-            "value": 2.1
-          },
-          {
-            "label": "Felix Mendelssohn",
-            "value": 2
-          },
-          {
-            "label": "Gustav Mahler",
-            "value": 2
-          },
-          {
-            "label": "Johannes Brahms",
-            "value": 1.3
-          }
-        ],
-        "byComposerRating": [
-          {
-            "label": "Jean Sibelius",
-            "value": 4.5,
-            "count": 2
-          },
-          {
-            "label": "Richard Strauss",
-            "value": 4.5,
-            "count": 3
-          },
-          {
-            "label": "Fryderyk Chopin",
-            "value": 4.25,
-            "count": 4
-          },
-          {
-            "label": "Dmitri Shostakovich",
-            "value": 4.17,
-            "count": 4
-          },
-          {
-            "label": "Felix Mendelssohn",
-            "value": 4,
-            "count": 2
-          },
-          {
-            "label": "Gustav Mahler",
-            "value": 4,
-            "count": 2
-          },
-          {
-            "label": "Manuel de Falla",
-            "value": 4,
-            "count": 2
-          },
-          {
-            "label": "Johannes Brahms",
-            "value": 3.75,
-            "count": 2
-          },
-          {
-            "label": "Esa-Pekka Salonen",
-            "value": 3.5,
-            "count": 4
-          },
-          {
-            "label": "Maurice Ravel",
-            "value": 3.5,
-            "count": 3
-          },
-          {
-            "label": "Wolfgang Amadeus Mozart",
-            "value": 3.17,
-            "count": 3
-          },
-          {
-            "label": "Sergei Rachmaninoff",
-            "value": 3,
-            "count": 2
-          },
-          {
-            "label": "Ludwig van Beethoven",
-            "value": 2.93,
-            "count": 9
-          }
-        ],
-        "byConductor": [
-          {
-            "label": "Tarmo Peltokoski",
-            "value": 4
-          },
-          {
-            "label": "Andris Nelsons",
-            "value": 2
-          },
-          {
-            "label": "Francois-Frederic Guy",
-            "value": 2
-          },
-          {
-            "label": "Christoph Koncz",
-            "value": 1
-          },
-          {
-            "label": "Esa-Pekka Salonen",
-            "value": 1
-          },
-          {
-            "label": "Hannu Lintu",
-            "value": 1
-          },
-          {
-            "label": "Kahchun Wong",
-            "value": 1
-          },
-          {
-            "label": "KaJeng Wong",
-            "value": 1
-          },
-          {
-            "label": "Lio Kuokman",
-            "value": 1
-          },
-          {
-            "label": "Long Yu",
-            "value": 1
-          },
-          {
-            "label": "Manfred Honeck",
-            "value": 1
-          },
-          {
-            "label": "Matthew Rowe",
-            "value": 1
-          }
-        ],
-        "byVenue": [
-          {
-            "label": "HK Cultural Centre Concert Hall",
-            "value": 14
-          },
-          {
-            "label": "HK City Hall Concert Hall",
-            "value": 3
-          },
-          {
-            "label": "Shenzhen Concert Hall",
-            "value": 2
-          },
-          {
-            "label": "HK Cultural Centre Grand Theatre",
-            "value": 1
-          }
-        ],
-        "byRating": [
-          {
-            "label": "2",
-            "value": 1
-          },
-          {
-            "label": "2.5",
-            "value": 6
-          },
-          {
-            "label": "3",
-            "value": 8
-          },
-          {
-            "label": "3.5",
-            "value": 13
-          },
-          {
-            "label": "4",
-            "value": 21
-          },
-          {
-            "label": "4.5",
-            "value": 6
-          },
-          {
-            "label": "5",
-            "value": 4
-          }
-        ]
-      },
-      "repeatedWorks": [
-        {
-          "title": "Ludwig van Beethoven — Piano Concerto No. 5 \"Emperor\"",
+          "title": "Wolfgang Amadeus Mozart — Piano Concerto No. 23 in A major",
           "count": 2,
           "performances": [
             {
-              "date": "2026-05-23",
-              "conductor": "Francois-Frederic Guy"
+              "date": "2026-12-05",
+              "conductor": "KaJeng Wong"
             },
             {
-              "date": "2026-06-02",
-              "conductor": "Andris Nelsons"
-            }
-          ]
-        },
-        {
-          "title": "Sergei Rachmaninoff — Piano Concerto No. 2",
-          "count": 2,
-          "performances": [
-            {
-              "date": "2025-09-27",
-              "conductor": "Long Yu"
-            },
-            {
-              "date": "2026-06-03",
-              "conductor": "Andris Nelsons"
+              "date": "2026-12-18",
+              "conductor": "Maxim Emelyanychev"
             }
           ]
         }
