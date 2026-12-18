@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:01:15.796Z",
+  "generatedAt": "2026-12-18T18:54:22.353Z",
   "counts": {
     "events": 26,
     "programmes": 89,
@@ -405,6 +405,35 @@
         {
           "date": "2026-12-18",
           "conductor": "Maxim Emelyanychev"
+        }
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "recording_id": "1",
+      "order": 1,
+      "composer": "Sibelius",
+      "composer_full": "Jean Sibelius",
+      "work_title": "Symphony No. 5",
+      "album_title": "Sibelius: Symphony No. 5",
+      "album_artist": "Esa-Pekka Salonen & San Francisco Symphony",
+      "album_year": "2023",
+      "apple_music_url": "https://music.apple.com/hk/album/sibelius-symphony-no-5/1710639322",
+      "cover": "img/recordings/1710639322.jpg",
+      "note": "Test entry — chosen recording for Sibelius 5. Salonen has shaped how I hear this symphony since the HK Phil concert; this San Francisco account keeps that clarity and glow. Replace or delete this test row anytime.",
+      "tags": [
+        "test"
+      ],
+      "heard_count": 1,
+      "best_rating": 5,
+      "period": "Post-Romantic",
+      "performances": [
+        {
+          "concert_id": "3",
+          "date": "2026-05-01",
+          "conductor": "Esa-Pekka Salonen",
+          "rating": 5
         }
       ]
     }

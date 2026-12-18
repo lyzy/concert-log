@@ -9,8 +9,11 @@
 const fs = require("fs");
 const path = require("path");
 const { parseCSV, normalizeDate } = require("../lib/parse");
+const appleMusic = require("../lib/apple-music");
+const { workKey } = require("../lib/recordings");
 
 const DATA_DIR = path.join(__dirname, "..", "data");
+const DOCS_DIR = path.join(__dirname, "..", "docs");
 
 let errors = 0;
 let warnings = 0;
@@ -119,6 +122,80 @@ function main() {
     if (!cIds.has(r[0])) err("programmes.csv line " + (i + 2) + ": concert_id " + r[0] + " not found in concerts.csv");
   });
   ok(concerts.data.length + " concerts, " + programmes.data.length + " programmes");
+
+  const rPath = path.join(DATA_DIR, "recordings.csv");
+  if (fs.existsSync(rPath)) {
+    const rBuf = fs.readFileSync(rPath);
+    checkEncoding("recordings.csv", rBuf);
+    console.log("\nrecordings.csv structure");
+    const recordings = checkStructure("recordings.csv", parseCSV(rBuf.toString("utf8")), 12, true);
+    const ridx = name => colIndex(recordings.header, name);
+    const iOrder = ridx("order");
+    const iComposer = ridx("composer");
+    const iComposerFull = ridx("composer_full");
+    const iWork = ridx("work_title");
+    const iAlbum = ridx("album_title");
+    const iArtist = ridx("album_artist");
+    const iUrl = ridx("apple_music_url");
+    const iCover = ridx("cover");
+
+    const pH = programmes.header;
+    const pc = colIndex(pH, "composer");
+    const pcf = colIndex(pH, "composer_full");
+    const pwt = colIndex(pH, "work_title");
+    const psec = colIndex(pH, "section");
+    const heardKeys = new Set(programmes.data
+      .filter(r => !/^encore\b/i.test(String(r[psec] || "").trim()))
+      .map(r => workKey(r[pc] || r[pcf], r[pwt]))
+      .filter(Boolean));
+
+    const seenWork = new Map();
+    recordings.data.forEach((r, i) => {
+      const line = i + 2;
+      const order = String(r[iOrder] || "").trim();
+      if (order !== "" && !/^[1-9]\d*$/.test(order)) {
+        warn("line " + line + ": order '" + order + "' should be a positive integer");
+      }
+      const composer = String(r[iComposer] || "").trim();
+      const composerFull = String(r[iComposerFull] || "").trim();
+      const work = String(r[iWork] || "").trim();
+      if (!composer || !work) err("line " + line + ": composer and work_title are required");
+      if (!composerFull) warn("line " + line + ": composer_full is empty");
+      if (!String(r[iAlbum] || "").trim()) warn("line " + line + ": album_title is empty");
+      if (!String(r[iArtist] || "").trim()) warn("line " + line + ": album_artist is empty");
+
+      const url = String(r[iUrl] || "").trim();
+      try {
+        appleMusic.parseAlbumUrl(url);
+      } catch (e) {
+        err("line " + line + ": " + e.message);
+      }
+
+      if (composer && work) {
+        const key = workKey(composer, work);
+        if (seenWork.has(key)) {
+          err("line " + line + ": duplicate work key (already in recordings.csv line " + seenWork.get(key) + ")");
+        } else {
+          seenWork.set(key, line);
+        }
+        if (!heardKeys.has(key)) {
+          warn("line " + line + ": '" + composer + " — " + work + "' does not match any non-encore programme (not heard live)");
+        }
+      }
+
+      const cover = String(r[iCover] || "").trim();
+      if (cover) {
+        if (path.isAbsolute(cover) || cover.split(/[\\/]/).indexOf("..") !== -1) {
+          err("line " + line + ": cover must be a relative path inside docs/");
+        } else if (!fs.existsSync(path.join(DOCS_DIR, cover))) {
+          err("line " + line + ": cover file not found: docs/" + cover);
+        }
+      }
+    });
+    ok(recordings.data.length + " recordings");
+  } else {
+    warn("recordings.csv not found (skipped)");
+  }
 
   console.log("\n----------------------------------------");
   console.log(errors + " error(s), " + warnings + " warning(s)");

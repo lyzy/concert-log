@@ -25,9 +25,13 @@ const d = buildDataset();
 
 const uniq = arr => Array.from(new Set(arr.filter(Boolean)));
 
+const recordings = d.recordings || [];
+
 const dataCats = {
-  composers: uniq(d.programmes.map(p => p.composer_full || p.composer)),
-  works: uniq(d.programmes.map(p => p.work_title)),
+  composers: uniq(d.programmes.map(p => p.composer_full || p.composer)
+    .concat(recordings.map(r => r.composer_full || r.composer))),
+  works: uniq(d.programmes.map(p => p.work_title)
+    .concat(recordings.map(r => r.work_title))),
   conductors: uniq(d.concerts.map(c => c.conductor).concat(d.programmes.map(p => p.conductor))),
   orchestras: uniq(d.concerts.map(c => c.orchestra)),
   venues: uniq(d.concerts.map(c => c.venue_display)),

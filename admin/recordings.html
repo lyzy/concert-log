@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Concert Log — Record Shelf Editor</title>
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<header class="bar">
+  <h1>Record Shelf — Editor</h1>
+  <div class="bar-right">
+    <a href="/admin/">Events</a>
+    <a href="/api/admin/csv?file=recordings" target="_blank">CSV: recordings</a>
+    <a href="/" target="_blank">View site</a>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+    <button id="newBtn" type="button" class="primary">+ New recording</button>
+    <input id="listFilter" class="search" type="search" placeholder="Filter shelf…">
+    <ul id="recordingList"></ul>
+  </aside>
+
+  <section class="editor">
+    <div class="editor-head">
+      <h2 id="editorTitle">New recording</h2>
+    </div>
+
+    <div class="fields">
+      <input id="rec-id" type="hidden">
+      <div class="field">
+        <label for="workSearch">Find a heard work</label>
+        <input id="workSearch" type="search" placeholder="Filter by composer, work, period…">
+      </div>
+      <div class="field">
+        <label for="workSelect">Work (heard live)</label>
+        <select id="workSelect"></select>
+        <span id="workHint" class="hint"></span>
+      </div>
+      <div class="field">
+        <label for="f-order">Order (1 = top pick)</label>
+        <input id="f-order" data-key="order" type="number" min="1" step="1" placeholder="auto">
+      </div>
+      <div class="field">
+        <label for="f-composer">Composer (surname)</label>
+        <input id="f-composer" data-key="composer" type="text" readonly>
+      </div>
+      <div class="field">
+        <label for="f-composer_full">Composer full name</label>
+        <input id="f-composer_full" data-key="composer_full" type="text" readonly>
+      </div>
+      <div class="field">
+        <label for="f-work_title">Work title</label>
+        <input id="f-work_title" data-key="work_title" type="text" readonly>
+      </div>
+      <div class="field wide">
+        <label for="f-apple_music_url">Apple Music album URL</label>
+        <div class="lookup-line">
+          <input id="f-apple_music_url" data-key="apple_music_url" type="text" placeholder="https://music.apple.com/hk/album/…/123456789">
+          <button id="lookupBtn" type="button">Fetch album info</button>
+        </div>
+        <span id="lookupStatus" class="hint"></span>
+      </div>
+      <div class="field">
+        <label for="f-album_title">Album title</label>
+        <input id="f-album_title" data-key="album_title" type="text">
+      </div>
+      <div class="field">
+        <label for="f-album_artist">Album artist / performers</label>
+        <input id="f-album_artist" data-key="album_artist" type="text">
+      </div>
+      <div class="field">
+        <label for="f-album_year">Album year</label>
+        <input id="f-album_year" data-key="album_year" type="text">
+      </div>
+      <div class="field">
+        <label for="f-cover">Cover path (auto on save after fetch)</label>
+        <input id="f-cover" data-key="cover" type="text" placeholder="img/recordings/…jpg">
+      </div>
+      <div class="field wide">
+        <label>Cover preview</label>
+        <div id="coverPreview" class="cover-preview"><span class="hint">No cover</span></div>
+      </div>
+      <div class="field wide">
+        <label for="f-note">Note (Markdown)</label>
+        <textarea id="f-note" data-key="note"></textarea>
+        <div class="md-hint">Why it matters / why this recording. Markdown: **bold**, *italic*, links.</div>
+        <div class="md-preview" id="notePreview"></div>
+      </div>
+      <div class="field wide">
+        <label for="f-tags">Tags (optional, reserved)</label>
+        <input id="f-tags" data-key="tags" type="text" placeholder="favorite; milestone">
+        <span class="hint">Semicolon-separated; not displayed on the site yet.</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="saveBtn" type="button" class="primary">Save</button>
+      <span id="status" class="status" role="status" aria-live="polite"></span>
+      <button id="deleteBtn" type="button" class="danger">Delete recording</button>
+      <span class="hint">Ctrl/Cmd+S saves.</span>
+    </div>
+  </section>
+</main>
+
+<script src="/js/markdown.js"></script>
+<script src="/admin/recordings.js"></script>
+</body>
+</html>

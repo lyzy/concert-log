@@ -77,6 +77,13 @@ window.ConcertI18n = (function () {
       "period.Contemporary": "Contemporary",
       "period.World": "World",
 
+      "shelf.title": "Record Shelf",
+      "shelf.intro": "Works I've heard live, paired with the recording I keep returning to.",
+      "shelf.pick": "My Pick",
+      "shelf.heard": "Heard live",
+      "shelf.best": "Best live",
+      "shelf.listen": "Apple Music",
+
       "footer.source": "Source",
       "overlay.title": "Couldn\u2019t load the concert data",
       "overlay.msg": "The dataset could not be fetched.",
@@ -166,6 +173,13 @@ window.ConcertI18n = (function () {
       "period.20th Century": "20世纪",
       "period.Contemporary": "当代",
       "period.World": "世界音乐",
+
+      "shelf.title": "唱片架",
+      "shelf.intro": "现场听过的作品，以及我反复回到的那张录音。",
+      "shelf.pick": "首选",
+      "shelf.heard": "现场听过",
+      "shelf.best": "现场最佳",
+      "shelf.listen": "Apple Music",
 
       "footer.source": "数据来源",
       "overlay.title": "无法加载演出数据",

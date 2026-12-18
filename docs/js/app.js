@@ -132,11 +132,17 @@
     });
   }
 
+  function renderScrollChart(id, html) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.innerHTML = '<div class="chart-scroll" tabindex="0" role="region">' + html + '</div>';
+  }
+
   function renderComposerRating() {
     var v = statsView();
     if (!v) return;
-    document.getElementById("chartComposerRating").innerHTML =
-      Charts.hBar(localizeBy(v.charts.byComposerRating || [], "composers"), "var(--chart-6)", 0, 5);
+    renderScrollChart("chartComposerRating",
+      Charts.hBar(localizeBy(v.charts.byComposerRating || [], "composers"), "var(--chart-6)", 0, 5));
   }
 
   function renderCharts() {
@@ -145,9 +151,11 @@
     var ch = v.charts;
     document.getElementById("chartPeriodRating").innerHTML = Charts.hBar(localizePeriods(ch.byPeriodRating), "var(--chart-1)", 0, 5);
     document.getElementById("chartPeriod").innerHTML = Charts.donut(localizePeriods(ch.byPeriod));
-    document.getElementById("chartComposer").innerHTML = Charts.hBar(localizeBy(ch.byComposer, "composers"), "var(--chart-2)", 12);
+    renderScrollChart("chartComposer",
+      Charts.hBar(localizeBy(ch.byComposer, "composers"), "var(--chart-2)", 12));
     renderComposerRating();
-    document.getElementById("chartConductor").innerHTML = Charts.hBar(localizeBy(ch.byConductor, "conductors"), "var(--chart-3)", 12);
+    renderScrollChart("chartConductor",
+      Charts.hBar(localizeBy(ch.byConductor, "conductors"), "var(--chart-3)", 12));
     document.getElementById("chartVenue").innerHTML = Charts.hBar(localizeBy(ch.byVenue, "venues"), "var(--chart-4)", 8);
     document.getElementById("chartRating").innerHTML = Charts.vBar(ch.byRating, "var(--chart-5)");
   }
@@ -171,6 +179,71 @@
              '<span>' + esc(related) + '</span></div>' +
              '<span class="badge">' + w.count + '\u00d7</span></li>';
     }).join("") + '</ul>';
+  }
+
+  var APPLE_ICON = '<svg class="rec-apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.42 2.2-1.25 3.02-.84.82-1.93 1.29-3.02 1.2-.11-1.07.4-2.2 1.2-3.01.84-.86 2.1-1.37 3.07-1.21zM20.9 17.2c-.55 1.27-.82 1.84-1.54 2.96-1 1.56-2.42 3.5-4.17 3.51-1.56.02-1.96-1.02-4.08-1.01-2.12.01-2.56 1.03-4.12 1.01-1.75-.02-3.09-1.77-4.09-3.33-2.8-4.36-3.1-9.48-1.37-12.2 1.23-1.94 3.17-3.07 4.99-3.07 1.85 0 3.02 1.02 4.55 1.02 1.49 0 2.4-1.02 4.55-1.02 1.62 0 3.34.89 4.57 2.42-4.02 2.2-3.37 7.94.76 9.71z"/></svg>';
+
+  function shelfCover(rec) {
+    var initial = String(rec.composer_full || rec.composer || "?").trim().charAt(0).toUpperCase();
+    var fallback = '<div class="rec-cover-fallback" aria-hidden="true"><span>' + esc(initial || "?") + '</span></div>';
+    if (!rec.cover) return '<div class="rec-cover">' + fallback + '</div>';
+    return '<div class="rec-cover"><img class="rec-cover-img" loading="lazy" src="' + esc(rec.cover) +
+      '" alt="' + esc(rec.album_title || rec.work_title || "") + '">' + fallback + '</div>';
+  }
+
+  function renderShelf() {
+    var section = document.getElementById("recordingsSection");
+    var grid = document.getElementById("recordingsGrid");
+    if (!section || !grid) return;
+    var list = (fullDataset && fullDataset.recordings) || [];
+    if (!list.length) {
+      section.hidden = true;
+      grid.innerHTML = "";
+      return;
+    }
+    section.hidden = false;
+    grid.innerHTML = list.map(function (r, i) {
+      var pick = i === 0;
+      var order = r.order == null ? (i + 1) : r.order;
+      var orderLabel = order < 10 ? "0" + order : String(order);
+      var period = r.period ? '<span class="pill">' + esc(periodLabel(r.period)) + '</span>' : "";
+      var note = String(r.note || "").trim() ? '<div class="rec-note">' + reviewHtml(r.note) + '</div>' : "";
+      var heard = "";
+      if (r.heard_count > 0) {
+        heard = '<span class="rec-heard">' + esc(I18n.t("shelf.heard")) + ' ' + esc(r.heard_count) + '\u00d7';
+        if (r.best_rating != null) {
+          heard += ' \u00b7 ' + esc(I18n.t("shelf.best")) + ' ' + stars(r.best_rating);
+        }
+        heard += '</span>';
+      }
+      var album = String(r.album_title || "").trim();
+      var perf = [r.album_artist, r.album_year]
+        .filter(function (x) { return String(x || "").trim(); })
+        .map(function (x) { return esc(x); })
+        .join(" \u00b7 ");
+      var url = /^https:\/\//i.test(String(r.apple_music_url || "")) ? r.apple_music_url : "#";
+      return '<article class="rec-card' + (pick ? ' rec-pick' : '') + '">' +
+        shelfCover(r) +
+        '<div class="rec-body">' +
+          '<div class="rec-top"><span class="rec-order">' + esc(orderLabel) + '</span>' + period +
+            (pick ? '<span class="rec-pick-badge">' + esc(I18n.t("shelf.pick")) + '</span>' : '') +
+          '</div>' +
+          '<h3 class="rec-work">' + esc(td("works", r.work_title)) + '</h3>' +
+          '<div class="rec-composer">' + esc(td("composers", r.composer_full || r.composer)) + '</div>' +
+          (album ? '<div class="rec-album">' + esc(album) + '</div>' : '') +
+          (perf ? '<div class="rec-perf">' + perf + '</div>' : '') +
+          note +
+          '<div class="rec-foot">' + heard +
+            '<a class="rec-link" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
+              APPLE_ICON + '<span>' + esc(I18n.t("shelf.listen")) + '</span><span aria-hidden="true">\u2197</span>' +
+            '</a>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+    }).join("");
+    Array.prototype.forEach.call(grid.querySelectorAll(".rec-cover-img"), function (img) {
+      img.addEventListener("error", function () { img.style.display = "none"; });
+    });
   }
 
   function stars(rating) {
@@ -379,6 +452,7 @@
     renderFilters();
     renderCharts();
     renderRepeated();
+    renderShelf();
     renderTable(document.getElementById("search").value || "");
     revealCards();
   }

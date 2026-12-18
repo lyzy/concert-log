@@ -11,6 +11,8 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 const { buildDataset } = require("./lib/dataset");
+const { heardWorks } = require("./lib/recordings");
+const appleMusic = require("./lib/apple-music");
 const store = require("./lib/admin-store");
 
 const ROOT = __dirname;
@@ -60,6 +62,9 @@ const MIME = {
   ".md": "text/markdown; charset=utf-8",
   ".svg": "image/svg+xml",
   ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".webp": "image/webp",
   ".ico": "image/x-icon"
 };
 
@@ -201,6 +206,86 @@ function handle(req, res) {
       return sendLocalJson(res, { ok: ok });
     }
 
+    if (url === "/api/admin/recordings" && req.method === "GET") {
+      return sendLocalJson(res, {
+        recordings: dataset.recordings || [],
+        works: heardWorks(dataset.concerts, dataset.programmes)
+      });
+    }
+
+    if (url === "/api/admin/recordings/lookup" && req.method === "POST") {
+      return readBody(req, function (err, body) {
+        if (err) return sendLocalJson(res, { error: "invalid JSON" }, 400);
+        let parsed;
+        try {
+          parsed = appleMusic.parseAlbumUrl(body.url);
+        } catch (e) {
+          return sendLocalJson(res, { error: e.message }, 400);
+        }
+        appleMusic.lookupAlbum(parsed.albumId, parsed.store).then(function (meta) {
+          if (!meta.apple_music_url) meta.apple_music_url = parsed.url;
+          return sendLocalJson(res, Object.assign({
+            ok: true,
+            store: parsed.store,
+            album_id: parsed.albumId,
+            parsed_url: parsed.url
+          }, meta));
+        }).catch(function (e) {
+          return sendLocalJson(res, { error: e.message }, 502);
+        });
+      });
+    }
+
+    if (url === "/api/admin/recordings/save" && req.method === "POST") {
+      return readBody(req, function (err, body) {
+        if (err) return sendLocalJson(res, { error: "invalid JSON" }, 400);
+        const rec = body.recording || {};
+        let parsed;
+        try {
+          parsed = appleMusic.parseAlbumUrl(rec.apple_music_url);
+        } catch (e) {
+          return sendLocalJson(res, { error: e.message }, 400);
+        }
+        const artworkUrl = String(body.artwork_url || "").trim();
+        let warning = "";
+
+        const finish = function () {
+          try {
+            const result = store.saveRecording(DATA_DIR, rec);
+            reloadDataset();
+            const out = { ok: true, recording_id: result.recording_id, order: result.order, cover: rec.cover || "" };
+            if (warning) out.warning = warning;
+            return sendLocalJson(res, out);
+          } catch (e) {
+            return sendLocalJson(res, { error: e.message }, 400);
+          }
+        };
+
+        if (!String(rec.cover || "").trim() && artworkUrl) {
+          const filename = parsed.albumId + ".jpg";
+          const destDir = path.join(PUBLIC_DIR, "img", "recordings");
+          appleMusic.downloadCover(artworkUrl, destDir, filename).then(function () {
+            rec.cover = "img/recordings/" + filename;
+            finish();
+          }).catch(function (e) {
+            warning = "Cover download failed: " + e.message;
+            finish();
+          });
+        } else {
+          finish();
+        }
+      });
+    }
+
+    if (url === "/api/admin/recordings" && req.method === "DELETE") {
+      const q = new URL(req.url, "http://local").searchParams;
+      const id = q.get("id");
+      if (!id) return sendLocalJson(res, { error: "id required" }, 400);
+      const ok = store.deleteRecording(DATA_DIR, id);
+      if (ok) reloadDataset();
+      return sendLocalJson(res, { ok: ok });
+    }
+
     return sendLocalJson(res, { error: "not found" }, 404);
   }
 
@@ -217,6 +302,10 @@ function handle(req, res) {
     return sendJson(res, dataset.programmes);
   }
 
+  if (url === "/api/recordings") {
+    return sendJson(res, dataset.recordings || []);
+  }
+
   if (url === "/api/stats") {
     return sendJson(res, {
       counts: dataset.counts,
@@ -229,7 +318,12 @@ function handle(req, res) {
   }
 
   if (url === "/api/health") {
-    return sendJson(res, { ok: true, concerts: dataset.concerts.length, programmes: dataset.programmes.length });
+    return sendJson(res, {
+      ok: true,
+      concerts: dataset.concerts.length,
+      programmes: dataset.programmes.length,
+      recordings: (dataset.recordings || []).length
+    });
   }
 
   if (url.startsWith("/api/")) {

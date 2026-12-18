@@ -12,11 +12,15 @@ concert-log/
 │                           #     /api/programmes, /api/stats, /api/health
 ├── lib/
 │   ├── parse.js            # Parses the CSV sources into row objects
-│   └── dataset.js          # Builds the dataset (concerts + programmes + stats)
+│   ├── dataset.js          # Builds the dataset (concerts + programmes + stats + recordings)
+│   ├── recordings.js       # Record-shelf work matching and heard-work hints
+│   ├── apple-music.js      # Apple Music URL parsing, iTunes lookup and cover download
+│   └── admin-store.js      # Local admin CSV read/write helpers
 │                           #   shared by the server (API) and the build script
 ├── data/
 │   ├── concerts.csv        # Source of truth — one row per event
-│   └── programmes.csv      # Source of truth — one row per piece
+│   ├── programmes.csv      # Source of truth — one row per piece
+│   └── recordings.csv      # Source of truth — chosen recording per important work
 ├── scripts/
 │   ├── build-data.js       # Generates docs/data/concert.json for static hosting
 │   └── validate-data.js    # Checks encoding, columns, dates, referential integrity
@@ -57,6 +61,7 @@ port it picked. Set the `PORT` environment variable to force a specific port.
 - `GET /api/dataset` — the full dataset
 - `GET /api/concerts` — concerts only
 - `GET /api/programmes` — programmes only
+- `GET /api/recordings` — chosen recordings (Record Shelf)
 - `GET /api/stats` — counts, stats, chart series, repeated works
 - `GET /api/health` — health check
 
@@ -74,6 +79,22 @@ and keeps a timestamped copy of the previous CSVs in `.backups/`.
   automatically.
 - The links at the top of the editor open the raw CSV at any time.
 - Deleting an event removes its rows from both CSVs (after a confirmation).
+
+### Record Shelf editor
+
+`http://localhost:3000/admin/recordings.html` (also linked from the top of `/admin`)
+manages `data/recordings.csv`:
+
+- Pick one of the works you have heard live (the dropdown shows best rating,
+  listen count and note hints), paste an Apple Music album URL, and click
+  **Fetch album info**. The local server queries Apple's public iTunes Lookup API
+  and fills the album title, artist, year and artwork.
+- Saving downloads the 600×600 cover into `docs/img/recordings/<albumId>.jpg`,
+  writes the CSV row, backs up the previous CSV in `.backups/`, and rebuilds
+  `docs/data/concert.json`. If the cover download fails the row still saves.
+- One row per work; importance is curated by you via `order` and `note`.
+  `order=1` is shown as **My Pick**. The optional `tags` column is reserved
+  (semicolon-separated) but not displayed yet.
 
 After editing, commit and push to publish the change.
 
@@ -140,8 +161,10 @@ The site has an **EN / 中文** switch (top right). Two layers are translated:
 
 - **Interface** — `docs/js/i18n.js` (headings, labels, buttons, messages, periods).
 - **Data** — `docs/js/i18n-data.js` (composers, works, conductors, orchestras,
-  venues, soloists). A value with no entry falls back to the original English, so
-  the Chinese view never breaks.
+  venues, soloists; recordings' composer/work titles are checked too). Album
+  metadata and Record Shelf notes are not translated, like concert reviews. A
+  value with no entry falls back to the original English, so the Chinese view
+  never breaks.
 
 After adding events or pieces, check for gaps:
 
@@ -235,6 +258,35 @@ Reviews support a small Markdown subset: **bold**, *italic*, ~~strikethrough~~,
 | `tag` | text | Optional badge shown next to the work, e.g. `Opera` for opera excerpts | `Opera` |
 | `section` | text | `Encore` (or `Encore 1`, `Encore 2`) for encore pieces; blank for the announced programme | `Encore` |
 | `weight` | number | Statistical weight for the composer/period charts: empty = auto (0.1 for encores and `tag = Opera` excerpts, else 1); a number overrides (0 < weight ≤ 1) | `0.1` |
+
+### recordings.csv
+
+The Record Shelf (唱片架): one row per important work you have heard live and
+chosen a recording for. The frontend section is hidden while the file has no
+rows.
+
+| Column | Type | Description | Example |
+|--------|------|-------------|---------|
+| `recording_id` | integer | Unique ID (auto-increment) | `1` |
+| `order` | integer | Manual display order; `1` is the top pick / **My Pick** | `1` |
+| `composer` | text | Composer surname, matching `programmes.csv` | `Beethoven` |
+| `composer_full` | text | Composer full name | `Ludwig van Beethoven` |
+| `work_title` | text | Work title, matching `programmes.csv` | `Symphony No. 5` |
+| `album_title` | text | Chosen album title | `Beethoven: Symphonies Nos. 5 & 7` |
+| `album_artist` | text | Album performers | `Vienna Philharmonic & Carlos Kleiber` |
+| `album_year` | text | Album release year | `1995` |
+| `apple_music_url` | text | `https://music.apple.com/<store>/album/.../<id>` | `https://music.apple.com/hk/album/beethoven-symphonies-nos-5-7/1644892939` |
+| `cover` | text | Local cover path under `docs/` (auto-filled by the editor) | `img/recordings/1644892939.jpg` |
+| `note` | text | Personal note (Markdown subset) — why it matters / why this recording | `Live tension and clarity…` |
+| `tags` | text | Optional reserved labels, semicolon-separated; not displayed yet | `favorite; milestone` |
+
+The build derives `period`, `heard_count`, `best_rating` and `performances`
+from the concert log using the same work key as Repeated Works (`composer` +
+`work_title`, ignoring text after `:` for excerpts). Validation warns when a
+recording's work does not match any non-encore programme, and errors on
+duplicate works, invalid URLs or missing local cover files. Album metadata and
+notes stay exactly as entered; composer and work titles use the Chinese data
+dictionary.
 
 ### Piece weight
 
