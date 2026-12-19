@@ -7,8 +7,8 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <title>Concert Record</title>
-<link rel="stylesheet" href="css/themes.css?v=20261219b">
-<link rel="stylesheet" href="css/styles.css?v=20261219b">
+<link rel="stylesheet" href="css/themes.css?v=20261219c">
+<link rel="stylesheet" href="css/styles.css?v=20261219c">
 </head>
 <body>
 <div class="wrap">
@@ -132,10 +132,19 @@
   </div>
 </div>
 
-<script src="js/charts.js?v=20261219b"></script>
-<script src="js/i18n.js?v=20261219b"></script>
-<script src="js/i18n-data.js?v=20261219b"></script>
-<script src="js/markdown.js?v=20261219b"></script>
-<script src="js/app.js?v=20261219b"></script>
+<div class="modal" id="chartModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close="chart"></div>
+  <div class="modal-panel chart-modal-panel" role="dialog" aria-modal="true" aria-labelledby="chartModalTitle">
+    <button class="modal-close" id="chartModalClose" data-i18n-title="detail.close" data-i18n-aria="detail.close" title="Close" aria-label="Close">&times;</button>
+    <h3 class="chart-modal-title" id="chartModalTitle"></h3>
+    <div id="chartModalBody" class="chart-modal-body"></div>
+  </div>
+</div>
+
+<script src="js/charts.js?v=20261219c"></script>
+<script src="js/i18n.js?v=20261219c"></script>
+<script src="js/i18n-data.js?v=20261219c"></script>
+<script src="js/markdown.js?v=20261219c"></script>
+<script src="js/app.js?v=20261219c"></script>
 </body>
 </html>

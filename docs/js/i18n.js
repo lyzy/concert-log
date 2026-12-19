@@ -32,6 +32,7 @@ window.ConcertI18n = (function () {
       "chart.allPieces": "All Pieces",
       "chart.weightedNote": "Excerpts & encores count \u00d70.1",
       "chart.noData": "No data.",
+      "chart.expand": "Click to enlarge",
       "repeat.empty": "No work heard more than once yet.",
 
       "stat.events": "Events",
@@ -129,6 +130,7 @@ window.ConcertI18n = (function () {
       "chart.allPieces": "全部曲目",
       "chart.weightedNote": "节选与返场按 \u00d70.1 计",
       "chart.noData": "暂无数据。",
+      "chart.expand": "点击放大查看",
       "repeat.empty": "还没有重复听过的作品。",
 
       "stat.events": "场次",

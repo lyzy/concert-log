@@ -220,25 +220,52 @@ svg text { font-family: inherit; }
 .bar-value { fill: var(--text); font-size: 11px; font-weight: 600; }
 .row-label { fill: var(--text); font-size: 13.5px; }
 .row-value { fill: var(--text-muted); font-size: 12.5px; }
-.chart-scroll {
-  max-height: 310px;
+.chart-preview {
+  margin: -4px -4px 0;
+  padding: 4px 4px 2px;
+  border-radius: 8px;
+  cursor: zoom-in;
+  transition: background 0.15s ease;
+}
+.chart-preview:hover { background: var(--accent-soft); }
+.chart-preview:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chart-expand-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 4px;
+  color: var(--text-faint);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  transition: color 0.15s ease;
+}
+.chart-preview:hover .chart-expand-hint,
+.chart-preview:focus-visible .chart-expand-hint { color: var(--accent); }
+
+.chart-modal-panel { max-width: 920px; }
+.chart-modal-title { margin: 0 0 14px; padding-right: 40px; font-size: 16px; font-weight: 600; color: var(--text); }
+.chart-modal-body {
+  max-height: 72vh;
   overflow-y: auto;
   overflow-x: hidden;
-  padding-right: 4px;
+  padding-right: 6px;
   scrollbar-width: thin;
   scrollbar-color: var(--border) transparent;
-  border-radius: 6px;
 }
-.chart-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.chart-scroll::-webkit-scrollbar { width: 8px; }
-.chart-scroll::-webkit-scrollbar-track { background: transparent; }
-.chart-scroll::-webkit-scrollbar-thumb {
+.chart-modal-body:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.chart-modal-body::-webkit-scrollbar { width: 8px; }
+.chart-modal-body::-webkit-scrollbar-track { background: transparent; }
+.chart-modal-body::-webkit-scrollbar-thumb {
   background: var(--border);
   border: 2px solid transparent;
   background-clip: padding-box;
   border-radius: 999px;
 }
-.chart-scroll:hover::-webkit-scrollbar-thumb { background-color: var(--text-faint); }
+.chart-modal-body:hover::-webkit-scrollbar-thumb { background-color: var(--text-faint); }
+@media (prefers-reduced-motion: reduce) {
+  .chart-preview, .chart-expand-hint { transition: none; }
+}
 .donut-total { fill: var(--text); font-size: 24px; font-weight: 700; }
 .donut-caption { fill: var(--text-muted); font-size: 11px; }
 

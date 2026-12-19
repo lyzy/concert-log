@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:54:22.353Z",
+  "generatedAt": "2026-12-19T19:42:34.787Z",
   "counts": {
     "events": 26,
     "programmes": 89,
@@ -158,6 +158,166 @@
       {
         "label": "Felix Mendelssohn",
         "value": 2
+      },
+      {
+        "label": "Gustav Mahler",
+        "value": 2
+      },
+      {
+        "label": "I Wayan Sudirana",
+        "value": 2
+      },
+      {
+        "label": "Johannes Brahms",
+        "value": 1.3
+      },
+      {
+        "label": "Franz Schubert",
+        "value": 1.1
+      },
+      {
+        "label": "Robert Schumann",
+        "value": 1.1
+      },
+      {
+        "label": "Alberto Ginastera",
+        "value": 1
+      },
+      {
+        "label": "Antonín Dvořák",
+        "value": 1
+      },
+      {
+        "label": "Astor Piazzolla",
+        "value": 1
+      },
+      {
+        "label": "Béla Bartók",
+        "value": 1
+      },
+      {
+        "label": "Bohuslav Martinů",
+        "value": 1
+      },
+      {
+        "label": "Chenwei Wang",
+        "value": 1
+      },
+      {
+        "label": "Dani Howard",
+        "value": 1
+      },
+      {
+        "label": "Edvard Grieg",
+        "value": 1
+      },
+      {
+        "label": "Giacomo Puccini",
+        "value": 1
+      },
+      {
+        "label": "HANDS Percussion",
+        "value": 1
+      },
+      {
+        "label": "I Wayan Gandera",
+        "value": 1
+      },
+      {
+        "label": "I Wayan Sudirana & HANDS Percussion",
+        "value": 1
+      },
+      {
+        "label": "Igor Stravinsky",
+        "value": 1
+      },
+      {
+        "label": "Karol Szymanowski",
+        "value": 1
+      },
+      {
+        "label": "Modest Mussorgsky",
+        "value": 1
+      },
+      {
+        "label": "Nikolai Rimsky-Korsakov",
+        "value": 1
+      },
+      {
+        "label": "Pietro Mascagni",
+        "value": 1
+      },
+      {
+        "label": "Ralph Vaughan Williams",
+        "value": 1
+      },
+      {
+        "label": "Ruggero Leoncavallo",
+        "value": 1
+      },
+      {
+        "label": "Yao Chen",
+        "value": 1
+      },
+      {
+        "label": "Gaetano Donizetti",
+        "value": 0.3
+      },
+      {
+        "label": "Gioachino Rossini",
+        "value": 0.3
+      },
+      {
+        "label": "Manuel de Falla",
+        "value": 0.3
+      },
+      {
+        "label": "Charles Gounod",
+        "value": 0.2
+      },
+      {
+        "label": "Giuseppe Verdi",
+        "value": 0.2
+      },
+      {
+        "label": "Jacques Offenbach",
+        "value": 0.2
+      },
+      {
+        "label": "Franz Liszt",
+        "value": 0.1
+      },
+      {
+        "label": "Georges Bizet",
+        "value": 0.1
+      },
+      {
+        "label": "Ignacy Jan Paderewski",
+        "value": 0.1
+      },
+      {
+        "label": "Isaac Albéniz",
+        "value": 0.1
+      },
+      {
+        "label": "Johann Sebastian Bach",
+        "value": 0.1
+      },
+      {
+        "label": "José Serrano",
+        "value": 0.1
+      },
+      {
+        "label": "Jules Massenet",
+        "value": 0.1
+      },
+      {
+        "label": "Manuel Ponce",
+        "value": 0.1
+      },
+      {
+        "label": "Reveriano Soutullo & Juan Vert",
+        "value": 0.1
       }
     ],
     "byComposerRating": [
@@ -310,6 +470,26 @@
       {
         "label": "Manfred Honeck",
         "value": 1
+      },
+      {
+        "label": "Matthew Rowe",
+        "value": 1
+      },
+      {
+        "label": "Maxim Emelyanychev",
+        "value": 1
+      },
+      {
+        "label": "Michael Sanderling",
+        "value": 1
+      },
+      {
+        "label": "Michele Spotti",
+        "value": 1
+      },
+      {
+        "label": "Roberto Gianola",
+        "value": 1
       }
     ],
     "byVenue": [
@@ -433,6 +613,31 @@
           "concert_id": "3",
           "date": "2026-05-01",
           "conductor": "Esa-Pekka Salonen",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "recording_id": "2",
+      "order": 1,
+      "composer": "Schumann",
+      "composer_full": "Robert Schumann",
+      "work_title": "Symphony No. 1 \"Spring\"",
+      "album_title": "Schumann: Complete Symphonies",
+      "album_artist": "John Eliot Gardiner & Orchestre Révolutionnaire et Romantique",
+      "album_year": "1998",
+      "apple_music_url": "https://music.apple.com/hk/album/symphony-no-1-in-b-flat-op-38-spring-i-andante-un/1452565740",
+      "cover": "img/recordings/1452565740.jpg",
+      "note": "",
+      "tags": [],
+      "heard_count": 1,
+      "best_rating": 5,
+      "period": "Romantic",
+      "performances": [
+        {
+          "concert_id": "11",
+          "date": "2026-06-02",
+          "conductor": "Andris Nelsons",
           "rating": 5
         }
       ]
@@ -2558,7 +2763,7 @@
       "catalog": "D. 783",
       "period": "Romantic",
       "conductor": "",
-      "soloists": "",
+      "soloists": "Jan Lisiecki (piano)",
       "performers": "",
       "rating": 4,
       "notes": "Complete set of sixteen dances.",
@@ -2653,7 +2858,7 @@
       "catalog": "",
       "period": "Romantic",
       "conductor": "",
-      "soloists": "",
+      "soloists": "Jan Lisiecki (piano)",
       "performers": "",
       "rating": 4,
       "notes": "No. 1 of 3 Waltzes, Op. 34.",
@@ -2710,7 +2915,7 @@
       "catalog": "",
       "period": "20th Century",
       "conductor": "",
-      "soloists": "",
+      "soloists": "Jan Lisiecki (piano)",
       "performers": "",
       "rating": 4,
       "notes": "Standalone; arranged for piano by Nikolay Kuznetsov.",
@@ -2767,7 +2972,7 @@
       "catalog": "",
       "period": "Romantic",
       "conductor": "",
-      "soloists": "",
+      "soloists": "Jan Lisiecki (piano)",
       "performers": "",
       "rating": 4.5,
       "notes": "Standalone.",
@@ -3064,6 +3269,166 @@
           {
             "label": "Felix Mendelssohn",
             "value": 2
+          },
+          {
+            "label": "Gustav Mahler",
+            "value": 2
+          },
+          {
+            "label": "I Wayan Sudirana",
+            "value": 2
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 1.3
+          },
+          {
+            "label": "Franz Schubert",
+            "value": 1.1
+          },
+          {
+            "label": "Robert Schumann",
+            "value": 1.1
+          },
+          {
+            "label": "Alberto Ginastera",
+            "value": 1
+          },
+          {
+            "label": "Antonín Dvořák",
+            "value": 1
+          },
+          {
+            "label": "Astor Piazzolla",
+            "value": 1
+          },
+          {
+            "label": "Béla Bartók",
+            "value": 1
+          },
+          {
+            "label": "Bohuslav Martinů",
+            "value": 1
+          },
+          {
+            "label": "Chenwei Wang",
+            "value": 1
+          },
+          {
+            "label": "Dani Howard",
+            "value": 1
+          },
+          {
+            "label": "Edvard Grieg",
+            "value": 1
+          },
+          {
+            "label": "Giacomo Puccini",
+            "value": 1
+          },
+          {
+            "label": "HANDS Percussion",
+            "value": 1
+          },
+          {
+            "label": "I Wayan Gandera",
+            "value": 1
+          },
+          {
+            "label": "I Wayan Sudirana & HANDS Percussion",
+            "value": 1
+          },
+          {
+            "label": "Igor Stravinsky",
+            "value": 1
+          },
+          {
+            "label": "Karol Szymanowski",
+            "value": 1
+          },
+          {
+            "label": "Modest Mussorgsky",
+            "value": 1
+          },
+          {
+            "label": "Nikolai Rimsky-Korsakov",
+            "value": 1
+          },
+          {
+            "label": "Pietro Mascagni",
+            "value": 1
+          },
+          {
+            "label": "Ralph Vaughan Williams",
+            "value": 1
+          },
+          {
+            "label": "Ruggero Leoncavallo",
+            "value": 1
+          },
+          {
+            "label": "Yao Chen",
+            "value": 1
+          },
+          {
+            "label": "Gaetano Donizetti",
+            "value": 0.3
+          },
+          {
+            "label": "Gioachino Rossini",
+            "value": 0.3
+          },
+          {
+            "label": "Manuel de Falla",
+            "value": 0.3
+          },
+          {
+            "label": "Charles Gounod",
+            "value": 0.2
+          },
+          {
+            "label": "Giuseppe Verdi",
+            "value": 0.2
+          },
+          {
+            "label": "Jacques Offenbach",
+            "value": 0.2
+          },
+          {
+            "label": "Franz Liszt",
+            "value": 0.1
+          },
+          {
+            "label": "Georges Bizet",
+            "value": 0.1
+          },
+          {
+            "label": "Ignacy Jan Paderewski",
+            "value": 0.1
+          },
+          {
+            "label": "Isaac Albéniz",
+            "value": 0.1
+          },
+          {
+            "label": "Johann Sebastian Bach",
+            "value": 0.1
+          },
+          {
+            "label": "José Serrano",
+            "value": 0.1
+          },
+          {
+            "label": "Jules Massenet",
+            "value": 0.1
+          },
+          {
+            "label": "Manuel Ponce",
+            "value": 0.1
+          },
+          {
+            "label": "Reveriano Soutullo & Juan Vert",
+            "value": 0.1
           }
         ],
         "byComposerRating": [
@@ -3215,6 +3580,26 @@
           },
           {
             "label": "Manfred Honeck",
+            "value": 1
+          },
+          {
+            "label": "Matthew Rowe",
+            "value": 1
+          },
+          {
+            "label": "Maxim Emelyanychev",
+            "value": 1
+          },
+          {
+            "label": "Michael Sanderling",
+            "value": 1
+          },
+          {
+            "label": "Michele Spotti",
+            "value": 1
+          },
+          {
+            "label": "Roberto Gianola",
             "value": 1
           }
         ],
@@ -3460,6 +3845,146 @@
           {
             "label": "Gustav Mahler",
             "value": 2
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 1.3
+          },
+          {
+            "label": "Franz Schubert",
+            "value": 1.1
+          },
+          {
+            "label": "Robert Schumann",
+            "value": 1.1
+          },
+          {
+            "label": "Alberto Ginastera",
+            "value": 1
+          },
+          {
+            "label": "Antonín Dvořák",
+            "value": 1
+          },
+          {
+            "label": "Astor Piazzolla",
+            "value": 1
+          },
+          {
+            "label": "Béla Bartók",
+            "value": 1
+          },
+          {
+            "label": "Bohuslav Martinů",
+            "value": 1
+          },
+          {
+            "label": "Chenwei Wang",
+            "value": 1
+          },
+          {
+            "label": "Dani Howard",
+            "value": 1
+          },
+          {
+            "label": "Edvard Grieg",
+            "value": 1
+          },
+          {
+            "label": "Giacomo Puccini",
+            "value": 1
+          },
+          {
+            "label": "Igor Stravinsky",
+            "value": 1
+          },
+          {
+            "label": "Karol Szymanowski",
+            "value": 1
+          },
+          {
+            "label": "Modest Mussorgsky",
+            "value": 1
+          },
+          {
+            "label": "Nikolai Rimsky-Korsakov",
+            "value": 1
+          },
+          {
+            "label": "Pietro Mascagni",
+            "value": 1
+          },
+          {
+            "label": "Ralph Vaughan Williams",
+            "value": 1
+          },
+          {
+            "label": "Ruggero Leoncavallo",
+            "value": 1
+          },
+          {
+            "label": "Yao Chen",
+            "value": 1
+          },
+          {
+            "label": "Gaetano Donizetti",
+            "value": 0.3
+          },
+          {
+            "label": "Gioachino Rossini",
+            "value": 0.3
+          },
+          {
+            "label": "Manuel de Falla",
+            "value": 0.3
+          },
+          {
+            "label": "Charles Gounod",
+            "value": 0.2
+          },
+          {
+            "label": "Giuseppe Verdi",
+            "value": 0.2
+          },
+          {
+            "label": "Jacques Offenbach",
+            "value": 0.2
+          },
+          {
+            "label": "Franz Liszt",
+            "value": 0.1
+          },
+          {
+            "label": "Georges Bizet",
+            "value": 0.1
+          },
+          {
+            "label": "Ignacy Jan Paderewski",
+            "value": 0.1
+          },
+          {
+            "label": "Isaac Albéniz",
+            "value": 0.1
+          },
+          {
+            "label": "Johann Sebastian Bach",
+            "value": 0.1
+          },
+          {
+            "label": "José Serrano",
+            "value": 0.1
+          },
+          {
+            "label": "Jules Massenet",
+            "value": 0.1
+          },
+          {
+            "label": "Manuel Ponce",
+            "value": 0.1
+          },
+          {
+            "label": "Reveriano Soutullo & Juan Vert",
+            "value": 0.1
           }
         ],
         "byComposerRating": [
@@ -3601,6 +4126,26 @@
           },
           {
             "label": "Manfred Honeck",
+            "value": 1
+          },
+          {
+            "label": "Matthew Rowe",
+            "value": 1
+          },
+          {
+            "label": "Maxim Emelyanychev",
+            "value": 1
+          },
+          {
+            "label": "Michael Sanderling",
+            "value": 1
+          },
+          {
+            "label": "Michele Spotti",
+            "value": 1
+          },
+          {
+            "label": "Roberto Gianola",
             "value": 1
           }
         ],
@@ -3851,6 +4396,118 @@
           {
             "label": "Felix Mendelssohn",
             "value": 2
+          },
+          {
+            "label": "Gustav Mahler",
+            "value": 2
+          },
+          {
+            "label": "I Wayan Sudirana",
+            "value": 2
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 1.3
+          },
+          {
+            "label": "Franz Schubert",
+            "value": 1.1
+          },
+          {
+            "label": "Robert Schumann",
+            "value": 1.1
+          },
+          {
+            "label": "Alberto Ginastera",
+            "value": 1
+          },
+          {
+            "label": "Antonín Dvořák",
+            "value": 1
+          },
+          {
+            "label": "Astor Piazzolla",
+            "value": 1
+          },
+          {
+            "label": "Béla Bartók",
+            "value": 1
+          },
+          {
+            "label": "Bohuslav Martinů",
+            "value": 1
+          },
+          {
+            "label": "Chenwei Wang",
+            "value": 1
+          },
+          {
+            "label": "Dani Howard",
+            "value": 1
+          },
+          {
+            "label": "Edvard Grieg",
+            "value": 1
+          },
+          {
+            "label": "HANDS Percussion",
+            "value": 1
+          },
+          {
+            "label": "I Wayan Gandera",
+            "value": 1
+          },
+          {
+            "label": "I Wayan Sudirana & HANDS Percussion",
+            "value": 1
+          },
+          {
+            "label": "Igor Stravinsky",
+            "value": 1
+          },
+          {
+            "label": "Karol Szymanowski",
+            "value": 1
+          },
+          {
+            "label": "Modest Mussorgsky",
+            "value": 1
+          },
+          {
+            "label": "Nikolai Rimsky-Korsakov",
+            "value": 1
+          },
+          {
+            "label": "Ralph Vaughan Williams",
+            "value": 1
+          },
+          {
+            "label": "Yao Chen",
+            "value": 1
+          },
+          {
+            "label": "Manuel de Falla",
+            "value": 0.3
+          },
+          {
+            "label": "Franz Liszt",
+            "value": 0.1
+          },
+          {
+            "label": "Ignacy Jan Paderewski",
+            "value": 0.1
+          },
+          {
+            "label": "Isaac Albéniz",
+            "value": 0.1
+          },
+          {
+            "label": "Johann Sebastian Bach",
+            "value": 0.1
+          },
+          {
+            "label": "Manuel Ponce",
+            "value": 0.1
           }
         ],
         "byComposerRating": [
@@ -3982,6 +4639,18 @@
           },
           {
             "label": "Matthew Rowe",
+            "value": 1
+          },
+          {
+            "label": "Maxim Emelyanychev",
+            "value": 1
+          },
+          {
+            "label": "Michael Sanderling",
+            "value": 1
+          },
+          {
+            "label": "Robert Kružík",
             "value": 1
           }
         ],
@@ -4227,6 +4896,98 @@
           {
             "label": "Gustav Mahler",
             "value": 2
+          },
+          {
+            "label": "Johannes Brahms",
+            "value": 1.3
+          },
+          {
+            "label": "Franz Schubert",
+            "value": 1.1
+          },
+          {
+            "label": "Robert Schumann",
+            "value": 1.1
+          },
+          {
+            "label": "Alberto Ginastera",
+            "value": 1
+          },
+          {
+            "label": "Antonín Dvořák",
+            "value": 1
+          },
+          {
+            "label": "Astor Piazzolla",
+            "value": 1
+          },
+          {
+            "label": "Béla Bartók",
+            "value": 1
+          },
+          {
+            "label": "Bohuslav Martinů",
+            "value": 1
+          },
+          {
+            "label": "Chenwei Wang",
+            "value": 1
+          },
+          {
+            "label": "Dani Howard",
+            "value": 1
+          },
+          {
+            "label": "Edvard Grieg",
+            "value": 1
+          },
+          {
+            "label": "Igor Stravinsky",
+            "value": 1
+          },
+          {
+            "label": "Karol Szymanowski",
+            "value": 1
+          },
+          {
+            "label": "Modest Mussorgsky",
+            "value": 1
+          },
+          {
+            "label": "Nikolai Rimsky-Korsakov",
+            "value": 1
+          },
+          {
+            "label": "Ralph Vaughan Williams",
+            "value": 1
+          },
+          {
+            "label": "Yao Chen",
+            "value": 1
+          },
+          {
+            "label": "Manuel de Falla",
+            "value": 0.3
+          },
+          {
+            "label": "Franz Liszt",
+            "value": 0.1
+          },
+          {
+            "label": "Ignacy Jan Paderewski",
+            "value": 0.1
+          },
+          {
+            "label": "Isaac Albéniz",
+            "value": 0.1
+          },
+          {
+            "label": "Johann Sebastian Bach",
+            "value": 0.1
+          },
+          {
+            "label": "Manuel Ponce",
+            "value": 0.1
           }
         ],
         "byComposerRating": [
@@ -4348,6 +5109,18 @@
           },
           {
             "label": "Matthew Rowe",
+            "value": 1
+          },
+          {
+            "label": "Maxim Emelyanychev",
+            "value": 1
+          },
+          {
+            "label": "Michael Sanderling",
+            "value": 1
+          },
+          {
+            "label": "Robert Kružík",
             "value": 1
           }
         ],

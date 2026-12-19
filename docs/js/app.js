@@ -132,32 +132,93 @@
     });
   }
 
-  function renderScrollChart(id, html) {
-    var el = document.getElementById(id);
+  var CHART_DEFS = {
+    composer: { el: "chartComposer", title: "chart.composers", color: "var(--chart-2)", max: null },
+    conductor: { el: "chartConductor", title: "chart.conductors", color: "var(--chart-3)", max: null },
+    composerRating: { el: "chartComposerRating", title: "chart.composerRating", color: "var(--chart-6)", max: 5 }
+  };
+  var chartData = {};
+  var activeChart = null;
+  var lastChartFocused = null;
+
+  function renderPreviewChart(name) {
+    var def = CHART_DEFS[name];
+    var el = document.getElementById(def.el);
     if (!el) return;
-    el.innerHTML = '<div class="chart-scroll" tabindex="0" role="region">' + html + '</div>';
+    var data = chartData[name] || [];
+    if (!data.length) {
+      el.innerHTML = Charts.hBar(data, def.color, 8, def.max);
+      return;
+    }
+    el.innerHTML = '<div class="chart-preview" role="button" tabindex="0" aria-label="' +
+      esc(I18n.t(def.title) + " \u2014 " + I18n.t("chart.expand")) + '">' +
+      Charts.hBar(data, def.color, 8, def.max) +
+      '<div class="chart-expand-hint">' + esc(I18n.t("chart.expand")) + ' <span aria-hidden="true">\u2197</span></div>' +
+      '</div>';
+    var box = el.querySelector(".chart-preview");
+    if (!box) return;
+    var open = function () { openChart(name); };
+    box.addEventListener("click", open);
+    box.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        open();
+      }
+    });
   }
 
   function renderComposerRating() {
     var v = statsView();
     if (!v) return;
-    renderScrollChart("chartComposerRating",
-      Charts.hBar(localizeBy(v.charts.byComposerRating || [], "composers"), "var(--chart-6)", 0, 5));
+    chartData.composerRating = localizeBy(v.charts.byComposerRating || [], "composers");
+    renderPreviewChart("composerRating");
   }
 
   function renderCharts() {
     var v = statsView();
     if (!v) return;
     var ch = v.charts;
+    chartData.composer = localizeBy(ch.byComposer || [], "composers");
+    chartData.conductor = localizeBy(ch.byConductor || [], "conductors");
     document.getElementById("chartPeriodRating").innerHTML = Charts.hBar(localizePeriods(ch.byPeriodRating), "var(--chart-1)", 0, 5);
     document.getElementById("chartPeriod").innerHTML = Charts.donut(localizePeriods(ch.byPeriod));
-    renderScrollChart("chartComposer",
-      Charts.hBar(localizeBy(ch.byComposer, "composers"), "var(--chart-2)", 12));
+    renderPreviewChart("composer");
     renderComposerRating();
-    renderScrollChart("chartConductor",
-      Charts.hBar(localizeBy(ch.byConductor, "conductors"), "var(--chart-3)", 12));
+    renderPreviewChart("conductor");
     document.getElementById("chartVenue").innerHTML = Charts.hBar(localizeBy(ch.byVenue, "venues"), "var(--chart-4)", 8);
     document.getElementById("chartRating").innerHTML = Charts.vBar(ch.byRating, "var(--chart-5)");
+  }
+
+  function openChart(name) {
+    var def = CHART_DEFS[name];
+    if (!def) return;
+    var data = chartData[name] || [];
+    var modal = document.getElementById("chartModal");
+    var title = document.getElementById("chartModalTitle");
+    var body = document.getElementById("chartModalBody");
+    if (!modal || !title || !body) return;
+    title.textContent = I18n.t(def.title) + " (" + data.length + ")";
+    body.innerHTML = data.length
+      ? Charts.hBar(data, def.color, 0, def.max)
+      : '<p class="muted">' + esc(I18n.t("chart.noData")) + '</p>';
+    body.scrollTop = 0;
+    activeChart = name;
+    lastChartFocused = document.activeElement;
+    modal.classList.add("show");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("modal-open");
+    document.getElementById("chartModalClose").focus();
+  }
+
+  function closeChart() {
+    var modal = document.getElementById("chartModal");
+    if (!modal) return;
+    modal.classList.remove("show");
+    modal.setAttribute("aria-hidden", "true");
+    if (!activeDetailId) document.body.classList.remove("modal-open");
+    activeChart = null;
+    if (lastChartFocused && lastChartFocused.focus) lastChartFocused.focus();
+    lastChartFocused = null;
   }
 
   function renderRepeated() {
@@ -596,8 +657,12 @@
   document.getElementById("detailClose").addEventListener("click", closeDetail);
   var detailBackdrop = document.querySelector("#detailModal .modal-backdrop");
   if (detailBackdrop) detailBackdrop.addEventListener("click", closeDetail);
+  document.getElementById("chartModalClose").addEventListener("click", closeChart);
+  var chartBackdrop = document.querySelector("#chartModal .modal-backdrop");
+  if (chartBackdrop) chartBackdrop.addEventListener("click", closeChart);
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && activeDetailId) closeDetail();
+    else if (e.key === "Escape" && activeChart) closeChart();
   });
 
   // sortable column headers
