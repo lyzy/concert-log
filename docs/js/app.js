@@ -278,59 +278,114 @@
       '" alt="' + esc(rec.album_title || rec.work_title || "") + '">' + fallback + '</div>';
   }
 
+  function shelfWeight(r) {
+    var w = parseFloat(r.weight);
+    return isNaN(w) ? 1 : w;
+  }
+
+  function shelfCardHtml(r, i) {
+    var pick = i === 0;
+    var order = r.order == null ? (i + 1) : r.order;
+    var orderLabel = order < 10 ? "0" + order : String(order);
+    var period = r.period ? '<span class="pill">' + esc(periodLabel(r.period)) + '</span>' : "";
+    var note = String(r.note || "").trim() ? '<div class="rec-note">' + reviewHtml(r.note) + '</div>' : "";
+    var heard = "";
+    if (r.heard_count > 0) {
+      heard = '<span class="rec-heard">' + esc(I18n.t("shelf.heard")) + ' ' + esc(r.heard_count) + '\u00d7';
+      if (r.best_rating != null) {
+        heard += ' \u00b7 ' + esc(I18n.t("shelf.best")) + ' ' + stars(r.best_rating);
+      }
+      heard += '</span>';
+    }
+    var album = String(r.album_title || "").trim();
+    var perf = [r.album_artist, r.album_year]
+      .filter(function (x) { return String(x || "").trim(); })
+      .map(function (x) { return esc(x); })
+      .join(" \u00b7 ");
+    var url = /^https:\/\//i.test(String(r.apple_music_url || "")) ? r.apple_music_url : "#";
+    return '<article class="rec-card' + (pick ? ' rec-pick' : '') + '">' +
+      shelfCover(r) +
+      '<div class="rec-body">' +
+        '<div class="rec-top"><span class="rec-order">' + esc(orderLabel) + '</span>' + period +
+          (pick ? '<span class="rec-pick-badge">' + esc(I18n.t("shelf.pick")) + '</span>' : '') +
+        '</div>' +
+        '<h3 class="rec-work">' + esc(td("works", r.work_title)) + '</h3>' +
+        '<div class="rec-composer">' + esc(td("composers", r.composer_full || r.composer)) + '</div>' +
+        (album ? '<div class="rec-album">' + esc(album) + '</div>' : '') +
+        (perf ? '<div class="rec-perf">' + perf + '</div>' : '') +
+        note +
+        '<div class="rec-foot">' + heard +
+          '<a class="rec-link" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
+            APPLE_ICON + '<span>' + esc(I18n.t("shelf.listen")) + '</span><span aria-hidden="true">\u2197</span>' +
+          '</a>' +
+        '</div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function updateShelfNav() {
+    var grid = document.getElementById("recordingsGrid");
+    var prev = document.getElementById("shelfPrev");
+    var next = document.getElementById("shelfNext");
+    if (!grid || !prev || !next) return;
+    var overflow = grid.scrollWidth > grid.clientWidth + 2;
+    prev.hidden = !overflow;
+    next.hidden = !overflow;
+    if (!overflow) return;
+    var max = grid.scrollWidth - grid.clientWidth;
+    prev.disabled = grid.scrollLeft <= 4;
+    next.disabled = grid.scrollLeft >= max - 4;
+  }
+
+  function scrollShelf(dir) {
+    var grid = document.getElementById("recordingsGrid");
+    if (!grid) return;
+    var card = grid.querySelector(".rec-card");
+    var step = card ? card.getBoundingClientRect().width + 16 : Math.max(grid.clientWidth * 0.8, 200);
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (grid.scrollBy) grid.scrollBy({ left: dir * step, behavior: reduce ? "auto" : "smooth" });
+    else grid.scrollLeft += dir * step;
+  }
+
   function renderShelf() {
     var section = document.getElementById("recordingsSection");
     var grid = document.getElementById("recordingsGrid");
     if (!section || !grid) return;
-    var list = (fullDataset && fullDataset.recordings) || [];
-    if (!list.length) {
+    var all = (fullDataset && fullDataset.recordings) || [];
+    var visible = all.filter(function (r) { return shelfWeight(r) > 0; });
+    visible.sort(function (a, b) {
+      var aw = shelfWeight(a), bw = shelfWeight(b);
+      if (bw !== aw) return bw - aw;
+      var ao = a.order == null ? Infinity : a.order;
+      var bo = b.order == null ? Infinity : b.order;
+      if (ao !== bo) return ao - bo;
+      return (parseInt(a.recording_id, 10) || 0) - (parseInt(b.recording_id, 10) || 0);
+    });
+    var allText = document.getElementById("shelfAllText");
+    if (allText) allText.textContent = I18n.t("shelf.viewAll") + " (" + all.length + ")";
+    if (!visible.length) {
       section.hidden = true;
       grid.innerHTML = "";
       return;
     }
     section.hidden = false;
-    grid.innerHTML = list.map(function (r, i) {
-      var pick = i === 0;
-      var order = r.order == null ? (i + 1) : r.order;
-      var orderLabel = order < 10 ? "0" + order : String(order);
-      var period = r.period ? '<span class="pill">' + esc(periodLabel(r.period)) + '</span>' : "";
-      var note = String(r.note || "").trim() ? '<div class="rec-note">' + reviewHtml(r.note) + '</div>' : "";
-      var heard = "";
-      if (r.heard_count > 0) {
-        heard = '<span class="rec-heard">' + esc(I18n.t("shelf.heard")) + ' ' + esc(r.heard_count) + '\u00d7';
-        if (r.best_rating != null) {
-          heard += ' \u00b7 ' + esc(I18n.t("shelf.best")) + ' ' + stars(r.best_rating);
-        }
-        heard += '</span>';
-      }
-      var album = String(r.album_title || "").trim();
-      var perf = [r.album_artist, r.album_year]
-        .filter(function (x) { return String(x || "").trim(); })
-        .map(function (x) { return esc(x); })
-        .join(" \u00b7 ");
-      var url = /^https:\/\//i.test(String(r.apple_music_url || "")) ? r.apple_music_url : "#";
-      return '<article class="rec-card' + (pick ? ' rec-pick' : '') + '">' +
-        shelfCover(r) +
-        '<div class="rec-body">' +
-          '<div class="rec-top"><span class="rec-order">' + esc(orderLabel) + '</span>' + period +
-            (pick ? '<span class="rec-pick-badge">' + esc(I18n.t("shelf.pick")) + '</span>' : '') +
-          '</div>' +
-          '<h3 class="rec-work">' + esc(td("works", r.work_title)) + '</h3>' +
-          '<div class="rec-composer">' + esc(td("composers", r.composer_full || r.composer)) + '</div>' +
-          (album ? '<div class="rec-album">' + esc(album) + '</div>' : '') +
-          (perf ? '<div class="rec-perf">' + perf + '</div>' : '') +
-          note +
-          '<div class="rec-foot">' + heard +
-            '<a class="rec-link" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
-              APPLE_ICON + '<span>' + esc(I18n.t("shelf.listen")) + '</span><span aria-hidden="true">\u2197</span>' +
-            '</a>' +
-          '</div>' +
-        '</div>' +
-      '</article>';
-    }).join("");
+    grid.innerHTML = visible.map(shelfCardHtml).join("");
     Array.prototype.forEach.call(grid.querySelectorAll(".rec-cover-img"), function (img) {
       img.addEventListener("error", function () { img.style.display = "none"; });
     });
+    grid.scrollLeft = 0;
+    var prev = document.getElementById("shelfPrev");
+    var next = document.getElementById("shelfNext");
+    if (prev) {
+      prev.setAttribute("aria-label", I18n.t("shelf.prev"));
+      prev.title = I18n.t("shelf.prev");
+    }
+    if (next) {
+      next.setAttribute("aria-label", I18n.t("shelf.next"));
+      next.title = I18n.t("shelf.next");
+    }
+    updateShelfNav();
+    if (window.requestAnimationFrame) window.requestAnimationFrame(updateShelfNav);
   }
 
   function stars(rating) {
@@ -650,6 +705,15 @@
 
   document.getElementById("reloadBtn").addEventListener("click", load);
   document.getElementById("retryBtn").addEventListener("click", load);
+  var shelfGrid = document.getElementById("recordingsGrid");
+  if (shelfGrid) shelfGrid.addEventListener("scroll", updateShelfNav);
+  var shelfPrev = document.getElementById("shelfPrev");
+  if (shelfPrev) shelfPrev.addEventListener("click", function () { scrollShelf(-1); });
+  var shelfNext = document.getElementById("shelfNext");
+  if (shelfNext) shelfNext.addEventListener("click", function () { scrollShelf(1); });
+  window.addEventListener("resize", function () {
+    if (fullDataset) updateShelfNav();
+  });
   document.getElementById("search").addEventListener("input", function (e) {
     if (fullDataset) renderTable(e.target.value);
   });

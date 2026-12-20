@@ -128,9 +128,10 @@ function main() {
     const rBuf = fs.readFileSync(rPath);
     checkEncoding("recordings.csv", rBuf);
     console.log("\nrecordings.csv structure");
-    const recordings = checkStructure("recordings.csv", parseCSV(rBuf.toString("utf8")), 12, true);
+    const recordings = checkStructure("recordings.csv", parseCSV(rBuf.toString("utf8")), 13, true);
     const ridx = name => colIndex(recordings.header, name);
     const iOrder = ridx("order");
+    const iWeight = ridx("weight");
     const iComposer = ridx("composer");
     const iComposerFull = ridx("composer_full");
     const iWork = ridx("work_title");
@@ -155,6 +156,10 @@ function main() {
       const order = String(r[iOrder] || "").trim();
       if (order !== "" && !/^[1-9]\d*$/.test(order)) {
         warn("line " + line + ": order '" + order + "' should be a positive integer");
+      }
+      const weight = String(r[iWeight] || "").trim();
+      if (weight !== "" && !/^\d+(\.\d+)?$/.test(weight)) {
+        warn("line " + line + ": weight '" + weight + "' should be a non-negative number (0 hides from the homepage)");
       }
       const composer = String(r[iComposer] || "").trim();
       const composerFull = String(r[iComposerFull] || "").trim();

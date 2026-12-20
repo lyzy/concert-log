@@ -93,8 +93,13 @@ manages `data/recordings.csv`:
   writes the CSV row, backs up the previous CSV in `.backups/`, and rebuilds
   `docs/data/concert.json`. If the cover download fails the row still saves.
 - One row per work; importance is curated by you via `order` and `note`.
-  `order=1` is shown as **My Pick**. The optional `tags` column is reserved
-  (semicolon-separated) but not displayed yet.
+  `order=1` is shown as **My Pick**. `weight` controls the homepage: `0` hides
+  the album from the homepage (still shown on `docs/recordings.html`), positive
+  weights appear on the homepage sorted by weight descending, then `order`.
+  The homepage shelf shows two cards at a time and scrolls horizontally with
+  arrow buttons / swipe; **View all recordings** opens the separate page with
+  every recording. The optional `tags` column is reserved (semicolon-separated)
+  but not displayed yet.
 
 After editing, commit and push to publish the change.
 
@@ -269,6 +274,7 @@ rows.
 |--------|------|-------------|---------|
 | `recording_id` | integer | Unique ID (auto-increment) | `1` |
 | `order` | integer | Manual display order; `1` is the top pick / **My Pick** | `1` |
+| `weight` | number | Homepage weight: `0` hides from the homepage (archive-only); positive values show on the homepage, higher first; blank defaults to `1` | `2` |
 | `composer` | text | Composer surname, matching `programmes.csv` | `Beethoven` |
 | `composer_full` | text | Composer full name | `Ludwig van Beethoven` |
 | `work_title` | text | Work title, matching `programmes.csv` | `Symphony No. 5` |

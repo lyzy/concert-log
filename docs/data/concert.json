@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:35:08.571Z",
+  "generatedAt": "2026-12-20T11:15:04.108Z",
   "counts": {
     "events": 26,
     "programmes": 89,
@@ -593,6 +593,7 @@
     {
       "recording_id": "1",
       "order": 1,
+      "weight": 1,
       "composer": "Sibelius",
       "composer_full": "Jean Sibelius",
       "work_title": "Symphony No. 5",
@@ -620,6 +621,7 @@
     {
       "recording_id": "2",
       "order": 1,
+      "weight": 1,
       "composer": "Schumann",
       "composer_full": "Robert Schumann",
       "work_title": "Symphony No. 1 \"Spring\"",
@@ -628,7 +630,7 @@
       "album_year": "1998",
       "apple_music_url": "https://music.apple.com/hk/album/symphony-no-1-in-b-flat-op-38-spring-i-andante-un/1452565740",
       "cover": "img/recordings/1452565740.jpg",
-      "note": "",
+      "note": "The unique timbre of the brass, making the 'Spring' not too fierce but elegant.",
       "tags": [],
       "heard_count": 1,
       "best_rating": 5,
@@ -639,6 +641,58 @@
           "date": "2026-06-02",
           "conductor": "Andris Nelsons",
           "rating": 5
+        }
+      ]
+    },
+    {
+      "recording_id": "3",
+      "order": 1,
+      "weight": 1,
+      "composer": "Strauss",
+      "composer_full": "Richard Strauss",
+      "work_title": "Don Juan",
+      "album_title": "Richard Strauss: Orchestral Works",
+      "album_artist": "Rudolf Kempe & Staatskapelle Dresden",
+      "album_year": "1999",
+      "apple_music_url": "https://music.apple.com/hk/album/don-juan-op-20-1992-remastered-version/691987787",
+      "cover": "img/recordings/691987787.jpg",
+      "note": "Quick enough and a clear murmuring ending.",
+      "tags": [],
+      "heard_count": 1,
+      "best_rating": 5,
+      "period": "Post-Romantic",
+      "performances": [
+        {
+          "concert_id": "3",
+          "date": "2026-05-01",
+          "conductor": "Esa-Pekka Salonen",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "recording_id": "4",
+      "order": 2,
+      "weight": 1,
+      "composer": "Chopin",
+      "composer_full": "Fryderyk Chopin",
+      "work_title": "Piano Concerto No. 1",
+      "album_title": "Chopin: Piano Concertos Nos.1 & 2",
+      "album_artist": "Polish Festival Orchestra & Krystian Zimerman",
+      "album_year": "1999",
+      "apple_music_url": "https://music.apple.com/hk/album/piano-concerto-no-1-in-e-minor-op-11-1-allegro-maestoso/1452183092",
+      "cover": "img/recordings/1452183092.jpg",
+      "note": "A typical choice.",
+      "tags": [],
+      "heard_count": 1,
+      "best_rating": 4.5,
+      "period": "Romantic",
+      "performances": [
+        {
+          "concert_id": "13",
+          "date": "2026-09-09",
+          "conductor": "Lio Kuokman",
+          "rating": 4.5
         }
       ]
     }

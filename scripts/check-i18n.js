@@ -38,12 +38,18 @@ const dataCats = {
   soloists: uniq(d.programmes.map(p => p.soloists))
 };
 
-// UI keys referenced by static markup and by app.js / dynamic maps.
-const html = fs.readFileSync(path.join(ROOT, "docs/index.html"), "utf8");
-const app = fs.readFileSync(path.join(ROOT, "docs/js/app.js"), "utf8");
+// UI keys referenced by static markup and by app.js / recordings.js / dynamic maps.
+const html = ["docs/index.html", "docs/recordings.html"]
+  .filter(f => fs.existsSync(path.join(ROOT, f)))
+  .map(f => fs.readFileSync(path.join(ROOT, f), "utf8"))
+  .join("\n");
+const js = ["docs/js/app.js", "docs/js/recordings.js"]
+  .filter(f => fs.existsSync(path.join(ROOT, f)))
+  .map(f => fs.readFileSync(path.join(ROOT, f), "utf8"))
+  .join("\n");
 const uiKeys = new Set();
 
-["data-i18n", "data-i18n-html", "data-i18n-placeholder", "data-i18n-title"].forEach(function (attr) {
+["data-i18n", "data-i18n-html", "data-i18n-placeholder", "data-i18n-title", "data-i18n-aria"].forEach(function (attr) {
   const re = new RegExp(attr + '="([^"]+)"', "g");
   let m;
   while ((m = re.exec(html))) uiKeys.add(m[1]);
@@ -51,7 +57,7 @@ const uiKeys = new Set();
 {
   const re = /I18n\.t\("([^"]+)"\)/g;
   let m;
-  while ((m = re.exec(app))) uiKeys.add(m[1]);
+  while ((m = re.exec(js))) uiKeys.add(m[1]);
 }
 [
   "stat.events", "stat.pieces", "stat.avgRating", "stat.composers", "stat.works",

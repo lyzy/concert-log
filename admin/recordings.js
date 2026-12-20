@@ -113,8 +113,13 @@
     });
     els.recordingList.innerHTML = list.map(function (r) {
       var active = String(r.recording_id) === String(state.id) ? ' class="active"' : "";
-      var meta = [r.order ? "#" + r.order : "", r.composer_full || r.composer || "", r.album_title || ""]
-        .filter(Boolean).join(" \u00b7 ");
+      var w = r.weight == null ? 1 : r.weight;
+      var meta = [
+        r.order ? "#" + r.order : "",
+        w > 0 ? "home w" + w : "archive only",
+        r.composer_full || r.composer || "",
+        r.album_title || ""
+      ].filter(Boolean).join(" \u00b7 ");
       return "<li" + active + ' data-id="' + esc(r.recording_id) + '">' +
         "<b>" + esc(r.work_title || "\u2014") + "</b>" +
         '<span class="meta">' + esc(meta) + "</span></li>";
@@ -156,6 +161,7 @@
     state.id = rec.recording_id ? String(rec.recording_id) : null;
     state.artworkUrl = "";
     setField("order", rec.order == null ? "" : rec.order);
+    setField("weight", rec.weight == null ? "1" : rec.weight);
     setField("composer", rec.composer || "");
     setField("composer_full", rec.composer_full || "");
     setField("work_title", rec.work_title || "");
@@ -177,7 +183,7 @@
 
   function newRecording() {
     fill({
-      order: "", composer: "", composer_full: "", work_title: "",
+      order: "", weight: "1", composer: "", composer_full: "", work_title: "",
       apple_music_url: "", album_title: "", album_artist: "", album_year: "",
       cover: "", note: "", tags: ""
     });

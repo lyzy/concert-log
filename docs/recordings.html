@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="everforest">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>All Recordings</title>
+<link rel="stylesheet" href="css/themes.css?v=20261219e">
+<link rel="stylesheet" href="css/styles.css?v=20261219e">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1 data-i18n="shelf.allTitle">All Recordings</h1>
+      <div class="sub" id="recSubtitle" data-i18n="sub.loading">Loading data&hellip;</div>
+    </div>
+    <div class="toolbar">
+      <label class="themebtn">
+        <span data-i18n="theme.label">Theme</span>
+        <select id="themeSelect" aria-label="Theme">
+          <option value="everforest">Everforest</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+          <option value="nord">Nord</option>
+          <option value="gruvbox">Gruvbox</option>
+        </select>
+      </label>
+      <label class="themebtn">
+        <span data-i18n="lang.label">Language</span>
+        <select id="langSelect" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="zh">&#20013;&#25991;</option>
+        </select>
+      </label>
+      <a class="page-back" href="index.html">&lsaquo; <span data-i18n="shelf.back">Back to concert log</span></a>
+    </div>
+  </header>
+
+  <p class="page-intro" data-i18n="shelf.allIntro">All chosen recordings for works I've heard live.</p>
+  <div class="shelf-all-grid" id="allGrid"></div>
+
+  <footer>
+    <span data-i18n="footer.source">Source</span>: <code>data/recordings.csv</code>
+  </footer>
+</div>
+
+<script src="js/i18n.js?v=20261219e"></script>
+<script src="js/i18n-data.js?v=20261219e"></script>
+<script src="js/markdown.js?v=20261219e"></script>
+<script src="js/recordings.js?v=20261219e"></script>
+</body>
+</html>

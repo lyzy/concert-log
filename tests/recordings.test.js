@@ -44,7 +44,7 @@ test("work matching, tags and heard hints are derived from the log", function ()
     { concert_id: "2", composer: "Mozart", composer_full: "Wolfgang Amadeus Mozart", work_title: "Piano Concerto No. 23 in A major", period: "Classical", rating: null, conductor: "B", notes: "", section: "encore" }
   ];
   const raw = [
-    { recording_id: "1", order: "2", composer: "Mozart", composer_full: "Wolfgang Amadeus Mozart", work_title: "Piano Concerto No. 23 in A major", album_title: "Mozart 23", album_artist: "Player", album_year: "1990", apple_music_url: "https://music.apple.com/hk/album/x/123", cover: "", note: "", tags: "favorite; milestone" }
+    { recording_id: "1", order: "2", weight: "3", composer: "Mozart", composer_full: "Wolfgang Amadeus Mozart", work_title: "Piano Concerto No. 23 in A major", album_title: "Mozart 23", album_artist: "Player", album_year: "1990", apple_music_url: "https://music.apple.com/hk/album/x/123", cover: "", note: "", tags: "favorite; milestone" }
   ];
   const recs = buildRecordings(raw, concerts, programmes);
   assert.equal(workBase("La Cenerentola: Overture"), "La Cenerentola");
@@ -55,6 +55,7 @@ test("work matching, tags and heard hints are derived from the log", function ()
   assert.equal(recs[0].heard_count, 2);
   assert.equal(recs[0].best_rating, 4.5);
   assert.equal(recs[0].period, "Classical");
+  assert.equal(recs[0].weight, 3);
   assert.deepEqual(recs[0].tags, ["favorite", "milestone"]);
 
   const works = heardWorks(concerts, programmes);
@@ -67,12 +68,15 @@ test("work matching, tags and heard hints are derived from the log", function ()
 
 test("recordings sort by order, then id, with blank orders last", function () {
   const raw = [
+    { recording_id: "4", order: "", composer: "A", composer_full: "A", work_title: "W4", weight: "0" },
     { recording_id: "3", order: "", composer: "A", composer_full: "A", work_title: "W3" },
     { recording_id: "2", order: "2", composer: "A", composer_full: "A", work_title: "W2" },
     { recording_id: "1", order: "1", composer: "A", composer_full: "A", work_title: "W1" }
   ];
   const recs = buildRecordings(raw, [], []);
-  assert.deepEqual(recs.map(r => r.recording_id), ["1", "2", "3"]);
+  assert.deepEqual(recs.map(r => r.recording_id), ["1", "2", "3", "4"]);
   assert.equal(recs[2].heard_count, 0);
   assert.equal(recs[2].period, "");
+  assert.equal(recs[2].weight, 1);
+  assert.equal(recs[3].weight, 0);
 });
