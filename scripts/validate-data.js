@@ -151,11 +151,21 @@ function main() {
       .filter(Boolean));
 
     const seenWork = new Map();
+    const seenOrder = new Map();
+    const orderNums = [];
     recordings.data.forEach((r, i) => {
       const line = i + 2;
       const order = String(r[iOrder] || "").trim();
-      if (order !== "" && !/^[1-9]\d*$/.test(order)) {
-        warn("line " + line + ": order '" + order + "' should be a positive integer");
+      if (!/^[1-9]\d*$/.test(order)) {
+        err("line " + line + ": order '" + order + "' must be a positive integer");
+      } else {
+        const n = parseInt(order, 10);
+        if (seenOrder.has(n)) {
+          err("line " + line + ": duplicate order " + n + " (already used on line " + seenOrder.get(n) + ")");
+        } else {
+          seenOrder.set(n, line);
+        }
+        orderNums.push(n);
       }
       const weight = String(r[iWeight] || "").trim();
       if (weight !== "" && !/^\d+(\.\d+)?$/.test(weight)) {
@@ -197,6 +207,14 @@ function main() {
         }
       }
     });
+    if (recordings.data.length) {
+      const sortedOrders = orderNums.slice().sort((a, b) => a - b);
+      const contiguous = sortedOrders.length === recordings.data.length &&
+        sortedOrders.every((v, i) => v === i + 1);
+      if (!contiguous) {
+        err("recordings.csv: order values must be a contiguous 1..N sequence");
+      }
+    }
     ok(recordings.data.length + " recordings");
   } else {
     warn("recordings.csv not found (skipped)");

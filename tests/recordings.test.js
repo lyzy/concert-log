@@ -2,7 +2,11 @@
 
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const os = require("node:os");
+const path = require("node:path");
 const appleMusic = require("../lib/apple-music");
+const adminStore = require("../lib/admin-store");
 const { workBase, workKey, parseTags, heardWorks, buildRecordings } = require("../lib/recordings");
 
 test("parseAlbumUrl accepts storefront and store-less Apple Music album links", function () {
@@ -64,6 +68,58 @@ test("work matching, tags and heard hints are derived from the log", function ()
   assert.equal(works[0].best_rating, 4.5);
   assert.equal(works[0].has_notes, true);
   assert.equal(works[0].last_date, "2026-02-01");
+});
+
+test("admin store appends, reorders and compacts recording order 1..N", function () {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "concert-recordings-"));
+  const dataDir = path.join(tmp, "data");
+  fs.mkdirSync(dataDir);
+  const header = "recording_id,order,weight,composer,composer_full,work_title,album_title,album_artist,album_year,apple_music_url,cover,note,tags";
+  const rows = [
+    "1,1,1,Mozart,Wolfgang Amadeus Mozart,Piano Concerto No. 23 in A major,A,Player,1990,https://music.apple.com/hk/album/x/1,,,",
+    "2,2,1,Sibelius,Jean Sibelius,Symphony No. 5,B,Player,2023,https://music.apple.com/hk/album/y/2,,,",
+    "3,3,1,Strauss,Richard Strauss,Don Juan,C,Player,1999,https://music.apple.com/hk/album/z/3,,,"
+  ];
+  fs.writeFileSync(path.join(dataDir, "recordings.csv"), "\uFEFF" + header + "\n" + rows.join("\n") + "\n", "utf8");
+
+  try {
+    const added = adminStore.saveRecording(dataDir, {
+      composer: "Chopin", composer_full: "Fryderyk Chopin", work_title: "Piano Concerto No. 1",
+      album_title: "Chopin PC1", album_artist: "Player", album_year: "1999",
+      apple_music_url: "https://music.apple.com/hk/album/w/4", weight: "1", note: "", tags: ""
+    });
+    assert.equal(added.recording_id, "4");
+    assert.equal(added.order, "4");
+
+    assert.equal(adminStore.reorderRecordings(dataDir, ["2", "1", "3", "4"]), true);
+    let t = adminStore.readTable(dataDir, "recordings.csv");
+    let objs = t.rows.map(r => adminStore.rowToObject(t.header, r));
+    assert.deepEqual(objs.map(o => o.recording_id), ["2", "1", "3", "4"]);
+    assert.deepEqual(objs.map(o => o.order), ["1", "2", "3", "4"]);
+
+    assert.throws(() => adminStore.reorderRecordings(dataDir, ["2", "2", "1"]));
+    assert.throws(() => adminStore.reorderRecordings(dataDir, ["2", "1"]));
+
+    adminStore.deleteRecording(dataDir, "1");
+    t = adminStore.readTable(dataDir, "recordings.csv");
+    objs = t.rows.map(r => adminStore.rowToObject(t.header, r));
+    assert.deepEqual(objs.map(o => o.recording_id), ["2", "3", "4"]);
+    assert.deepEqual(objs.map(o => o.order), ["1", "2", "3"]);
+
+    // Editing an existing row keeps its position even when order is omitted.
+    adminStore.saveRecording(dataDir, {
+      recording_id: "3", composer: "Strauss", composer_full: "Richard Strauss", work_title: "Don Juan",
+      album_title: "Don Juan (2nd ed.)", album_artist: "Player", album_year: "1999",
+      apple_music_url: "https://music.apple.com/hk/album/z/3", weight: "0", note: "Edited", tags: ""
+    });
+    t = adminStore.readTable(dataDir, "recordings.csv");
+    objs = t.rows.map(r => adminStore.rowToObject(t.header, r));
+    assert.deepEqual(objs.map(o => o.recording_id), ["2", "3", "4"]);
+    assert.equal(objs[1].order, "2");
+    assert.equal(objs[1].weight, "0");
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
 });
 
 test("recordings sort by order, then id, with blank orders last", function () {

@@ -40,11 +40,16 @@
         <span id="workHint" class="hint"></span>
       </div>
       <div class="field">
-        <label for="f-order">Order (1 = top pick)</label>
-        <input id="f-order" data-key="order" type="number" min="1" step="1" placeholder="auto">
+        <label>Display order</label>
+        <div class="order-controls">
+          <span id="orderPos" class="order-pos">#new</span>
+          <button id="moveUpBtn" type="button" disabled>&uarr; Move up</button>
+          <button id="moveDownBtn" type="button" disabled>&darr; Move down</button>
+        </div>
+        <span class="hint">Auto-renumbered 1..N; #1 is MY PICK. New rows are added at the end.</span>
       </div>
       <div class="field">
-        <label for="f-weight">Home weight (0 = hide from homepage; higher = first)</label>
+        <label for="f-weight">Home weight (0 = hide from homepage)</label>
         <input id="f-weight" data-key="weight" type="number" min="0" step="1" placeholder="1">
       </div>
       <div class="field">

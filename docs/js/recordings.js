@@ -63,7 +63,7 @@
   }
 
   function cardHtml(r, i) {
-    var pick = i === 0;
+    var pick = Number(r.order) === 1;
     var order = r.order == null ? (i + 1) : r.order;
     var orderLabel = order < 10 ? "0" + order : String(order);
     var period = r.period ? '<span class="pill">' + esc(periodLabel(r.period)) + '</span>' : "";

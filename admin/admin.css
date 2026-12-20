@@ -162,6 +162,21 @@ button:disabled { opacity: .55; cursor: not-allowed; }
 .md-preview hr { border: 0; border-top: 1px solid #d8dee4; margin: 0.8em 0; }
 
 input[readonly] { background: #f6f8fa; color: #57606a; }
+.order-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.order-pos {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 46px;
+  padding: 5px 8px;
+  border: 1px solid #c9d1d9;
+  border-radius: 6px;
+  background: #f6f8fa;
+  color: #57606a;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.order-controls button { padding: 5px 8px; font-size: 12px; }
 .sidebar .search { width: 100%; margin-top: 8px; }
 .lookup-line { display: flex; gap: 8px; align-items: center; }
 .lookup-line input { flex: 1; min-width: 0; }

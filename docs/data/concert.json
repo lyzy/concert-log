@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:15:04.108Z",
+  "generatedAt": "2026-12-20T11:24:23.328Z",
   "counts": {
     "events": 26,
     "programmes": 89,
@@ -620,7 +620,7 @@
     },
     {
       "recording_id": "2",
-      "order": 1,
+      "order": 2,
       "weight": 1,
       "composer": "Schumann",
       "composer_full": "Robert Schumann",
@@ -646,7 +646,7 @@
     },
     {
       "recording_id": "3",
-      "order": 1,
+      "order": 3,
       "weight": 1,
       "composer": "Strauss",
       "composer_full": "Richard Strauss",
@@ -672,7 +672,7 @@
     },
     {
       "recording_id": "4",
-      "order": 2,
+      "order": 4,
       "weight": 1,
       "composer": "Chopin",
       "composer_full": "Fryderyk Chopin",

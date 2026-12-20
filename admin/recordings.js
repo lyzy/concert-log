@@ -104,9 +104,28 @@
     els.workHint.textContent = bits.join(" \u00b7 ");
   }
 
+  function orderedRecordings() {
+    return state.recordings.slice().sort(function (a, b) {
+      var ao = a.order == null ? Infinity : a.order;
+      var bo = b.order == null ? Infinity : b.order;
+      if (ao !== bo) return ao - bo;
+      return (parseInt(a.recording_id, 10) || 0) - (parseInt(b.recording_id, 10) || 0);
+    });
+  }
+
+  function updateOrderControls() {
+    var list = orderedRecordings();
+    var idx = state.id ? list.findIndex(function (r) {
+      return String(r.recording_id) === String(state.id);
+    }) : -1;
+    els.orderPos.textContent = idx >= 0 ? "#" + (idx + 1) : "#new";
+    els.moveUpBtn.disabled = idx <= 0;
+    els.moveDownBtn.disabled = idx < 0 || idx >= list.length - 1;
+  }
+
   function renderList() {
     var q = (els.listFilter.value || "").trim().toLowerCase();
-    var list = state.recordings.filter(function (r) {
+    var list = orderedRecordings().filter(function (r) {
       if (!q) return true;
       return [r.work_title, r.composer, r.composer_full, r.album_title, r.album_artist, r.note]
         .join(" ").toLowerCase().indexOf(q) !== -1;
@@ -160,7 +179,6 @@
   function fill(rec) {
     state.id = rec.recording_id ? String(rec.recording_id) : null;
     state.artworkUrl = "";
-    setField("order", rec.order == null ? "" : rec.order);
     setField("weight", rec.weight == null ? "1" : rec.weight);
     setField("composer", rec.composer || "");
     setField("composer_full", rec.composer_full || "");
@@ -179,6 +197,7 @@
     updateCoverPreview(rec.cover || "", rec.album_title || rec.work_title);
     renderNotePreview();
     renderList();
+    updateOrderControls();
   }
 
   function newRecording() {
@@ -190,6 +209,39 @@
     els.workSelect.value = "";
     renderWorkOptions("");
     setStatus("");
+  }
+
+  function move(dir) {
+    if (!state.id) return;
+    var list = orderedRecordings();
+    var idx = list.findIndex(function (r) { return String(r.recording_id) === String(state.id); });
+    var j = idx + dir;
+    if (idx < 0 || j < 0 || j >= list.length) return;
+    var ids = list.map(function (r) { return String(r.recording_id); });
+    var tmp = ids[idx];
+    ids[idx] = ids[j];
+    ids[j] = tmp;
+    els.moveUpBtn.disabled = true;
+    els.moveDownBtn.disabled = true;
+    setStatus("Updating order\u2026");
+    fetch("/api/admin/recordings/reorder", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ids: ids })
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.d.ok) throw new Error(res.d.error || "reorder failed");
+        var keepId = state.id;
+        return refresh().then(function () {
+          selectRecording(keepId);
+          setStatus("Order updated.");
+        });
+      })
+      .catch(function (e) {
+        setStatus("Error: " + e.message, true);
+        updateOrderControls();
+      });
   }
 
   function selectRecording(id) {
@@ -240,7 +292,8 @@
       .then(function (res) {
         if (!res.ok || !res.d.ok) throw new Error(res.d.error || "delete failed");
         return refresh().then(function () {
-          if (state.recordings.length) selectRecording(state.recordings[0].recording_id);
+          var first = orderedRecordings()[0];
+          if (first) selectRecording(first.recording_id);
           else newRecording();
           setStatus("Deleted.");
         });
@@ -284,7 +337,8 @@
       .then(function () {
         renderWorkOptions("");
         renderList();
-        if (state.recordings.length) selectRecording(state.recordings[0].recording_id);
+        var first = orderedRecordings()[0];
+        if (first) selectRecording(first.recording_id);
         else newRecording();
         setStatus("");
       })
@@ -296,6 +350,9 @@
       recordingList: $("recordingList"),
       listFilter: $("listFilter"),
       editorTitle: $("editorTitle"),
+      orderPos: $("orderPos"),
+      moveUpBtn: $("moveUpBtn"),
+      moveDownBtn: $("moveDownBtn"),
       workSearch: $("workSearch"),
       workSelect: $("workSelect"),
       workHint: $("workHint"),
@@ -312,6 +369,8 @@
     els.saveBtn.addEventListener("click", save);
     els.deleteBtn.addEventListener("click", remove);
     els.lookupBtn.addEventListener("click", lookup);
+    els.moveUpBtn.addEventListener("click", function () { move(-1); });
+    els.moveDownBtn.addEventListener("click", function () { move(1); });
 
     els.recordingList.addEventListener("click", function (e) {
       var li = e.target.closest ? e.target.closest("li[data-id]") : null;

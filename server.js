@@ -277,6 +277,19 @@ function handle(req, res) {
       });
     }
 
+    if (url === "/api/admin/recordings/reorder" && req.method === "POST") {
+      return readBody(req, function (err, body) {
+        if (err) return sendLocalJson(res, { error: "invalid JSON" }, 400);
+        try {
+          store.reorderRecordings(DATA_DIR, body.ids || []);
+          reloadDataset();
+          return sendLocalJson(res, { ok: true });
+        } catch (e) {
+          return sendLocalJson(res, { error: e.message }, 400);
+        }
+      });
+    }
+
     if (url === "/api/admin/recordings" && req.method === "DELETE") {
       const q = new URL(req.url, "http://local").searchParams;
       const id = q.get("id");

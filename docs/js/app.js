@@ -284,7 +284,7 @@
   }
 
   function shelfCardHtml(r, i) {
-    var pick = i === 0;
+    var pick = Number(r.order) === 1;
     var order = r.order == null ? (i + 1) : r.order;
     var orderLabel = order < 10 ? "0" + order : String(order);
     var period = r.period ? '<span class="pill">' + esc(periodLabel(r.period)) + '</span>' : "";
@@ -354,8 +354,6 @@
     var all = (fullDataset && fullDataset.recordings) || [];
     var visible = all.filter(function (r) { return shelfWeight(r) > 0; });
     visible.sort(function (a, b) {
-      var aw = shelfWeight(a), bw = shelfWeight(b);
-      if (bw !== aw) return bw - aw;
       var ao = a.order == null ? Infinity : a.order;
       var bo = b.order == null ? Infinity : b.order;
       if (ao !== bo) return ao - bo;
