@@ -33,6 +33,8 @@ window.ConcertI18n = (function () {
       "chart.weightedNote": "Excerpts & encores count \u00d70.1",
       "chart.noData": "No data.",
       "chart.expand": "Click to enlarge",
+      "chart.searchPlaceholder": "Filter by name\u2026",
+      "chart.noMatches": "No matching entries.",
       "repeat.empty": "No work heard more than once yet.",
 
       "stat.events": "Events",
@@ -131,6 +133,8 @@ window.ConcertI18n = (function () {
       "chart.weightedNote": "节选与返场按 \u00d70.1 计",
       "chart.noData": "暂无数据。",
       "chart.expand": "点击放大查看",
+      "chart.searchPlaceholder": "按名称筛选\u2026",
+      "chart.noMatches": "没有匹配的条目。",
       "repeat.empty": "还没有重复听过的作品。",
 
       "stat.events": "场次",

@@ -244,7 +244,19 @@ svg text { font-family: inherit; }
 .chart-preview:focus-visible .chart-expand-hint { color: var(--accent); }
 
 .chart-modal-panel { max-width: 920px; }
-.chart-modal-title { margin: 0 0 14px; padding-right: 40px; font-size: 16px; font-weight: 600; color: var(--text); }
+.chart-modal-title { margin: 0 0 12px; padding-right: 40px; font-size: 16px; font-weight: 600; color: var(--text); }
+.chart-modal-search { margin: 0 0 12px; }
+.chart-modal-search input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-input);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+}
+.chart-modal-search input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .chart-modal-body {
   max-height: 72vh;
   overflow-y: auto;

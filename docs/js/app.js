@@ -122,13 +122,13 @@
 
   function localizePeriods(arr) {
     return (arr || []).map(function (d) {
-      return { label: periodLabel(d.label), value: d.value, count: d.count };
+      return { label: periodLabel(d.label), raw: d.label, value: d.value, count: d.count };
     });
   }
 
   function localizeBy(arr, cat) {
     return (arr || []).map(function (d) {
-      return { label: td(cat, d.label), value: d.value, count: d.count };
+      return { label: td(cat, d.label), raw: d.label, value: d.value, count: d.count };
     });
   }
 
@@ -189,25 +189,51 @@
     document.getElementById("chartRating").innerHTML = Charts.vBar(ch.byRating, "var(--chart-5)");
   }
 
+  function renderChartModal() {
+    if (!activeChart) return;
+    var def = CHART_DEFS[activeChart];
+    var data = chartData[activeChart] || [];
+    var title = document.getElementById("chartModalTitle");
+    var body = document.getElementById("chartModalBody");
+    var search = document.getElementById("chartModalSearch");
+    if (!def || !title || !body) return;
+    var q = search ? String(search.value || "").trim().toLowerCase() : "";
+    var rows = q ? data.filter(function (d) {
+      return (String(d.label || "") + " " + String(d.raw || "")).toLowerCase().indexOf(q) !== -1;
+    }) : data;
+    title.textContent = I18n.t(def.title) + " (" + (q ? rows.length + " / " + data.length : data.length) + ")";
+    if (!data.length) {
+      body.innerHTML = '<p class="muted">' + esc(I18n.t("chart.noData")) + '</p>';
+      return;
+    }
+    if (!rows.length) {
+      body.innerHTML = '<p class="muted">' + esc(I18n.t("chart.noMatches")) + '</p>';
+      return;
+    }
+    var max = def.max;
+    if (!max) {
+      max = data.reduce(function (m, d) { return Math.max(m, d.value); }, 0) || 1;
+    }
+    body.innerHTML = Charts.hBar(rows, def.color, 0, max);
+    body.scrollTop = 0;
+  }
+
   function openChart(name) {
     var def = CHART_DEFS[name];
     if (!def) return;
-    var data = chartData[name] || [];
     var modal = document.getElementById("chartModal");
-    var title = document.getElementById("chartModalTitle");
-    var body = document.getElementById("chartModalBody");
-    if (!modal || !title || !body) return;
-    title.textContent = I18n.t(def.title) + " (" + data.length + ")";
-    body.innerHTML = data.length
-      ? Charts.hBar(data, def.color, 0, def.max)
-      : '<p class="muted">' + esc(I18n.t("chart.noData")) + '</p>';
-    body.scrollTop = 0;
+    var search = document.getElementById("chartModalSearch");
+    if (!modal || !search) return;
     activeChart = name;
+    search.value = "";
+    search.hidden = !(chartData[name] || []).length;
+    renderChartModal();
     lastChartFocused = document.activeElement;
     modal.classList.add("show");
     modal.setAttribute("aria-hidden", "false");
     document.body.classList.add("modal-open");
-    document.getElementById("chartModalClose").focus();
+    if (search.hidden) document.getElementById("chartModalClose").focus();
+    else search.focus();
   }
 
   function closeChart() {
@@ -660,6 +686,10 @@
   document.getElementById("chartModalClose").addEventListener("click", closeChart);
   var chartBackdrop = document.querySelector("#chartModal .modal-backdrop");
   if (chartBackdrop) chartBackdrop.addEventListener("click", closeChart);
+  var chartSearch = document.getElementById("chartModalSearch");
+  if (chartSearch) chartSearch.addEventListener("input", function () {
+    if (activeChart) renderChartModal();
+  });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && activeDetailId) closeDetail();
     else if (e.key === "Escape" && activeChart) closeChart();
