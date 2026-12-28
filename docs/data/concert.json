@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-22T16:09:41.117Z",
+  "generatedAt": "2026-12-28T17:00:57.383Z",
   "counts": {
-    "events": 26,
-    "programmes": 89,
+    "events": 27,
+    "programmes": 92,
     "composers": 48,
-    "works": 86,
-    "orchestras": 8,
+    "works": 88,
+    "orchestras": 9,
     "years": 2
   },
   "byType": {
-    "Concert": 21,
+    "Concert": 22,
     "Opera": 3,
     "World": 1,
     "Ballet": 1
   },
   "dateRange": {
     "from": "2025-05-08",
-    "to": "2026-12-18"
+    "to": "2026-12-28"
   },
   "stats": [
     {
       "label": "Events",
-      "value": 26
+      "value": 27
     },
     {
       "label": "Pieces heard",
-      "value": 89
+      "value": 92
     },
     {
       "label": "Avg rating",
@@ -37,11 +37,11 @@
     },
     {
       "label": "Unique works",
-      "value": 86
+      "value": 88
     },
     {
       "label": "Orchestras",
-      "value": 8
+      "value": 9
     },
     {
       "label": "Years",
@@ -49,17 +49,17 @@
     }
   ],
   "ratings": {
-    "avg": 3.783333333333333
+    "avg": 3.78494623655914
   },
   "charts": {
     "byPeriod": [
       {
         "label": "Romantic",
-        "value": 20.9
+        "value": 23.9
       },
       {
         "label": "20th Century",
-        "value": 14.5
+        "value": 14.6
       },
       {
         "label": "Classical",
@@ -86,8 +86,8 @@
       },
       {
         "label": "Romantic",
-        "value": 4.03,
-        "count": 35
+        "value": 4.01,
+        "count": 38
       },
       {
         "label": "Contemporary",
@@ -116,6 +116,10 @@
         "value": 9
       },
       {
+        "label": "Pyotr Ilyich Tchaikovsky",
+        "value": 7
+      },
+      {
         "label": "Dmitri Shostakovich",
         "value": 4.1
       },
@@ -126,10 +130,6 @@
       {
         "label": "Wolfgang Amadeus Mozart",
         "value": 4.1
-      },
-      {
-        "label": "Pyotr Ilyich Tchaikovsky",
-        "value": 4
       },
       {
         "label": "Fryderyk Chopin",
@@ -284,6 +284,10 @@
         "value": 0.2
       },
       {
+        "label": "Aram Khachaturian",
+        "value": 0.1
+      },
+      {
         "label": "Franz Liszt",
         "value": 0.1
       },
@@ -373,8 +377,8 @@
       },
       {
         "label": "Pyotr Ilyich Tchaikovsky",
-        "value": 3.88,
-        "count": 4
+        "value": 3.86,
+        "count": 7
       },
       {
         "label": "Gioachino Rossini",
@@ -488,6 +492,10 @@
         "value": 1
       },
       {
+        "label": "Nikolay Alexeev",
+        "value": 1
+      },
+      {
         "label": "Roberto Gianola",
         "value": 1
       }
@@ -507,7 +515,7 @@
       },
       {
         "label": "Shenzhen Concert Hall",
-        "value": 2
+        "value": 3
       },
       {
         "label": "Sha Tin Town Hall",
@@ -525,7 +533,7 @@
       },
       {
         "label": "3",
-        "value": 12
+        "value": 13
       },
       {
         "label": "3.5",
@@ -533,11 +541,11 @@
       },
       {
         "label": "4",
-        "value": 30
+        "value": 31
       },
       {
         "label": "4.5",
-        "value": 12
+        "value": 13
       },
       {
         "label": "5",
@@ -585,6 +593,20 @@
         {
           "date": "2026-12-18",
           "conductor": "Maxim Emelyanychev"
+        }
+      ]
+    },
+    {
+      "title": "Pyotr Ilyich Tchaikovsky — The Nutcracker",
+      "count": 2,
+      "performances": [
+        {
+          "date": "2026-12-13",
+          "conductor": "Matthew Rowe"
+        },
+        {
+          "date": "2026-12-28",
+          "conductor": "Nikolay Alexeev"
         }
       ]
     }
@@ -1139,6 +1161,22 @@
       "notes": "7:30pm performance; UniCom Proudly Presents: Maxim Emelyanychev Conducts The Nutcracker; also performed on 2026-12-19 5:00pm; ~2h30 including one intermission; free pre-concert talk 6:45pm (Cantonese).",
       "review": "The Sleeping Beauty is selected by Emelyanychev himself and has 60min long! Sometimes I cannot get where the piece is located in the story. I feel the conductor want to adopt the music as a three-movement symphonic suite, though there are still pauses in between of different scenes, as long as the clapping from unconscious audience. Moreover, the audience is not that familiar with the melody in the Sleeping Beauty than that in the Nutcracker and the Swan Lake. \nAnd it is the second time to hear Mozart K488. I was very confused: in the first movement, the running is not fluent but often with some intervals (again, Uchida's version as my reference). Later I find that may come from his fortepiano performance: fortepiano cannot quickly respond to click on a key twice, so there must be a short interval compared with a modern piano. Maybe this is his HIP-style consideration. Besides, the solo part in 2nd movement is great, more 'free' than the one by Colleen Lee. \nThe Nutcracker Suite is commentless. Just sweet, enjoyable, and flawless to me. A great concert in total (except the grumbled audience) and I will be interested to hear Emelyanychev's fortepiano and HIP performances.",
       "venue_display": "HK Cultural Centre Concert Hall"
+    },
+    {
+      "concert_id": "27",
+      "date": "2026-12-28",
+      "venue": "Shenzhen Concert Hall",
+      "city": "Shenzhen",
+      "orchestra": "St. Petersburg Philharmonic Orchestra",
+      "conductor": "Nikolay Alexeev",
+      "soloists": "",
+      "event_type": "Concert",
+      "ticket_price": "",
+      "currency": "",
+      "companion": "",
+      "notes": "7:30pm performance; St. Petersburg Philharmonic Orchestra 2027 New Year's Concert; organized by Shenzhen Concert Hall and Wu Promotion; tickets RMB 1280(VIP)/1080/880/680/580/480/380/280; programme includes Tchaikovsky ballet excerpts before the interval.",
+      "review": "Not a world top 10 level performance as the old fame of St. Petersburg, but still a lovely one.\nThe two ballet excerpts are not the choice of the typical suites: more dances this time. 'Danse des cygnes' showed off the touching and sharp skills of the concertmaster (Lev Klychkov, I suppose) and the principal harp, the best part of the first half. However, *the Nutcracker* is not as good as HKPhil by Emelyanychev. Maybe due to the venue in Shenzhen Concert Hall, more music details were heard clearly; the bronze is not agile enough in the dances. The celesta for 'Danse de la fée-dragée' is also clumsy, the key touching is sticky and far from the feeling of light, subtle fées. And generally, the piano/forte variation are too steep sometimes, in my opinion.\n\nTchaikovsky No. 5 is fantastic. It is not flawless, but the magnificent soundwave melts those blemishes. At the beginning I thought the first two movement are too slow, the sentences are too separated; but in fact, it is a very fast performance (about 43 min in total) but keep a solemn pace. The bronze pushed the valse and the final movement to the brilliance. \n\nEncore is Khachaturian's *Masquerade Suite*, I. *Waltz*. A perfect one: music and performance. It is strange to find that the encore is always the best.",
+      "venue_display": "Shenzhen Concert Hall"
     }
   ],
   "programmes": [
@@ -3193,30 +3231,106 @@
       "section": "",
       "weight": 1,
       "encore": false
+    },
+    {
+      "concert_id": "27",
+      "piece_order": "1",
+      "composer": "Tchaikovsky",
+      "composer_full": "Pyotr Ilyich Tchaikovsky",
+      "work_title": "Swan Lake: Excerpts",
+      "opus": "Op. 20",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Nikolay Alexeev",
+      "soloists": "",
+      "performers": "",
+      "rating": 4.5,
+      "notes": "Excerpts (not the typical suite): Act II, No. 10 Scène; Valse; Danse des petits cygnes; Danse des cygnes; Danse espagnole.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "27",
+      "piece_order": "2",
+      "composer": "Tchaikovsky",
+      "composer_full": "Pyotr Ilyich Tchaikovsky",
+      "work_title": "The Nutcracker: Excerpts",
+      "opus": "Op. 71",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Nikolay Alexeev",
+      "soloists": "",
+      "performers": "",
+      "rating": 3,
+      "notes": "Excerpts: Ouverture miniature; Marche; Danse chinoise; Danse arabe; Danse espagnole; Danse russe; Danse des mirlitons; Valse des fleurs; Danse de la fée-dragée; Pas de deux.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "27",
+      "piece_order": "3",
+      "composer": "Tchaikovsky",
+      "composer_full": "Pyotr Ilyich Tchaikovsky",
+      "work_title": "Symphony No. 5 in E minor",
+      "opus": "Op. 64",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Nikolay Alexeev",
+      "soloists": "",
+      "performers": "",
+      "rating": 4,
+      "notes": "After the interval.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "27",
+      "piece_order": "4",
+      "composer": "Khachaturian",
+      "composer_full": "Aram Khachaturian",
+      "work_title": "Masquerade Suite: I. Waltz",
+      "opus": "",
+      "catalog": "",
+      "period": "20th Century",
+      "conductor": "Nokolay Alexeev",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "",
+      "tag": "",
+      "section": "encore",
+      "weight": 0.1,
+      "encore": true
     }
   ],
   "views": {
     "all": {
       "counts": {
-        "events": 26,
-        "programmes": 89,
+        "events": 27,
+        "programmes": 92,
         "composers": 48,
-        "works": 86,
-        "orchestras": 8,
+        "works": 88,
+        "orchestras": 9,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-18"
+        "to": "2026-12-28"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 26
+          "value": 27
         },
         {
           "label": "Pieces heard",
-          "value": 89
+          "value": 92
         },
         {
           "label": "Avg rating",
@@ -3228,11 +3342,11 @@
         },
         {
           "label": "Unique works",
-          "value": 86
+          "value": 88
         },
         {
           "label": "Orchestras",
-          "value": 8
+          "value": 9
         },
         {
           "label": "Years",
@@ -3240,17 +3354,17 @@
         }
       ],
       "ratings": {
-        "avg": 3.783333333333333
+        "avg": 3.78494623655914
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 20.9
+            "value": 23.9
           },
           {
             "label": "20th Century",
-            "value": 14.5
+            "value": 14.6
           },
           {
             "label": "Classical",
@@ -3277,8 +3391,8 @@
           },
           {
             "label": "Romantic",
-            "value": 4.03,
-            "count": 35
+            "value": 4.01,
+            "count": 38
           },
           {
             "label": "Contemporary",
@@ -3307,6 +3421,10 @@
             "value": 9
           },
           {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 7
+          },
+          {
             "label": "Dmitri Shostakovich",
             "value": 4.1
           },
@@ -3317,10 +3435,6 @@
           {
             "label": "Wolfgang Amadeus Mozart",
             "value": 4.1
-          },
-          {
-            "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 4
           },
           {
             "label": "Fryderyk Chopin",
@@ -3475,6 +3589,10 @@
             "value": 0.2
           },
           {
+            "label": "Aram Khachaturian",
+            "value": 0.1
+          },
+          {
             "label": "Franz Liszt",
             "value": 0.1
           },
@@ -3564,8 +3682,8 @@
           },
           {
             "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 3.88,
-            "count": 4
+            "value": 3.86,
+            "count": 7
           },
           {
             "label": "Gioachino Rossini",
@@ -3679,6 +3797,10 @@
             "value": 1
           },
           {
+            "label": "Nikolay Alexeev",
+            "value": 1
+          },
+          {
             "label": "Roberto Gianola",
             "value": 1
           }
@@ -3698,7 +3820,7 @@
           },
           {
             "label": "Shenzhen Concert Hall",
-            "value": 2
+            "value": 3
           },
           {
             "label": "Sha Tin Town Hall",
@@ -3716,7 +3838,7 @@
           },
           {
             "label": "3",
-            "value": 12
+            "value": 13
           },
           {
             "label": "3.5",
@@ -3724,11 +3846,11 @@
           },
           {
             "label": "4",
-            "value": 30
+            "value": 31
           },
           {
             "label": "4.5",
-            "value": 12
+            "value": 13
           },
           {
             "label": "5",
@@ -3778,30 +3900,44 @@
               "conductor": "Maxim Emelyanychev"
             }
           ]
+        },
+        {
+          "title": "Pyotr Ilyich Tchaikovsky — The Nutcracker",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-12-13",
+              "conductor": "Matthew Rowe"
+            },
+            {
+              "date": "2026-12-28",
+              "conductor": "Nikolay Alexeev"
+            }
+          ]
         }
       ]
     },
     "noWorld": {
       "counts": {
-        "events": 25,
-        "programmes": 81,
+        "events": 26,
+        "programmes": 84,
         "composers": 43,
-        "works": 78,
-        "orchestras": 7,
+        "works": 80,
+        "orchestras": 8,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-18"
+        "to": "2026-12-28"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 25
+          "value": 26
         },
         {
           "label": "Pieces heard",
-          "value": 81
+          "value": 84
         },
         {
           "label": "Avg rating",
@@ -3813,11 +3949,11 @@
         },
         {
           "label": "Unique works",
-          "value": 78
+          "value": 80
         },
         {
           "label": "Orchestras",
-          "value": 7
+          "value": 8
         },
         {
           "label": "Years",
@@ -3825,17 +3961,17 @@
         }
       ],
       "ratings": {
-        "avg": 3.8048780487804876
+        "avg": 3.8058823529411763
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 20.9
+            "value": 23.9
           },
           {
             "label": "20th Century",
-            "value": 14.5
+            "value": 14.6
           },
           {
             "label": "Classical",
@@ -3858,8 +3994,8 @@
           },
           {
             "label": "Romantic",
-            "value": 4.03,
-            "count": 35
+            "value": 4.01,
+            "count": 38
           },
           {
             "label": "Contemporary",
@@ -3883,6 +4019,10 @@
             "value": 9
           },
           {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 7
+          },
+          {
             "label": "Dmitri Shostakovich",
             "value": 4.1
           },
@@ -3893,10 +4033,6 @@
           {
             "label": "Wolfgang Amadeus Mozart",
             "value": 4.1
-          },
-          {
-            "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 4
           },
           {
             "label": "Fryderyk Chopin",
@@ -4031,6 +4167,10 @@
             "value": 0.2
           },
           {
+            "label": "Aram Khachaturian",
+            "value": 0.1
+          },
+          {
             "label": "Franz Liszt",
             "value": 0.1
           },
@@ -4120,8 +4260,8 @@
           },
           {
             "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 3.88,
-            "count": 4
+            "value": 3.86,
+            "count": 7
           },
           {
             "label": "Gioachino Rossini",
@@ -4225,6 +4365,10 @@
             "value": 1
           },
           {
+            "label": "Nikolay Alexeev",
+            "value": 1
+          },
+          {
             "label": "Roberto Gianola",
             "value": 1
           }
@@ -4244,7 +4388,7 @@
           },
           {
             "label": "Shenzhen Concert Hall",
-            "value": 2
+            "value": 3
           }
         ],
         "byRating": [
@@ -4258,7 +4402,7 @@
           },
           {
             "label": "3",
-            "value": 9
+            "value": 10
           },
           {
             "label": "3.5",
@@ -4266,11 +4410,11 @@
           },
           {
             "label": "4",
-            "value": 28
+            "value": 29
           },
           {
             "label": "4.5",
-            "value": 11
+            "value": 12
           },
           {
             "label": "5",
@@ -4320,30 +4464,44 @@
               "conductor": "Maxim Emelyanychev"
             }
           ]
+        },
+        {
+          "title": "Pyotr Ilyich Tchaikovsky — The Nutcracker",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-12-13",
+              "conductor": "Matthew Rowe"
+            },
+            {
+              "date": "2026-12-28",
+              "conductor": "Nikolay Alexeev"
+            }
+          ]
         }
       ]
     },
     "noOpera": {
       "counts": {
-        "events": 22,
-        "programmes": 71,
+        "events": 23,
+        "programmes": 74,
         "composers": 36,
-        "works": 68,
-        "orchestras": 7,
+        "works": 70,
+        "orchestras": 8,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-18"
+        "to": "2026-12-28"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 22
+          "value": 23
         },
         {
           "label": "Pieces heard",
-          "value": 71
+          "value": 74
         },
         {
           "label": "Avg rating",
@@ -4355,11 +4513,11 @@
         },
         {
           "label": "Unique works",
-          "value": 68
+          "value": 70
         },
         {
           "label": "Orchestras",
-          "value": 7
+          "value": 8
         },
         {
           "label": "Years",
@@ -4367,17 +4525,17 @@
         }
       ],
       "ratings": {
-        "avg": 3.6785714285714284
+        "avg": 3.684931506849315
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 18.3
+            "value": 21.3
           },
           {
             "label": "20th Century",
-            "value": 14.5
+            "value": 14.6
           },
           {
             "label": "Classical",
@@ -4405,7 +4563,7 @@
           {
             "label": "Romantic",
             "value": 3.89,
-            "count": 20
+            "count": 23
           },
           {
             "label": "Contemporary",
@@ -4434,6 +4592,10 @@
             "value": 9
           },
           {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 6
+          },
+          {
             "label": "Dmitri Shostakovich",
             "value": 4.1
           },
@@ -4451,10 +4613,6 @@
           },
           {
             "label": "Maurice Ravel",
-            "value": 3
-          },
-          {
-            "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3
           },
           {
@@ -4570,6 +4728,10 @@
             "value": 0.3
           },
           {
+            "label": "Aram Khachaturian",
+            "value": 0.1
+          },
+          {
             "label": "Franz Liszt",
             "value": 0.1
           },
@@ -4629,7 +4791,7 @@
           {
             "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3.83,
-            "count": 3
+            "count": 6
           },
           {
             "label": "I Wayan Sudirana",
@@ -4730,6 +4892,10 @@
             "value": 1
           },
           {
+            "label": "Nikolay Alexeev",
+            "value": 1
+          },
+          {
             "label": "Robert Kružík",
             "value": 1
           }
@@ -4745,7 +4911,7 @@
           },
           {
             "label": "Shenzhen Concert Hall",
-            "value": 2
+            "value": 3
           },
           {
             "label": "HK Cultural Centre Grand Theatre",
@@ -4767,7 +4933,7 @@
           },
           {
             "label": "3",
-            "value": 11
+            "value": 12
           },
           {
             "label": "3.5",
@@ -4775,11 +4941,11 @@
           },
           {
             "label": "4",
-            "value": 23
+            "value": 24
           },
           {
             "label": "4.5",
-            "value": 8
+            "value": 9
           },
           {
             "label": "5",
@@ -4829,30 +4995,44 @@
               "conductor": "Maxim Emelyanychev"
             }
           ]
+        },
+        {
+          "title": "Pyotr Ilyich Tchaikovsky — The Nutcracker",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-12-13",
+              "conductor": "Matthew Rowe"
+            },
+            {
+              "date": "2026-12-28",
+              "conductor": "Nikolay Alexeev"
+            }
+          ]
         }
       ]
     },
     "none": {
       "counts": {
-        "events": 21,
-        "programmes": 63,
+        "events": 22,
+        "programmes": 66,
         "composers": 31,
-        "works": 60,
-        "orchestras": 6,
+        "works": 62,
+        "orchestras": 7,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-18"
+        "to": "2026-12-28"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 21
+          "value": 22
         },
         {
           "label": "Pieces heard",
-          "value": 63
+          "value": 66
         },
         {
           "label": "Avg rating",
@@ -4864,11 +5044,11 @@
         },
         {
           "label": "Unique works",
-          "value": 60
+          "value": 62
         },
         {
           "label": "Orchestras",
-          "value": 6
+          "value": 7
         },
         {
           "label": "Years",
@@ -4876,17 +5056,17 @@
         }
       ],
       "ratings": {
-        "avg": 3.693548387096774
+        "avg": 3.7
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 18.3
+            "value": 21.3
           },
           {
             "label": "20th Century",
-            "value": 14.5
+            "value": 14.6
           },
           {
             "label": "Classical",
@@ -4910,7 +5090,7 @@
           {
             "label": "Romantic",
             "value": 3.89,
-            "count": 20
+            "count": 23
           },
           {
             "label": "Contemporary",
@@ -4934,6 +5114,10 @@
             "value": 9
           },
           {
+            "label": "Pyotr Ilyich Tchaikovsky",
+            "value": 6
+          },
+          {
             "label": "Dmitri Shostakovich",
             "value": 4.1
           },
@@ -4951,10 +5135,6 @@
           },
           {
             "label": "Maurice Ravel",
-            "value": 3
-          },
-          {
-            "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3
           },
           {
@@ -5050,6 +5230,10 @@
             "value": 0.3
           },
           {
+            "label": "Aram Khachaturian",
+            "value": 0.1
+          },
+          {
             "label": "Franz Liszt",
             "value": 0.1
           },
@@ -5109,7 +5293,7 @@
           {
             "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3.83,
-            "count": 3
+            "count": 6
           },
           {
             "label": "Johannes Brahms",
@@ -5200,6 +5384,10 @@
             "value": 1
           },
           {
+            "label": "Nikolay Alexeev",
+            "value": 1
+          },
+          {
             "label": "Robert Kružík",
             "value": 1
           }
@@ -5215,7 +5403,7 @@
           },
           {
             "label": "Shenzhen Concert Hall",
-            "value": 2
+            "value": 3
           },
           {
             "label": "HK Cultural Centre Grand Theatre",
@@ -5233,7 +5421,7 @@
           },
           {
             "label": "3",
-            "value": 8
+            "value": 9
           },
           {
             "label": "3.5",
@@ -5241,11 +5429,11 @@
           },
           {
             "label": "4",
-            "value": 21
+            "value": 22
           },
           {
             "label": "4.5",
-            "value": 7
+            "value": 8
           },
           {
             "label": "5",
@@ -5293,6 +5481,20 @@
             {
               "date": "2026-12-18",
               "conductor": "Maxim Emelyanychev"
+            }
+          ]
+        },
+        {
+          "title": "Pyotr Ilyich Tchaikovsky — The Nutcracker",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-12-13",
+              "conductor": "Matthew Rowe"
+            },
+            {
+              "date": "2026-12-28",
+              "conductor": "Nikolay Alexeev"
             }
           ]
         }
