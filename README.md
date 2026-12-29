@@ -299,11 +299,15 @@ dictionary.
 
 ### Piece weight
 
-`weight` is used only by the **Most-Heard Composers** and **Pieces by Period**
-charts. Leave it empty for the automatic rule: encores and `tag = Opera` excerpts
-count **0.1**, everything else **1**. Enter a number (0 < weight ≤ 1) to override —
-e.g. `0.5` for a half-work, or `0.1` for a Lieder excerpt or a single dance/movement from a suite/set. Rating statistics are
-never weighted: each performance is a complete experience.
+`weight` is used by the **Most-Heard Composers**, **Pieces by Period** charts and
+the **Repeated Works** count. Leave it empty for the automatic rule: encores and
+`tag = Opera` excerpts count **0.1**, everything else **1**. Enter a number
+(0 < weight ≤ 1) to override — e.g. `0.5` for a half-work, or `0.1` for a Lieder
+excerpt or a single dance/movement from a suite/set. Repeated Works sums the weights
+of each work's non-encore performances (so two full performances show `2×`, while a
+full performance plus an excerpt at `0.5` shows `1.5×`, and Opera excerpts can total
+less than `1×`). Rating statistics are never weighted: each performance is a complete
+experience.
 
 ### Period conventions
 
@@ -347,17 +351,19 @@ Grout/Palisca's *A History of Western Music*.
 Ratings are **per piece**, on a **0–5** scale (0.5 steps are enough; `0` = unacceptable).
 Leave a rating **empty when you have no clear impression**.
 
-A rating is for **one specific performance**, not a verdict on the work itself: it
-includes how it was played on the night and the concert environment (hall, seat, mood),
-so the same work can score very differently across hearings. It also reflects **how much
-you personally enjoy the work** — some contemporary pieces are hard to grasp, so they
-rarely score high. The goal is consistency in your own terms, not precision.
+A rating is for **one specific performance**, not a verdict on the work itself.
+From now on it judges the **pure musical performance**: how the performers played
+and communicated the music on the night. Do **not** let the audience, hall comfort,
+seat or external distractions affect the score; mention those in the concert review
+(`concerts.csv` → `review`) instead. It still reflects **how much you personally
+enjoy the work** — some contemporary pieces are hard to grasp, so they rarely score
+high. The goal is consistency in your own terms, not precision.
 
 ### What to weigh (five lenses)
 
 1. **Technical execution** — accuracy, intonation, ensemble, coordination.
 2. **Interpretation & style** — phrasing, tempo, dynamics, structure, stylistic fit.
-3. **Sound & balance** — tone, blend, dynamic range, hall/acoustics.
+3. **Sound & balance** — tone, blend, dynamic range, balance and clarity on stage (audience noise belongs in comments, not the score).
 4. **Communication & presence** — soloist charisma, conductor's control, risk, spontaneity.
 5. **Impact & memorability** — did it move you? would you seek it out again? did it change how you hear the work?
 
@@ -384,6 +390,7 @@ this is more about the event; note it in the piece's `notes` if it matters.
 - Reserve **4.5–5** for roughly the top **10%** of experiences.
 - Anchor **relative to your best live hearing or a reference recording**, not to the rest of the same evening.
 - Score the five lenses first; if two are clearly weak, the total should not be 4.5+.
+- Score the musical performance only; put audience behaviour and venue discomfort in the review, not the rating.
 - Re-check the next day, when the buzz has faded.
 - If more than half your scores are ≥4, you are probably being generous.
 

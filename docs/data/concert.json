@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:32:44.602Z",
+  "generatedAt": "2026-12-29T15:49:47.200Z",
   "counts": {
     "events": 28,
     "programmes": 97,
@@ -619,7 +619,7 @@
     },
     {
       "title": "Georges Bizet — Carmen",
-      "count": 2,
+      "count": 0.6,
       "performances": [
         {
           "date": "2026-10-22",
@@ -4103,7 +4103,7 @@
         },
         {
           "title": "Georges Bizet — Carmen",
-          "count": 2,
+          "count": 0.6,
           "performances": [
             {
               "date": "2026-10-22",
@@ -4716,7 +4716,7 @@
         },
         {
           "title": "Georges Bizet — Carmen",
-          "count": 2,
+          "count": 0.6,
           "performances": [
             {
               "date": "2026-10-22",
