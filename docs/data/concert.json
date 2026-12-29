@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-28T17:05:51.386Z",
+  "generatedAt": "2026-12-29T15:32:44.602Z",
   "counts": {
-    "events": 27,
-    "programmes": 92,
-    "composers": 48,
-    "works": 88,
+    "events": 28,
+    "programmes": 97,
+    "composers": 50,
+    "works": 91,
     "orchestras": 9,
     "years": 2
   },
   "byType": {
-    "Concert": 22,
+    "Concert": 23,
     "Opera": 3,
     "World": 1,
     "Ballet": 1
   },
   "dateRange": {
     "from": "2025-05-08",
-    "to": "2026-12-28"
+    "to": "2026-12-29"
   },
   "stats": [
     {
       "label": "Events",
-      "value": 27
+      "value": 28
     },
     {
       "label": "Pieces heard",
-      "value": 92
+      "value": 97
     },
     {
       "label": "Avg rating",
@@ -33,11 +33,11 @@
     },
     {
       "label": "Composers",
-      "value": 48
+      "value": 50
     },
     {
       "label": "Unique works",
-      "value": 88
+      "value": 91
     },
     {
       "label": "Orchestras",
@@ -49,21 +49,21 @@
     }
   ],
   "ratings": {
-    "avg": 3.78494623655914
+    "avg": 3.7653061224489797
   },
   "charts": {
     "byPeriod": [
       {
         "label": "Romantic",
-        "value": 23.9
+        "value": 25.5
       },
       {
         "label": "20th Century",
-        "value": 14.6
+        "value": 16.6
       },
       {
         "label": "Classical",
-        "value": 13.2
+        "value": 14.2
       },
       {
         "label": "Post-Romantic",
@@ -86,8 +86,8 @@
       },
       {
         "label": "Romantic",
-        "value": 4.01,
-        "count": 38
+        "value": 4,
+        "count": 40
       },
       {
         "label": "Contemporary",
@@ -95,19 +95,19 @@
         "count": 7
       },
       {
-        "label": "20th Century",
-        "value": 3.57,
-        "count": 16
-      },
-      {
         "label": "World",
         "value": 3.56,
         "count": 8
       },
       {
+        "label": "20th Century",
+        "value": 3.5,
+        "count": 18
+      },
+      {
         "label": "Classical",
-        "value": 3.05,
-        "count": 13
+        "value": 3.08,
+        "count": 14
       }
     ],
     "byComposer": [
@@ -132,12 +132,12 @@
         "value": 4.1
       },
       {
-        "label": "Fryderyk Chopin",
-        "value": 3.4
+        "label": "Maurice Ravel",
+        "value": 4
       },
       {
-        "label": "Maurice Ravel",
-        "value": 3
+        "label": "Fryderyk Chopin",
+        "value": 3.4
       },
       {
         "label": "Richard Strauss",
@@ -169,6 +169,10 @@
       },
       {
         "label": "Johannes Brahms",
+        "value": 1.3
+      },
+      {
+        "label": "Manuel de Falla",
         "value": 1.3
       },
       {
@@ -212,6 +216,10 @@
         "value": 1
       },
       {
+        "label": "Franz Joseph Haydn",
+        "value": 1
+      },
+      {
         "label": "Giacomo Puccini",
         "value": 1
       },
@@ -229,6 +237,10 @@
       },
       {
         "label": "Igor Stravinsky",
+        "value": 1
+      },
+      {
+        "label": "Johann Strauss II",
         "value": 1
       },
       {
@@ -260,15 +272,15 @@
         "value": 1
       },
       {
+        "label": "Georges Bizet",
+        "value": 0.6
+      },
+      {
         "label": "Gaetano Donizetti",
         "value": 0.3
       },
       {
         "label": "Gioachino Rossini",
-        "value": 0.3
-      },
-      {
-        "label": "Manuel de Falla",
         "value": 0.3
       },
       {
@@ -292,10 +304,6 @@
         "value": 0.1
       },
       {
-        "label": "Georges Bizet",
-        "value": 0.1
-      },
-      {
         "label": "Ignacy Jan Paderewski",
         "value": 0.1
       },
@@ -305,6 +313,10 @@
       },
       {
         "label": "Johann Sebastian Bach",
+        "value": 0.1
+      },
+      {
+        "label": "Johann Strauss I",
         "value": 0.1
       },
       {
@@ -371,11 +383,6 @@
         "count": 2
       },
       {
-        "label": "Manuel de Falla",
-        "value": 4,
-        "count": 2
-      },
-      {
         "label": "Pyotr Ilyich Tchaikovsky",
         "value": 3.86,
         "count": 7
@@ -396,14 +403,24 @@
         "count": 2
       },
       {
+        "label": "Manuel de Falla",
+        "value": 3.67,
+        "count": 3
+      },
+      {
         "label": "Esa-Pekka Salonen",
         "value": 3.5,
         "count": 4
       },
       {
-        "label": "Maurice Ravel",
+        "label": "Georges Bizet",
         "value": 3.5,
-        "count": 3
+        "count": 2
+      },
+      {
+        "label": "Maurice Ravel",
+        "value": 3.38,
+        "count": 4
       },
       {
         "label": "Zamzuriah Zahari",
@@ -449,6 +466,10 @@
       },
       {
         "label": "Christoph Koncz",
+        "value": 1
+      },
+      {
+        "label": "Emmanuel Tjeknavorian",
         "value": 1
       },
       {
@@ -503,7 +524,7 @@
     "byVenue": [
       {
         "label": "HK Cultural Centre Concert Hall",
-        "value": 16
+        "value": 17
       },
       {
         "label": "HK City Hall Concert Hall",
@@ -533,15 +554,15 @@
       },
       {
         "label": "3",
-        "value": 13
+        "value": 15
       },
       {
         "label": "3.5",
-        "value": 21
+        "value": 23
       },
       {
         "label": "4",
-        "value": 31
+        "value": 32
       },
       {
         "label": "4.5",
@@ -554,6 +575,20 @@
     ]
   },
   "repeatedWorks": [
+    {
+      "title": "Maurice Ravel — Boléro",
+      "count": 2,
+      "performances": [
+        {
+          "date": "2025-05-08",
+          "conductor": "Christoph Koncz"
+        },
+        {
+          "date": "2026-12-29",
+          "conductor": "Emmanuel Tjeknavorian"
+        }
+      ]
+    },
     {
       "title": "Ludwig van Beethoven — Piano Concerto No. 5 \"Emperor\"",
       "count": 2,
@@ -579,6 +614,20 @@
         {
           "date": "2026-06-03",
           "conductor": "Andris Nelsons"
+        }
+      ]
+    },
+    {
+      "title": "Georges Bizet — Carmen",
+      "count": 2,
+      "performances": [
+        {
+          "date": "2026-10-22",
+          "conductor": "Michele Spotti"
+        },
+        {
+          "date": "2026-12-29",
+          "conductor": "Emmanuel Tjeknavorian"
         }
       ]
     },
@@ -1177,6 +1226,22 @@
       "notes": "7:30pm performance; St. Petersburg Philharmonic Orchestra 2027 New Year's Concert; organized by Shenzhen Concert Hall and Wu Promotion; tickets RMB 1280(VIP)/1080/880/680/580/480/380/280; programme includes Tchaikovsky ballet excerpts before the interval.",
       "review": "Not a world top 10 level performance as the old fame of St. Petersburg, but still a lovely one.\nThe two ballet excerpts are not the choice of the typical suites: more dances this time. 'Danse des cygnes' showed off the touching and sharp skills of the concertmaster (Lev Klychkov, I suppose) and the principal harp, the best part of the first half. However, *the Nutcracker* is not as good as HKPhil by Emelyanychev. Maybe due to the venue in Shenzhen Concert Hall, more music details were heard clearly; the bronze is not agile enough in the dances. The celesta for 'Danse de la fée-dragée' is also clumsy, the key touching is sticky and far from the feeling of light, subtle fées. And generally, the piano/forte variation are too steep sometimes, in my opinion.\n\nTchaikovsky No. 5 is fantastic. It is not flawless, but the magnificent soundwave melts those blemishes. At the beginning I thought the first two movement are too slow, the sentences are too separated; but in fact, it is a very fast performance (about 43 min in total) but keep a solemn pace. The bronze pushed the valse and the final movement to the brilliance. \n\nEncore is Khachaturian's *Masquerade Suite*, I. *Waltz*. A perfect one: music and performance. It is strange to find that the encore is always the best.",
       "venue_display": "Shenzhen Concert Hall"
+    },
+    {
+      "concert_id": "28",
+      "date": "2026-12-29",
+      "venue": "Hong Kong Cultural Centre Concert Hall",
+      "city": "Hong Kong",
+      "orchestra": "Hong Kong Philharmonic Orchestra",
+      "conductor": "Emmanuel Tjeknavorian",
+      "soloists": "Fleur Barron (mezzo-soprano)",
+      "event_type": "Concert",
+      "ticket_price": "",
+      "currency": "",
+      "companion": "",
+      "notes": "7:30pm performance; also performed on 2026-12-30 7:30pm; China Life (Overseas) Proudly Sponsors: New Year Celebration: Amour & Adieu; ~1h55 including one intermission.",
+      "review": "",
+      "venue_display": "HK Cultural Centre Concert Hall"
     }
   ],
   "programmes": [
@@ -3307,30 +3372,144 @@
       "section": "encore",
       "weight": 0.1,
       "encore": true
+    },
+    {
+      "concert_id": "28",
+      "piece_order": "1",
+      "composer": "J Strauss II",
+      "composer_full": "Johann Strauss II",
+      "work_title": "Wein, Weib und Gesang",
+      "opus": "Op. 333",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Emmanuel Tjeknavorian",
+      "soloists": "",
+      "performers": "",
+      "rating": 4,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "28",
+      "piece_order": "2",
+      "composer": "Falla",
+      "composer_full": "Manuel de Falla",
+      "work_title": "Siete canciones populares españolas",
+      "opus": "",
+      "catalog": "",
+      "period": "20th Century",
+      "conductor": "Emmanuel Tjeknavorian",
+      "soloists": "Fleur Barron (mezzo-soprano)",
+      "performers": "",
+      "rating": 3,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "28",
+      "piece_order": "3",
+      "composer": "Bizet",
+      "composer_full": "Georges Bizet",
+      "work_title": "Carmen: Excerpts",
+      "opus": "",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Emmanuel Tjeknavorian",
+      "soloists": "Fleur Barron (mezzo-soprano)",
+      "performers": "",
+      "rating": 3.5,
+      "notes": "Les Toréadors; Prélude Aragonaise; Habanera; Intermezzo; Séguedille; Les Dragons d'Alcala; Chanson Bohème",
+      "tag": "Opera",
+      "section": "",
+      "weight": 0.5,
+      "encore": false
+    },
+    {
+      "concert_id": "28",
+      "piece_order": "4",
+      "composer": "Haydn",
+      "composer_full": "Franz Joseph Haydn",
+      "work_title": "Symphony No. 45 in F sharp minor \"Farewell\"",
+      "opus": "",
+      "catalog": "Hob I:45",
+      "period": "Classical",
+      "conductor": "Emmanuel Tjeknavorian",
+      "soloists": "",
+      "performers": "",
+      "rating": 3.5,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "28",
+      "piece_order": "5",
+      "composer": "Ravel",
+      "composer_full": "Maurice Ravel",
+      "work_title": "Boléro",
+      "opus": "",
+      "catalog": "",
+      "period": "20th Century",
+      "conductor": "Emmanuel Tjeknavorian",
+      "soloists": "",
+      "performers": "",
+      "rating": 3,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "28",
+      "piece_order": "6",
+      "composer": "Strauss",
+      "composer_full": "Johann Strauss I",
+      "work_title": "Radetzky March",
+      "opus": "Op. 228",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Emmanuel Tjeknavorian",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "",
+      "tag": "",
+      "section": "encore",
+      "weight": 0.1,
+      "encore": true
     }
   ],
   "views": {
     "all": {
       "counts": {
-        "events": 27,
-        "programmes": 92,
-        "composers": 48,
-        "works": 88,
+        "events": 28,
+        "programmes": 97,
+        "composers": 50,
+        "works": 91,
         "orchestras": 9,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-28"
+        "to": "2026-12-29"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 27
+          "value": 28
         },
         {
           "label": "Pieces heard",
-          "value": 92
+          "value": 97
         },
         {
           "label": "Avg rating",
@@ -3338,11 +3517,11 @@
         },
         {
           "label": "Composers",
-          "value": 48
+          "value": 50
         },
         {
           "label": "Unique works",
-          "value": 88
+          "value": 91
         },
         {
           "label": "Orchestras",
@@ -3354,21 +3533,21 @@
         }
       ],
       "ratings": {
-        "avg": 3.78494623655914
+        "avg": 3.7653061224489797
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 23.9
+            "value": 25.5
           },
           {
             "label": "20th Century",
-            "value": 14.6
+            "value": 16.6
           },
           {
             "label": "Classical",
-            "value": 13.2
+            "value": 14.2
           },
           {
             "label": "Post-Romantic",
@@ -3391,8 +3570,8 @@
           },
           {
             "label": "Romantic",
-            "value": 4.01,
-            "count": 38
+            "value": 4,
+            "count": 40
           },
           {
             "label": "Contemporary",
@@ -3400,19 +3579,19 @@
             "count": 7
           },
           {
-            "label": "20th Century",
-            "value": 3.57,
-            "count": 16
-          },
-          {
             "label": "World",
             "value": 3.56,
             "count": 8
           },
           {
+            "label": "20th Century",
+            "value": 3.5,
+            "count": 18
+          },
+          {
             "label": "Classical",
-            "value": 3.05,
-            "count": 13
+            "value": 3.08,
+            "count": 14
           }
         ],
         "byComposer": [
@@ -3437,12 +3616,12 @@
             "value": 4.1
           },
           {
-            "label": "Fryderyk Chopin",
-            "value": 3.4
+            "label": "Maurice Ravel",
+            "value": 4
           },
           {
-            "label": "Maurice Ravel",
-            "value": 3
+            "label": "Fryderyk Chopin",
+            "value": 3.4
           },
           {
             "label": "Richard Strauss",
@@ -3474,6 +3653,10 @@
           },
           {
             "label": "Johannes Brahms",
+            "value": 1.3
+          },
+          {
+            "label": "Manuel de Falla",
             "value": 1.3
           },
           {
@@ -3517,6 +3700,10 @@
             "value": 1
           },
           {
+            "label": "Franz Joseph Haydn",
+            "value": 1
+          },
+          {
             "label": "Giacomo Puccini",
             "value": 1
           },
@@ -3534,6 +3721,10 @@
           },
           {
             "label": "Igor Stravinsky",
+            "value": 1
+          },
+          {
+            "label": "Johann Strauss II",
             "value": 1
           },
           {
@@ -3565,15 +3756,15 @@
             "value": 1
           },
           {
+            "label": "Georges Bizet",
+            "value": 0.6
+          },
+          {
             "label": "Gaetano Donizetti",
             "value": 0.3
           },
           {
             "label": "Gioachino Rossini",
-            "value": 0.3
-          },
-          {
-            "label": "Manuel de Falla",
             "value": 0.3
           },
           {
@@ -3597,10 +3788,6 @@
             "value": 0.1
           },
           {
-            "label": "Georges Bizet",
-            "value": 0.1
-          },
-          {
             "label": "Ignacy Jan Paderewski",
             "value": 0.1
           },
@@ -3610,6 +3797,10 @@
           },
           {
             "label": "Johann Sebastian Bach",
+            "value": 0.1
+          },
+          {
+            "label": "Johann Strauss I",
             "value": 0.1
           },
           {
@@ -3676,11 +3867,6 @@
             "count": 2
           },
           {
-            "label": "Manuel de Falla",
-            "value": 4,
-            "count": 2
-          },
-          {
             "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3.86,
             "count": 7
@@ -3701,14 +3887,24 @@
             "count": 2
           },
           {
+            "label": "Manuel de Falla",
+            "value": 3.67,
+            "count": 3
+          },
+          {
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
           },
           {
-            "label": "Maurice Ravel",
+            "label": "Georges Bizet",
             "value": 3.5,
-            "count": 3
+            "count": 2
+          },
+          {
+            "label": "Maurice Ravel",
+            "value": 3.38,
+            "count": 4
           },
           {
             "label": "Zamzuriah Zahari",
@@ -3754,6 +3950,10 @@
           },
           {
             "label": "Christoph Koncz",
+            "value": 1
+          },
+          {
+            "label": "Emmanuel Tjeknavorian",
             "value": 1
           },
           {
@@ -3808,7 +4008,7 @@
         "byVenue": [
           {
             "label": "HK Cultural Centre Concert Hall",
-            "value": 16
+            "value": 17
           },
           {
             "label": "HK City Hall Concert Hall",
@@ -3838,15 +4038,15 @@
           },
           {
             "label": "3",
-            "value": 13
+            "value": 15
           },
           {
             "label": "3.5",
-            "value": 21
+            "value": 23
           },
           {
             "label": "4",
-            "value": 31
+            "value": 32
           },
           {
             "label": "4.5",
@@ -3859,6 +4059,20 @@
         ]
       },
       "repeatedWorks": [
+        {
+          "title": "Maurice Ravel — Boléro",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2025-05-08",
+              "conductor": "Christoph Koncz"
+            },
+            {
+              "date": "2026-12-29",
+              "conductor": "Emmanuel Tjeknavorian"
+            }
+          ]
+        },
         {
           "title": "Ludwig van Beethoven — Piano Concerto No. 5 \"Emperor\"",
           "count": 2,
@@ -3884,6 +4098,20 @@
             {
               "date": "2026-06-03",
               "conductor": "Andris Nelsons"
+            }
+          ]
+        },
+        {
+          "title": "Georges Bizet — Carmen",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-10-22",
+              "conductor": "Michele Spotti"
+            },
+            {
+              "date": "2026-12-29",
+              "conductor": "Emmanuel Tjeknavorian"
             }
           ]
         },
@@ -3919,25 +4147,25 @@
     },
     "noWorld": {
       "counts": {
-        "events": 26,
-        "programmes": 84,
-        "composers": 43,
-        "works": 80,
+        "events": 27,
+        "programmes": 89,
+        "composers": 45,
+        "works": 83,
         "orchestras": 8,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-28"
+        "to": "2026-12-29"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 26
+          "value": 27
         },
         {
           "label": "Pieces heard",
-          "value": 84
+          "value": 89
         },
         {
           "label": "Avg rating",
@@ -3945,11 +4173,11 @@
         },
         {
           "label": "Composers",
-          "value": 43
+          "value": 45
         },
         {
           "label": "Unique works",
-          "value": 80
+          "value": 83
         },
         {
           "label": "Orchestras",
@@ -3961,21 +4189,21 @@
         }
       ],
       "ratings": {
-        "avg": 3.8058823529411763
+        "avg": 3.783333333333333
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 23.9
+            "value": 25.5
           },
           {
             "label": "20th Century",
-            "value": 14.6
+            "value": 16.6
           },
           {
             "label": "Classical",
-            "value": 13.2
+            "value": 14.2
           },
           {
             "label": "Post-Romantic",
@@ -3994,8 +4222,8 @@
           },
           {
             "label": "Romantic",
-            "value": 4.01,
-            "count": 38
+            "value": 4,
+            "count": 40
           },
           {
             "label": "Contemporary",
@@ -4004,13 +4232,13 @@
           },
           {
             "label": "20th Century",
-            "value": 3.57,
-            "count": 16
+            "value": 3.5,
+            "count": 18
           },
           {
             "label": "Classical",
-            "value": 3.05,
-            "count": 13
+            "value": 3.08,
+            "count": 14
           }
         ],
         "byComposer": [
@@ -4035,12 +4263,12 @@
             "value": 4.1
           },
           {
-            "label": "Fryderyk Chopin",
-            "value": 3.4
+            "label": "Maurice Ravel",
+            "value": 4
           },
           {
-            "label": "Maurice Ravel",
-            "value": 3
+            "label": "Fryderyk Chopin",
+            "value": 3.4
           },
           {
             "label": "Richard Strauss",
@@ -4064,6 +4292,10 @@
           },
           {
             "label": "Johannes Brahms",
+            "value": 1.3
+          },
+          {
+            "label": "Manuel de Falla",
             "value": 1.3
           },
           {
@@ -4107,11 +4339,19 @@
             "value": 1
           },
           {
+            "label": "Franz Joseph Haydn",
+            "value": 1
+          },
+          {
             "label": "Giacomo Puccini",
             "value": 1
           },
           {
             "label": "Igor Stravinsky",
+            "value": 1
+          },
+          {
+            "label": "Johann Strauss II",
             "value": 1
           },
           {
@@ -4143,15 +4383,15 @@
             "value": 1
           },
           {
+            "label": "Georges Bizet",
+            "value": 0.6
+          },
+          {
             "label": "Gaetano Donizetti",
             "value": 0.3
           },
           {
             "label": "Gioachino Rossini",
-            "value": 0.3
-          },
-          {
-            "label": "Manuel de Falla",
             "value": 0.3
           },
           {
@@ -4175,10 +4415,6 @@
             "value": 0.1
           },
           {
-            "label": "Georges Bizet",
-            "value": 0.1
-          },
-          {
             "label": "Ignacy Jan Paderewski",
             "value": 0.1
           },
@@ -4188,6 +4424,10 @@
           },
           {
             "label": "Johann Sebastian Bach",
+            "value": 0.1
+          },
+          {
+            "label": "Johann Strauss I",
             "value": 0.1
           },
           {
@@ -4254,11 +4494,6 @@
             "count": 2
           },
           {
-            "label": "Manuel de Falla",
-            "value": 4,
-            "count": 2
-          },
-          {
             "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3.86,
             "count": 7
@@ -4274,14 +4509,24 @@
             "count": 2
           },
           {
+            "label": "Manuel de Falla",
+            "value": 3.67,
+            "count": 3
+          },
+          {
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
           },
           {
-            "label": "Maurice Ravel",
+            "label": "Georges Bizet",
             "value": 3.5,
-            "count": 3
+            "count": 2
+          },
+          {
+            "label": "Maurice Ravel",
+            "value": 3.38,
+            "count": 4
           },
           {
             "label": "Wolfgang Amadeus Mozart",
@@ -4322,6 +4567,10 @@
           },
           {
             "label": "Christoph Koncz",
+            "value": 1
+          },
+          {
+            "label": "Emmanuel Tjeknavorian",
             "value": 1
           },
           {
@@ -4376,7 +4625,7 @@
         "byVenue": [
           {
             "label": "HK Cultural Centre Concert Hall",
-            "value": 16
+            "value": 17
           },
           {
             "label": "HK City Hall Concert Hall",
@@ -4402,15 +4651,15 @@
           },
           {
             "label": "3",
-            "value": 10
+            "value": 12
           },
           {
             "label": "3.5",
-            "value": 19
+            "value": 21
           },
           {
             "label": "4",
-            "value": 29
+            "value": 30
           },
           {
             "label": "4.5",
@@ -4423,6 +4672,20 @@
         ]
       },
       "repeatedWorks": [
+        {
+          "title": "Maurice Ravel — Boléro",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2025-05-08",
+              "conductor": "Christoph Koncz"
+            },
+            {
+              "date": "2026-12-29",
+              "conductor": "Emmanuel Tjeknavorian"
+            }
+          ]
+        },
         {
           "title": "Ludwig van Beethoven — Piano Concerto No. 5 \"Emperor\"",
           "count": 2,
@@ -4448,6 +4711,20 @@
             {
               "date": "2026-06-03",
               "conductor": "Andris Nelsons"
+            }
+          ]
+        },
+        {
+          "title": "Georges Bizet — Carmen",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-10-22",
+              "conductor": "Michele Spotti"
+            },
+            {
+              "date": "2026-12-29",
+              "conductor": "Emmanuel Tjeknavorian"
             }
           ]
         },
@@ -4483,25 +4760,25 @@
     },
     "noOpera": {
       "counts": {
-        "events": 23,
-        "programmes": 74,
-        "composers": 36,
-        "works": 70,
+        "events": 24,
+        "programmes": 78,
+        "composers": 38,
+        "works": 73,
         "orchestras": 8,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-28"
+        "to": "2026-12-29"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 23
+          "value": 24
         },
         {
           "label": "Pieces heard",
-          "value": 74
+          "value": 78
         },
         {
           "label": "Avg rating",
@@ -4509,11 +4786,11 @@
         },
         {
           "label": "Composers",
-          "value": 36
+          "value": 38
         },
         {
           "label": "Unique works",
-          "value": 70
+          "value": 73
         },
         {
           "label": "Orchestras",
@@ -4525,21 +4802,21 @@
         }
       ],
       "ratings": {
-        "avg": 3.684931506849315
+        "avg": 3.668831168831169
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 21.3
+            "value": 22.4
           },
           {
             "label": "20th Century",
-            "value": 14.6
+            "value": 16.6
           },
           {
             "label": "Classical",
-            "value": 13.2
+            "value": 14.2
           },
           {
             "label": "World",
@@ -4563,7 +4840,7 @@
           {
             "label": "Romantic",
             "value": 3.89,
-            "count": 23
+            "count": 24
           },
           {
             "label": "Contemporary",
@@ -4571,19 +4848,19 @@
             "count": 7
           },
           {
-            "label": "20th Century",
-            "value": 3.57,
-            "count": 16
-          },
-          {
             "label": "World",
             "value": 3.56,
             "count": 8
           },
           {
+            "label": "20th Century",
+            "value": 3.5,
+            "count": 18
+          },
+          {
             "label": "Classical",
-            "value": 3.05,
-            "count": 13
+            "value": 3.08,
+            "count": 14
           }
         ],
         "byComposer": [
@@ -4608,12 +4885,12 @@
             "value": 4.1
           },
           {
-            "label": "Fryderyk Chopin",
-            "value": 3.4
+            "label": "Maurice Ravel",
+            "value": 4
           },
           {
-            "label": "Maurice Ravel",
-            "value": 3
+            "label": "Fryderyk Chopin",
+            "value": 3.4
           },
           {
             "label": "Richard Strauss",
@@ -4645,6 +4922,10 @@
           },
           {
             "label": "Johannes Brahms",
+            "value": 1.3
+          },
+          {
+            "label": "Manuel de Falla",
             "value": 1.3
           },
           {
@@ -4688,6 +4969,10 @@
             "value": 1
           },
           {
+            "label": "Franz Joseph Haydn",
+            "value": 1
+          },
+          {
             "label": "HANDS Percussion",
             "value": 1
           },
@@ -4701,6 +4986,10 @@
           },
           {
             "label": "Igor Stravinsky",
+            "value": 1
+          },
+          {
+            "label": "Johann Strauss II",
             "value": 1
           },
           {
@@ -4724,10 +5013,6 @@
             "value": 1
           },
           {
-            "label": "Manuel de Falla",
-            "value": 0.3
-          },
-          {
             "label": "Aram Khachaturian",
             "value": 0.1
           },
@@ -4745,6 +5030,10 @@
           },
           {
             "label": "Johann Sebastian Bach",
+            "value": 0.1
+          },
+          {
+            "label": "Johann Strauss I",
             "value": 0.1
           },
           {
@@ -4784,11 +5073,6 @@
             "count": 2
           },
           {
-            "label": "Manuel de Falla",
-            "value": 4,
-            "count": 2
-          },
-          {
             "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3.83,
             "count": 6
@@ -4804,14 +5088,19 @@
             "count": 2
           },
           {
+            "label": "Manuel de Falla",
+            "value": 3.67,
+            "count": 3
+          },
+          {
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
           },
           {
             "label": "Maurice Ravel",
-            "value": 3.5,
-            "count": 3
+            "value": 3.38,
+            "count": 4
           },
           {
             "label": "Zamzuriah Zahari",
@@ -4849,6 +5138,10 @@
           },
           {
             "label": "Christoph Koncz",
+            "value": 1
+          },
+          {
+            "label": "Emmanuel Tjeknavorian",
             "value": 1
           },
           {
@@ -4903,7 +5196,7 @@
         "byVenue": [
           {
             "label": "HK Cultural Centre Concert Hall",
-            "value": 15
+            "value": 16
           },
           {
             "label": "HK City Hall Concert Hall",
@@ -4933,15 +5226,15 @@
           },
           {
             "label": "3",
-            "value": 12
+            "value": 14
           },
           {
             "label": "3.5",
-            "value": 17
+            "value": 18
           },
           {
             "label": "4",
-            "value": 24
+            "value": 25
           },
           {
             "label": "4.5",
@@ -4954,6 +5247,20 @@
         ]
       },
       "repeatedWorks": [
+        {
+          "title": "Maurice Ravel — Boléro",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2025-05-08",
+              "conductor": "Christoph Koncz"
+            },
+            {
+              "date": "2026-12-29",
+              "conductor": "Emmanuel Tjeknavorian"
+            }
+          ]
+        },
         {
           "title": "Ludwig van Beethoven — Piano Concerto No. 5 \"Emperor\"",
           "count": 2,
@@ -5014,25 +5321,25 @@
     },
     "none": {
       "counts": {
-        "events": 22,
-        "programmes": 66,
-        "composers": 31,
-        "works": 62,
+        "events": 23,
+        "programmes": 70,
+        "composers": 33,
+        "works": 65,
         "orchestras": 7,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-28"
+        "to": "2026-12-29"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 22
+          "value": 23
         },
         {
           "label": "Pieces heard",
-          "value": 66
+          "value": 70
         },
         {
           "label": "Avg rating",
@@ -5040,11 +5347,11 @@
         },
         {
           "label": "Composers",
-          "value": 31
+          "value": 33
         },
         {
           "label": "Unique works",
-          "value": 62
+          "value": 65
         },
         {
           "label": "Orchestras",
@@ -5056,21 +5363,21 @@
         }
       ],
       "ratings": {
-        "avg": 3.7
+        "avg": 3.681159420289855
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 21.3
+            "value": 22.4
           },
           {
             "label": "20th Century",
-            "value": 14.6
+            "value": 16.6
           },
           {
             "label": "Classical",
-            "value": 13.2
+            "value": 14.2
           },
           {
             "label": "Contemporary",
@@ -5090,7 +5397,7 @@
           {
             "label": "Romantic",
             "value": 3.89,
-            "count": 23
+            "count": 24
           },
           {
             "label": "Contemporary",
@@ -5099,13 +5406,13 @@
           },
           {
             "label": "20th Century",
-            "value": 3.57,
-            "count": 16
+            "value": 3.5,
+            "count": 18
           },
           {
             "label": "Classical",
-            "value": 3.05,
-            "count": 13
+            "value": 3.08,
+            "count": 14
           }
         ],
         "byComposer": [
@@ -5130,12 +5437,12 @@
             "value": 4.1
           },
           {
-            "label": "Fryderyk Chopin",
-            "value": 3.4
+            "label": "Maurice Ravel",
+            "value": 4
           },
           {
-            "label": "Maurice Ravel",
-            "value": 3
+            "label": "Fryderyk Chopin",
+            "value": 3.4
           },
           {
             "label": "Richard Strauss",
@@ -5159,6 +5466,10 @@
           },
           {
             "label": "Johannes Brahms",
+            "value": 1.3
+          },
+          {
+            "label": "Manuel de Falla",
             "value": 1.3
           },
           {
@@ -5202,7 +5513,15 @@
             "value": 1
           },
           {
+            "label": "Franz Joseph Haydn",
+            "value": 1
+          },
+          {
             "label": "Igor Stravinsky",
+            "value": 1
+          },
+          {
+            "label": "Johann Strauss II",
             "value": 1
           },
           {
@@ -5226,10 +5545,6 @@
             "value": 1
           },
           {
-            "label": "Manuel de Falla",
-            "value": 0.3
-          },
-          {
             "label": "Aram Khachaturian",
             "value": 0.1
           },
@@ -5247,6 +5562,10 @@
           },
           {
             "label": "Johann Sebastian Bach",
+            "value": 0.1
+          },
+          {
+            "label": "Johann Strauss I",
             "value": 0.1
           },
           {
@@ -5286,11 +5605,6 @@
             "count": 2
           },
           {
-            "label": "Manuel de Falla",
-            "value": 4,
-            "count": 2
-          },
-          {
             "label": "Pyotr Ilyich Tchaikovsky",
             "value": 3.83,
             "count": 6
@@ -5301,14 +5615,19 @@
             "count": 2
           },
           {
+            "label": "Manuel de Falla",
+            "value": 3.67,
+            "count": 3
+          },
+          {
             "label": "Esa-Pekka Salonen",
             "value": 3.5,
             "count": 4
           },
           {
             "label": "Maurice Ravel",
-            "value": 3.5,
-            "count": 3
+            "value": 3.38,
+            "count": 4
           },
           {
             "label": "Wolfgang Amadeus Mozart",
@@ -5341,6 +5660,10 @@
           },
           {
             "label": "Christoph Koncz",
+            "value": 1
+          },
+          {
+            "label": "Emmanuel Tjeknavorian",
             "value": 1
           },
           {
@@ -5395,7 +5718,7 @@
         "byVenue": [
           {
             "label": "HK Cultural Centre Concert Hall",
-            "value": 15
+            "value": 16
           },
           {
             "label": "HK City Hall Concert Hall",
@@ -5421,15 +5744,15 @@
           },
           {
             "label": "3",
-            "value": 9
+            "value": 11
           },
           {
             "label": "3.5",
-            "value": 15
+            "value": 16
           },
           {
             "label": "4",
-            "value": 22
+            "value": 23
           },
           {
             "label": "4.5",
@@ -5442,6 +5765,20 @@
         ]
       },
       "repeatedWorks": [
+        {
+          "title": "Maurice Ravel — Boléro",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2025-05-08",
+              "conductor": "Christoph Koncz"
+            },
+            {
+              "date": "2026-12-29",
+              "conductor": "Emmanuel Tjeknavorian"
+            }
+          ]
+        },
         {
           "title": "Ludwig van Beethoven — Piano Concerto No. 5 \"Emperor\"",
           "count": 2,
