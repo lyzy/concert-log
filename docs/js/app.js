@@ -319,7 +319,7 @@
     }
     el.innerHTML = '<div class="chart-preview repeat-preview" role="button" tabindex="0" aria-label="' +
       esc(I18n.t("chart.repeated") + " \u2014 " + I18n.t("chart.expand")) + '">' +
-      repeatListHtml(repeated.slice(0, 8)) +
+      repeatListHtml(repeated.slice(0, 3)) +
       '<div class="chart-expand-hint">' + esc(I18n.t("chart.expand")) + ' <span aria-hidden="true">\u2197</span></div>' +
       '</div>';
     var box = el.querySelector(".chart-preview");
