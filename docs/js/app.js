@@ -138,6 +138,7 @@
     composerRating: { el: "chartComposerRating", title: "chart.composerRating", color: "var(--chart-6)", max: 5 }
   };
   var chartData = {};
+  var repeatedData = [];
   var activeChart = null;
   var lastChartFocused = null;
 
@@ -191,13 +192,43 @@
 
   function renderChartModal() {
     if (!activeChart) return;
-    var def = CHART_DEFS[activeChart];
-    var data = chartData[activeChart] || [];
     var title = document.getElementById("chartModalTitle");
     var body = document.getElementById("chartModalBody");
     var search = document.getElementById("chartModalSearch");
-    if (!def || !title || !body) return;
+    if (!title || !body) return;
     var q = search ? String(search.value || "").trim().toLowerCase() : "";
+
+    if (activeChart === "repeat") {
+      var all = repeatedData || [];
+      var shown = q ? all.filter(function (w) {
+        var parts = w.title.split(" \u2014 ");
+        var hay = [
+          w.title,
+          td("works", parts[1] || w.title),
+          td("composers", parts[0] || ""),
+          w.count
+        ].concat((w.performances || []).map(function (p) {
+          return p.date + " " + (p.conductor || "") + " " + td("conductors", p.conductor || "");
+        })).join(" ").toLowerCase();
+        return hay.indexOf(q) !== -1;
+      }) : all;
+      title.textContent = I18n.t("chart.repeated") + " (" + (q ? shown.length + " / " + all.length : all.length) + ")";
+      if (!all.length) {
+        body.innerHTML = '<p class="muted">' + esc(I18n.t("repeat.empty")) + '</p>';
+        return;
+      }
+      if (!shown.length) {
+        body.innerHTML = '<p class="muted">' + esc(I18n.t("chart.noMatches")) + '</p>';
+        return;
+      }
+      body.innerHTML = repeatListHtml(shown);
+      body.scrollTop = 0;
+      return;
+    }
+
+    var def = CHART_DEFS[activeChart];
+    var data = chartData[activeChart] || [];
+    if (!def) return;
     var rows = q ? data.filter(function (d) {
       return (String(d.label || "") + " " + String(d.raw || "")).toLowerCase().indexOf(q) !== -1;
     }) : data;
@@ -236,6 +267,22 @@
     else search.focus();
   }
 
+  function openRepeat() {
+    var modal = document.getElementById("chartModal");
+    var search = document.getElementById("chartModalSearch");
+    if (!modal || !search) return;
+    activeChart = "repeat";
+    search.value = "";
+    search.hidden = !repeatedData.length;
+    renderChartModal();
+    lastChartFocused = document.activeElement;
+    modal.classList.add("show");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("modal-open");
+    if (search.hidden) document.getElementById("chartModalClose").focus();
+    else search.focus();
+  }
+
   function closeChart() {
     var modal = document.getElementById("chartModal");
     if (!modal) return;
@@ -247,25 +294,44 @@
     lastChartFocused = null;
   }
 
-  function renderRepeated() {
-    var v = statsView();
-    if (!v) return;
-    var repeated = v.repeatedWorks;
-    var el = document.getElementById("repeat");
-    if (!repeated.length) {
-      el.innerHTML = '<p class="muted">' + esc(I18n.t("repeat.empty")) + '</p>';
-      return;
-    }
-    el.innerHTML = '<ul class="repeat-list">' + repeated.map(function (w) {
+  function repeatListHtml(list) {
+    return '<ul class="repeat-list">' + (list || []).map(function (w) {
       var parts = w.title.split(" \u2014 ");
-      var related = w.performances.map(function (p) {
+      var related = (w.performances || []).map(function (p) {
         return p.date + (p.conductor ? " \u00b7 " + td("conductors", p.conductor) : "");
       }).join(" | ");
       return '<li><div class="work"><b>' + esc(td("works", parts[1] || w.title)) + '</b>' +
              '<span>' + esc(td("composers", parts[0] || "")) + '</span>' +
              '<span>' + esc(related) + '</span></div>' +
-             '<span class="badge">' + w.count + '\u00d7</span></li>';
+             '<span class="badge">' + esc(w.count) + '\u00d7</span></li>';
     }).join("") + '</ul>';
+  }
+
+  function renderRepeated() {
+    var v = statsView();
+    if (!v) return;
+    var repeated = v.repeatedWorks || [];
+    repeatedData = repeated;
+    var el = document.getElementById("repeat");
+    if (!repeated.length) {
+      el.innerHTML = '<p class="muted">' + esc(I18n.t("repeat.empty")) + '</p>';
+      return;
+    }
+    el.innerHTML = '<div class="chart-preview repeat-preview" role="button" tabindex="0" aria-label="' +
+      esc(I18n.t("chart.repeated") + " \u2014 " + I18n.t("chart.expand")) + '">' +
+      repeatListHtml(repeated.slice(0, 8)) +
+      '<div class="chart-expand-hint">' + esc(I18n.t("chart.expand")) + ' <span aria-hidden="true">\u2197</span></div>' +
+      '</div>';
+    var box = el.querySelector(".chart-preview");
+    if (!box) return;
+    var open = function () { openRepeat(); };
+    box.addEventListener("click", open);
+    box.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        open();
+      }
+    });
   }
 
   var APPLE_ICON = '<svg class="rec-apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.365 1.43c0 1.14-.42 2.2-1.25 3.02-.84.82-1.93 1.29-3.02 1.2-.11-1.07.4-2.2 1.2-3.01.84-.86 2.1-1.37 3.07-1.21zM20.9 17.2c-.55 1.27-.82 1.84-1.54 2.96-1 1.56-2.42 3.5-4.17 3.51-1.56.02-1.96-1.02-4.08-1.01-2.12.01-2.56 1.03-4.12 1.01-1.75-.02-3.09-1.77-4.09-3.33-2.8-4.36-3.1-9.48-1.37-12.2 1.23-1.94 3.17-3.07 4.99-3.07 1.85 0 3.02 1.02 4.55 1.02 1.49 0 2.4-1.02 4.55-1.02 1.62 0 3.34.89 4.57 2.42-4.02 2.2-3.37 7.94.76 9.71z"/></svg>';
