@@ -30,7 +30,7 @@
     { key: "rating", label: "Rating (0–5)" },
     { key: "weight", label: "Weight (0.1 = excerpt; empty = auto)", placeholder: "1" },
     { key: "tag", label: "Tag (e.g. Opera)" },
-    { key: "section", label: "Section", type: "select", options: ["", "encore", "encore 1", "encore 2"] },
+    { key: "section", label: "Section (blank, encore, encore 1, encore 2\u2026)", placeholder: "encore 4" },
     { key: "notes", label: "Notes", wide: true }
   ];
 

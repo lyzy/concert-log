@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-29T16:00:30.132Z",
+  "generatedAt": "2026-12-31T14:58:55.339Z",
   "counts": {
-    "events": 28,
-    "programmes": 97,
-    "composers": 50,
-    "works": 91,
-    "orchestras": 9,
+    "events": 29,
+    "programmes": 104,
+    "composers": 54,
+    "works": 96,
+    "orchestras": 10,
     "years": 2
   },
   "byType": {
-    "Concert": 23,
+    "Concert": 24,
     "Opera": 3,
     "World": 1,
     "Ballet": 1
   },
   "dateRange": {
     "from": "2025-05-08",
-    "to": "2026-12-29"
+    "to": "2026-12-30"
   },
   "stats": [
     {
       "label": "Events",
-      "value": 28
+      "value": 29
     },
     {
       "label": "Pieces heard",
-      "value": 97
+      "value": 104
     },
     {
       "label": "Avg rating",
@@ -33,15 +33,15 @@
     },
     {
       "label": "Composers",
-      "value": 50
+      "value": 54
     },
     {
       "label": "Unique works",
-      "value": 91
+      "value": 96
     },
     {
       "label": "Orchestras",
-      "value": 9
+      "value": 10
     },
     {
       "label": "Years",
@@ -49,17 +49,17 @@
     }
   ],
   "ratings": {
-    "avg": 3.7653061224489797
+    "avg": 3.7666666666666666
   },
   "charts": {
     "byPeriod": [
       {
         "label": "Romantic",
-        "value": 25.5
+        "value": 27.7
       },
       {
         "label": "20th Century",
-        "value": 16.6
+        "value": 18.6
       },
       {
         "label": "Classical",
@@ -67,15 +67,15 @@
       },
       {
         "label": "Post-Romantic",
-        "value": 10.1
+        "value": 10.2
+      },
+      {
+        "label": "Contemporary",
+        "value": 9.7
       },
       {
         "label": "World",
         "value": 8
-      },
-      {
-        "label": "Contemporary",
-        "value": 7.1
       }
     ],
     "byPeriodRating": [
@@ -86,13 +86,13 @@
       },
       {
         "label": "Romantic",
-        "value": 4,
-        "count": 40
+        "value": 3.99,
+        "count": 43
       },
       {
         "label": "Contemporary",
-        "value": 3.71,
-        "count": 7
+        "value": 3.78,
+        "count": 9
       },
       {
         "label": "World",
@@ -102,7 +102,7 @@
       {
         "label": "20th Century",
         "value": 3.5,
-        "count": 18
+        "count": 20
       },
       {
         "label": "Classical",
@@ -117,7 +117,7 @@
       },
       {
         "label": "Pyotr Ilyich Tchaikovsky",
-        "value": 7
+        "value": 7.1
       },
       {
         "label": "Dmitri Shostakovich",
@@ -140,6 +140,10 @@
         "value": 3.4
       },
       {
+        "label": "Sergei Rachmaninoff",
+        "value": 3.1
+      },
+      {
         "label": "Richard Strauss",
         "value": 3
       },
@@ -152,10 +156,6 @@
         "value": 2.1
       },
       {
-        "label": "Sergei Rachmaninoff",
-        "value": 2.1
-      },
-      {
         "label": "Felix Mendelssohn",
         "value": 2
       },
@@ -165,6 +165,14 @@
       },
       {
         "label": "I Wayan Sudirana",
+        "value": 2
+      },
+      {
+        "label": "Igor Stravinsky",
+        "value": 2
+      },
+      {
+        "label": "Johann Strauss II",
         "value": 2
       },
       {
@@ -236,19 +244,19 @@
         "value": 1
       },
       {
-        "label": "Igor Stravinsky",
-        "value": 1
-      },
-      {
-        "label": "Johann Strauss II",
-        "value": 1
-      },
-      {
         "label": "Karol Szymanowski",
         "value": 1
       },
       {
+        "label": "Lu Zheng, Hongye Ma",
+        "value": 1
+      },
+      {
         "label": "Modest Mussorgsky",
+        "value": 1
+      },
+      {
+        "label": "Nie Er",
         "value": 1
       },
       {
@@ -272,8 +280,16 @@
         "value": 1
       },
       {
+        "label": "Zekai Liu",
+        "value": 1
+      },
+      {
         "label": "Georges Bizet",
         "value": 0.6
+      },
+      {
+        "label": "Xia Guan",
+        "value": 0.5
       },
       {
         "label": "Gaetano Donizetti",
@@ -296,7 +312,15 @@
         "value": 0.2
       },
       {
+        "label": "Alexander Borodin",
+        "value": 0.1
+      },
+      {
         "label": "Aram Khachaturian",
+        "value": 0.1
+      },
+      {
+        "label": "Fazil Say",
         "value": 0.1
       },
       {
@@ -329,6 +353,10 @@
       },
       {
         "label": "Manuel Ponce",
+        "value": 0.1
+      },
+      {
+        "label": "Mikhail Glinka",
         "value": 0.1
       },
       {
@@ -384,8 +412,8 @@
       },
       {
         "label": "Pyotr Ilyich Tchaikovsky",
-        "value": 3.86,
-        "count": 7
+        "value": 3.88,
+        "count": 8
       },
       {
         "label": "Gioachino Rossini",
@@ -434,6 +462,11 @@
       },
       {
         "label": "Sergei Rachmaninoff",
+        "value": 3.17,
+        "count": 3
+      },
+      {
+        "label": "Igor Stravinsky",
         "value": 3,
         "count": 2
       },
@@ -519,6 +552,10 @@
       {
         "label": "Roberto Gianola",
         "value": 1
+      },
+      {
+        "label": "Rustam Dilmukhametov",
+        "value": 1
       }
     ],
     "byVenue": [
@@ -531,11 +568,11 @@
         "value": 4
       },
       {
-        "label": "HK Cultural Centre Grand Theatre",
-        "value": 3
+        "label": "Shenzhen Concert Hall",
+        "value": 4
       },
       {
-        "label": "Shenzhen Concert Hall",
+        "label": "HK Cultural Centre Grand Theatre",
         "value": 3
       },
       {
@@ -554,15 +591,15 @@
       },
       {
         "label": "3",
-        "value": 15
+        "value": 16
       },
       {
         "label": "3.5",
-        "value": 23
+        "value": 24
       },
       {
         "label": "4",
-        "value": 32
+        "value": 37
       },
       {
         "label": "4.5",
@@ -614,6 +651,34 @@
         {
           "date": "2026-06-03",
           "conductor": "Andris Nelsons"
+        }
+      ]
+    },
+    {
+      "title": "Igor Stravinsky — The Firebird Suite (1919)",
+      "count": 2,
+      "performances": [
+        {
+          "date": "2026-09-09",
+          "conductor": "Lio Kuokman"
+        },
+        {
+          "date": "2026-12-30",
+          "conductor": "Rustam Dilmukhametov"
+        }
+      ]
+    },
+    {
+      "title": "Pyotr Ilyich Tchaikovsky — Eugene Onegin",
+      "count": 1.1,
+      "performances": [
+        {
+          "date": "2026-03-21",
+          "conductor": "Robert Kružík"
+        },
+        {
+          "date": "2026-12-30",
+          "conductor": "Rustam Dilmukhametov"
         }
       ]
     },
@@ -1242,6 +1307,22 @@
       "notes": "7:30pm performance; also performed on 2026-12-30 7:30pm; China Life (Overseas) Proudly Sponsors: New Year Celebration: Amour & Adieu; ~1h55 including one intermission.",
       "review": "",
       "venue_display": "HK Cultural Centre Concert Hall"
+    },
+    {
+      "concert_id": "29",
+      "date": "2026-12-30",
+      "venue": "Shenzhen Concert Hall",
+      "city": "Shenzhen",
+      "orchestra": "Novosibirsk Philharmonic Orchestra",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "Eva Yulin Shen (piano)",
+      "event_type": "Concert",
+      "ticket_price": "",
+      "currency": "",
+      "companion": "",
+      "notes": "7:30pm performance; Novosibirsk Philharmonic Orchestra 2027 New Year's Concert; tickets RMB 680(VIP)/580/480/380/280/180.",
+      "review": "",
+      "venue_display": "Shenzhen Concert Hall"
     }
   ],
   "programmes": [
@@ -2067,7 +2148,7 @@
       "piece_order": "4",
       "composer": "Stravinsky",
       "composer_full": "Igor Stravinsky",
-      "work_title": "The Firebird Suite",
+      "work_title": "The Firebird Suite (1919)",
       "opus": "",
       "catalog": "",
       "period": "20th Century",
@@ -3486,30 +3567,239 @@
       "section": "encore",
       "weight": 0.1,
       "encore": true
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "1",
+      "composer": "Tchaikovsky",
+      "composer_full": "Pyotr Ilyich Tchaikovsky",
+      "work_title": "Eugene Onegin: Polonaise",
+      "opus": "Op. 24",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "",
+      "performers": "",
+      "rating": 4,
+      "notes": "Polonaise from the opera.",
+      "tag": "Opera",
+      "section": "",
+      "weight": 0.1,
+      "encore": false
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "2",
+      "composer": "Zekai Liu",
+      "composer_full": "Zekai Liu",
+      "work_title": "Vernal Dawn: Overture",
+      "opus": "",
+      "catalog": "",
+      "period": "Contemporary",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "",
+      "performers": "",
+      "rating": 4,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "3",
+      "composer": "Rachmaninoff",
+      "composer_full": "Sergei Rachmaninoff",
+      "work_title": "Rhapsody on a Theme of Paganini",
+      "opus": "Op. 43",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "Eva Yulin Shen (piano)",
+      "performers": "",
+      "rating": 3.5,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "4",
+      "composer": "Say",
+      "composer_full": "Fazil Say",
+      "work_title": "Paganini Jazz in A Minor",
+      "opus": "",
+      "catalog": "",
+      "period": "Contemporary",
+      "conductor": "",
+      "soloists": "Eva Yulin Shen (piano)",
+      "performers": "",
+      "rating": null,
+      "notes": "",
+      "tag": "",
+      "section": "encore 1",
+      "weight": 0.1,
+      "encore": true
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "5",
+      "composer": "Borodin",
+      "composer_full": "Alexander Borodin",
+      "work_title": "Prince Igor: Polovtsian Dances",
+      "opus": "",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "",
+      "performers": "",
+      "rating": 4,
+      "notes": "From the opera Prince Igor.",
+      "tag": "Opera",
+      "section": "",
+      "weight": 0.1,
+      "encore": false
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "6",
+      "composer": "Xia Guan",
+      "composer_full": "Xia Guan",
+      "work_title": "Mulan Psalm (Selections)",
+      "opus": "",
+      "catalog": "",
+      "period": "Contemporary",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "",
+      "performers": "",
+      "rating": 4,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "weight": 0.5,
+      "encore": false
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "7",
+      "composer": "Nie Er",
+      "composer_full": "Nie Er",
+      "work_title": "Dance of the Golden Snake",
+      "opus": "",
+      "catalog": "",
+      "period": "20th Century",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "",
+      "performers": "",
+      "rating": 4,
+      "notes": "",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "8",
+      "composer": "Stravinsky",
+      "composer_full": "Igor Stravinsky",
+      "work_title": "The Firebird Suite (1919)",
+      "opus": "",
+      "catalog": "",
+      "period": "20th Century",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "",
+      "performers": "",
+      "rating": 3,
+      "notes": "1919 version.",
+      "tag": "",
+      "section": "",
+      "weight": 1,
+      "encore": false
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "9",
+      "composer": "Glinka",
+      "composer_full": "Mikhail Glinka",
+      "work_title": "Ruslan and Lyudmila: Overture",
+      "opus": "",
+      "catalog": "",
+      "period": "Post-Romantic",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "",
+      "tag": "",
+      "section": "encore 2",
+      "weight": 0.1,
+      "encore": true
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "10",
+      "composer": "Johann Strauss II",
+      "composer_full": "Johann Strauss II",
+      "work_title": "Unter Donner und Blitz",
+      "opus": "Op. 324",
+      "catalog": "",
+      "period": "Romantic",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "",
+      "tag": "",
+      "section": "encore 3",
+      "weight": 1,
+      "encore": true
+    },
+    {
+      "concert_id": "29",
+      "piece_order": "11",
+      "composer": "Zheng, Ma",
+      "composer_full": "Lu Zheng, Hongye Ma",
+      "work_title": "Good News from Beijing Reaches the Border Village",
+      "opus": "",
+      "catalog": "",
+      "period": "Contemporary",
+      "conductor": "Rustam Dilmukhametov",
+      "soloists": "",
+      "performers": "",
+      "rating": null,
+      "notes": "",
+      "tag": "",
+      "section": "encore 4",
+      "weight": 1,
+      "encore": true
     }
   ],
   "views": {
     "all": {
       "counts": {
-        "events": 28,
-        "programmes": 97,
-        "composers": 50,
-        "works": 91,
-        "orchestras": 9,
+        "events": 29,
+        "programmes": 104,
+        "composers": 54,
+        "works": 96,
+        "orchestras": 10,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 28
+          "value": 29
         },
         {
           "label": "Pieces heard",
-          "value": 97
+          "value": 104
         },
         {
           "label": "Avg rating",
@@ -3517,15 +3807,15 @@
         },
         {
           "label": "Composers",
-          "value": 50
+          "value": 54
         },
         {
           "label": "Unique works",
-          "value": 91
+          "value": 96
         },
         {
           "label": "Orchestras",
-          "value": 9
+          "value": 10
         },
         {
           "label": "Years",
@@ -3533,17 +3823,17 @@
         }
       ],
       "ratings": {
-        "avg": 3.7653061224489797
+        "avg": 3.7666666666666666
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 25.5
+            "value": 27.7
           },
           {
             "label": "20th Century",
-            "value": 16.6
+            "value": 18.6
           },
           {
             "label": "Classical",
@@ -3551,15 +3841,15 @@
           },
           {
             "label": "Post-Romantic",
-            "value": 10.1
+            "value": 10.2
+          },
+          {
+            "label": "Contemporary",
+            "value": 9.7
           },
           {
             "label": "World",
             "value": 8
-          },
-          {
-            "label": "Contemporary",
-            "value": 7.1
           }
         ],
         "byPeriodRating": [
@@ -3570,13 +3860,13 @@
           },
           {
             "label": "Romantic",
-            "value": 4,
-            "count": 40
+            "value": 3.99,
+            "count": 43
           },
           {
             "label": "Contemporary",
-            "value": 3.71,
-            "count": 7
+            "value": 3.78,
+            "count": 9
           },
           {
             "label": "World",
@@ -3586,7 +3876,7 @@
           {
             "label": "20th Century",
             "value": 3.5,
-            "count": 18
+            "count": 20
           },
           {
             "label": "Classical",
@@ -3601,7 +3891,7 @@
           },
           {
             "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 7
+            "value": 7.1
           },
           {
             "label": "Dmitri Shostakovich",
@@ -3624,6 +3914,10 @@
             "value": 3.4
           },
           {
+            "label": "Sergei Rachmaninoff",
+            "value": 3.1
+          },
+          {
             "label": "Richard Strauss",
             "value": 3
           },
@@ -3636,10 +3930,6 @@
             "value": 2.1
           },
           {
-            "label": "Sergei Rachmaninoff",
-            "value": 2.1
-          },
-          {
             "label": "Felix Mendelssohn",
             "value": 2
           },
@@ -3649,6 +3939,14 @@
           },
           {
             "label": "I Wayan Sudirana",
+            "value": 2
+          },
+          {
+            "label": "Igor Stravinsky",
+            "value": 2
+          },
+          {
+            "label": "Johann Strauss II",
             "value": 2
           },
           {
@@ -3720,19 +4018,19 @@
             "value": 1
           },
           {
-            "label": "Igor Stravinsky",
-            "value": 1
-          },
-          {
-            "label": "Johann Strauss II",
-            "value": 1
-          },
-          {
             "label": "Karol Szymanowski",
             "value": 1
           },
           {
+            "label": "Lu Zheng, Hongye Ma",
+            "value": 1
+          },
+          {
             "label": "Modest Mussorgsky",
+            "value": 1
+          },
+          {
+            "label": "Nie Er",
             "value": 1
           },
           {
@@ -3756,8 +4054,16 @@
             "value": 1
           },
           {
+            "label": "Zekai Liu",
+            "value": 1
+          },
+          {
             "label": "Georges Bizet",
             "value": 0.6
+          },
+          {
+            "label": "Xia Guan",
+            "value": 0.5
           },
           {
             "label": "Gaetano Donizetti",
@@ -3780,7 +4086,15 @@
             "value": 0.2
           },
           {
+            "label": "Alexander Borodin",
+            "value": 0.1
+          },
+          {
             "label": "Aram Khachaturian",
+            "value": 0.1
+          },
+          {
+            "label": "Fazil Say",
             "value": 0.1
           },
           {
@@ -3813,6 +4127,10 @@
           },
           {
             "label": "Manuel Ponce",
+            "value": 0.1
+          },
+          {
+            "label": "Mikhail Glinka",
             "value": 0.1
           },
           {
@@ -3868,8 +4186,8 @@
           },
           {
             "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 3.86,
-            "count": 7
+            "value": 3.88,
+            "count": 8
           },
           {
             "label": "Gioachino Rossini",
@@ -3918,6 +4236,11 @@
           },
           {
             "label": "Sergei Rachmaninoff",
+            "value": 3.17,
+            "count": 3
+          },
+          {
+            "label": "Igor Stravinsky",
             "value": 3,
             "count": 2
           },
@@ -4003,6 +4326,10 @@
           {
             "label": "Roberto Gianola",
             "value": 1
+          },
+          {
+            "label": "Rustam Dilmukhametov",
+            "value": 1
           }
         ],
         "byVenue": [
@@ -4015,11 +4342,11 @@
             "value": 4
           },
           {
-            "label": "HK Cultural Centre Grand Theatre",
-            "value": 3
+            "label": "Shenzhen Concert Hall",
+            "value": 4
           },
           {
-            "label": "Shenzhen Concert Hall",
+            "label": "HK Cultural Centre Grand Theatre",
             "value": 3
           },
           {
@@ -4038,15 +4365,15 @@
           },
           {
             "label": "3",
-            "value": 15
+            "value": 16
           },
           {
             "label": "3.5",
-            "value": 23
+            "value": 24
           },
           {
             "label": "4",
-            "value": 32
+            "value": 37
           },
           {
             "label": "4.5",
@@ -4102,6 +4429,34 @@
           ]
         },
         {
+          "title": "Igor Stravinsky — The Firebird Suite (1919)",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-09-09",
+              "conductor": "Lio Kuokman"
+            },
+            {
+              "date": "2026-12-30",
+              "conductor": "Rustam Dilmukhametov"
+            }
+          ]
+        },
+        {
+          "title": "Pyotr Ilyich Tchaikovsky — Eugene Onegin",
+          "count": 1.1,
+          "performances": [
+            {
+              "date": "2026-03-21",
+              "conductor": "Robert Kružík"
+            },
+            {
+              "date": "2026-12-30",
+              "conductor": "Rustam Dilmukhametov"
+            }
+          ]
+        },
+        {
           "title": "Georges Bizet — Carmen",
           "count": 0.6,
           "performances": [
@@ -4147,25 +4502,25 @@
     },
     "noWorld": {
       "counts": {
-        "events": 27,
-        "programmes": 89,
-        "composers": 45,
-        "works": 83,
-        "orchestras": 8,
+        "events": 28,
+        "programmes": 96,
+        "composers": 49,
+        "works": 88,
+        "orchestras": 9,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 27
+          "value": 28
         },
         {
           "label": "Pieces heard",
-          "value": 89
+          "value": 96
         },
         {
           "label": "Avg rating",
@@ -4173,15 +4528,15 @@
         },
         {
           "label": "Composers",
-          "value": 45
+          "value": 49
         },
         {
           "label": "Unique works",
-          "value": 83
+          "value": 88
         },
         {
           "label": "Orchestras",
-          "value": 8
+          "value": 9
         },
         {
           "label": "Years",
@@ -4189,17 +4544,17 @@
         }
       ],
       "ratings": {
-        "avg": 3.783333333333333
+        "avg": 3.783505154639175
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 25.5
+            "value": 27.7
           },
           {
             "label": "20th Century",
-            "value": 16.6
+            "value": 18.6
           },
           {
             "label": "Classical",
@@ -4207,11 +4562,11 @@
           },
           {
             "label": "Post-Romantic",
-            "value": 10.1
+            "value": 10.2
           },
           {
             "label": "Contemporary",
-            "value": 7.1
+            "value": 9.7
           }
         ],
         "byPeriodRating": [
@@ -4222,18 +4577,18 @@
           },
           {
             "label": "Romantic",
-            "value": 4,
-            "count": 40
+            "value": 3.99,
+            "count": 43
           },
           {
             "label": "Contemporary",
-            "value": 3.71,
-            "count": 7
+            "value": 3.78,
+            "count": 9
           },
           {
             "label": "20th Century",
             "value": 3.5,
-            "count": 18
+            "count": 20
           },
           {
             "label": "Classical",
@@ -4248,7 +4603,7 @@
           },
           {
             "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 7
+            "value": 7.1
           },
           {
             "label": "Dmitri Shostakovich",
@@ -4271,6 +4626,10 @@
             "value": 3.4
           },
           {
+            "label": "Sergei Rachmaninoff",
+            "value": 3.1
+          },
+          {
             "label": "Richard Strauss",
             "value": 3
           },
@@ -4279,15 +4638,19 @@
             "value": 2.1
           },
           {
-            "label": "Sergei Rachmaninoff",
-            "value": 2.1
-          },
-          {
             "label": "Felix Mendelssohn",
             "value": 2
           },
           {
             "label": "Gustav Mahler",
+            "value": 2
+          },
+          {
+            "label": "Igor Stravinsky",
+            "value": 2
+          },
+          {
+            "label": "Johann Strauss II",
             "value": 2
           },
           {
@@ -4347,19 +4710,19 @@
             "value": 1
           },
           {
-            "label": "Igor Stravinsky",
-            "value": 1
-          },
-          {
-            "label": "Johann Strauss II",
-            "value": 1
-          },
-          {
             "label": "Karol Szymanowski",
             "value": 1
           },
           {
+            "label": "Lu Zheng, Hongye Ma",
+            "value": 1
+          },
+          {
             "label": "Modest Mussorgsky",
+            "value": 1
+          },
+          {
+            "label": "Nie Er",
             "value": 1
           },
           {
@@ -4383,8 +4746,16 @@
             "value": 1
           },
           {
+            "label": "Zekai Liu",
+            "value": 1
+          },
+          {
             "label": "Georges Bizet",
             "value": 0.6
+          },
+          {
+            "label": "Xia Guan",
+            "value": 0.5
           },
           {
             "label": "Gaetano Donizetti",
@@ -4407,7 +4778,15 @@
             "value": 0.2
           },
           {
+            "label": "Alexander Borodin",
+            "value": 0.1
+          },
+          {
             "label": "Aram Khachaturian",
+            "value": 0.1
+          },
+          {
+            "label": "Fazil Say",
             "value": 0.1
           },
           {
@@ -4440,6 +4819,10 @@
           },
           {
             "label": "Manuel Ponce",
+            "value": 0.1
+          },
+          {
+            "label": "Mikhail Glinka",
             "value": 0.1
           },
           {
@@ -4495,8 +4878,8 @@
           },
           {
             "label": "Pyotr Ilyich Tchaikovsky",
-            "value": 3.86,
-            "count": 7
+            "value": 3.88,
+            "count": 8
           },
           {
             "label": "Gioachino Rossini",
@@ -4535,6 +4918,11 @@
           },
           {
             "label": "Sergei Rachmaninoff",
+            "value": 3.17,
+            "count": 3
+          },
+          {
+            "label": "Igor Stravinsky",
             "value": 3,
             "count": 2
           },
@@ -4620,6 +5008,10 @@
           {
             "label": "Roberto Gianola",
             "value": 1
+          },
+          {
+            "label": "Rustam Dilmukhametov",
+            "value": 1
           }
         ],
         "byVenue": [
@@ -4632,11 +5024,11 @@
             "value": 4
           },
           {
-            "label": "HK Cultural Centre Grand Theatre",
-            "value": 3
+            "label": "Shenzhen Concert Hall",
+            "value": 4
           },
           {
-            "label": "Shenzhen Concert Hall",
+            "label": "HK Cultural Centre Grand Theatre",
             "value": 3
           }
         ],
@@ -4651,15 +5043,15 @@
           },
           {
             "label": "3",
-            "value": 12
+            "value": 13
           },
           {
             "label": "3.5",
-            "value": 21
+            "value": 22
           },
           {
             "label": "4",
-            "value": 30
+            "value": 35
           },
           {
             "label": "4.5",
@@ -4715,6 +5107,34 @@
           ]
         },
         {
+          "title": "Igor Stravinsky — The Firebird Suite (1919)",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-09-09",
+              "conductor": "Lio Kuokman"
+            },
+            {
+              "date": "2026-12-30",
+              "conductor": "Rustam Dilmukhametov"
+            }
+          ]
+        },
+        {
+          "title": "Pyotr Ilyich Tchaikovsky — Eugene Onegin",
+          "count": 1.1,
+          "performances": [
+            {
+              "date": "2026-03-21",
+              "conductor": "Robert Kružík"
+            },
+            {
+              "date": "2026-12-30",
+              "conductor": "Rustam Dilmukhametov"
+            }
+          ]
+        },
+        {
           "title": "Georges Bizet — Carmen",
           "count": 0.6,
           "performances": [
@@ -4760,25 +5180,25 @@
     },
     "noOpera": {
       "counts": {
-        "events": 24,
-        "programmes": 78,
-        "composers": 38,
-        "works": 73,
-        "orchestras": 8,
+        "events": 25,
+        "programmes": 83,
+        "composers": 41,
+        "works": 77,
+        "orchestras": 9,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 24
+          "value": 25
         },
         {
           "label": "Pieces heard",
-          "value": 78
+          "value": 83
         },
         {
           "label": "Avg rating",
@@ -4786,15 +5206,15 @@
         },
         {
           "label": "Composers",
-          "value": 38
+          "value": 41
         },
         {
           "label": "Unique works",
-          "value": 73
+          "value": 77
         },
         {
           "label": "Orchestras",
-          "value": 8
+          "value": 9
         },
         {
           "label": "Years",
@@ -4802,33 +5222,33 @@
         }
       ],
       "ratings": {
-        "avg": 3.668831168831169
+        "avg": 3.6707317073170733
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 22.4
+            "value": 24.4
           },
           {
             "label": "20th Century",
-            "value": 16.6
+            "value": 18.6
           },
           {
             "label": "Classical",
             "value": 14.2
           },
           {
+            "label": "Contemporary",
+            "value": 9.7
+          },
+          {
             "label": "World",
             "value": 8
           },
           {
-            "label": "Contemporary",
-            "value": 7.1
-          },
-          {
             "label": "Post-Romantic",
-            "value": 7.1
+            "value": 7.2
           }
         ],
         "byPeriodRating": [
@@ -4839,13 +5259,13 @@
           },
           {
             "label": "Romantic",
-            "value": 3.89,
-            "count": 24
+            "value": 3.88,
+            "count": 25
           },
           {
             "label": "Contemporary",
-            "value": 3.71,
-            "count": 7
+            "value": 3.78,
+            "count": 9
           },
           {
             "label": "World",
@@ -4855,7 +5275,7 @@
           {
             "label": "20th Century",
             "value": 3.5,
-            "count": 18
+            "count": 20
           },
           {
             "label": "Classical",
@@ -4893,6 +5313,10 @@
             "value": 3.4
           },
           {
+            "label": "Sergei Rachmaninoff",
+            "value": 3.1
+          },
+          {
             "label": "Richard Strauss",
             "value": 3
           },
@@ -4905,10 +5329,6 @@
             "value": 2.1
           },
           {
-            "label": "Sergei Rachmaninoff",
-            "value": 2.1
-          },
-          {
             "label": "Felix Mendelssohn",
             "value": 2
           },
@@ -4918,6 +5338,14 @@
           },
           {
             "label": "I Wayan Sudirana",
+            "value": 2
+          },
+          {
+            "label": "Igor Stravinsky",
+            "value": 2
+          },
+          {
+            "label": "Johann Strauss II",
             "value": 2
           },
           {
@@ -4985,19 +5413,19 @@
             "value": 1
           },
           {
-            "label": "Igor Stravinsky",
-            "value": 1
-          },
-          {
-            "label": "Johann Strauss II",
-            "value": 1
-          },
-          {
             "label": "Karol Szymanowski",
             "value": 1
           },
           {
+            "label": "Lu Zheng, Hongye Ma",
+            "value": 1
+          },
+          {
             "label": "Modest Mussorgsky",
+            "value": 1
+          },
+          {
+            "label": "Nie Er",
             "value": 1
           },
           {
@@ -5013,7 +5441,19 @@
             "value": 1
           },
           {
+            "label": "Zekai Liu",
+            "value": 1
+          },
+          {
+            "label": "Xia Guan",
+            "value": 0.5
+          },
+          {
             "label": "Aram Khachaturian",
+            "value": 0.1
+          },
+          {
+            "label": "Fazil Say",
             "value": 0.1
           },
           {
@@ -5038,6 +5478,10 @@
           },
           {
             "label": "Manuel Ponce",
+            "value": 0.1
+          },
+          {
+            "label": "Mikhail Glinka",
             "value": 0.1
           }
         ],
@@ -5114,6 +5558,11 @@
           },
           {
             "label": "Sergei Rachmaninoff",
+            "value": 3.17,
+            "count": 3
+          },
+          {
+            "label": "Igor Stravinsky",
             "value": 3,
             "count": 2
           },
@@ -5191,6 +5640,10 @@
           {
             "label": "Robert Kružík",
             "value": 1
+          },
+          {
+            "label": "Rustam Dilmukhametov",
+            "value": 1
           }
         ],
         "byVenue": [
@@ -5199,11 +5652,11 @@
             "value": 16
           },
           {
-            "label": "HK City Hall Concert Hall",
-            "value": 3
+            "label": "Shenzhen Concert Hall",
+            "value": 4
           },
           {
-            "label": "Shenzhen Concert Hall",
+            "label": "HK City Hall Concert Hall",
             "value": 3
           },
           {
@@ -5226,15 +5679,15 @@
           },
           {
             "label": "3",
-            "value": 14
+            "value": 15
           },
           {
             "label": "3.5",
-            "value": 18
+            "value": 19
           },
           {
             "label": "4",
-            "value": 25
+            "value": 28
           },
           {
             "label": "4.5",
@@ -5290,6 +5743,20 @@
           ]
         },
         {
+          "title": "Igor Stravinsky — The Firebird Suite (1919)",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-09-09",
+              "conductor": "Lio Kuokman"
+            },
+            {
+              "date": "2026-12-30",
+              "conductor": "Rustam Dilmukhametov"
+            }
+          ]
+        },
+        {
           "title": "Wolfgang Amadeus Mozart — Piano Concerto No. 23 in A major",
           "count": 2,
           "performances": [
@@ -5321,25 +5788,25 @@
     },
     "none": {
       "counts": {
-        "events": 23,
-        "programmes": 70,
-        "composers": 33,
-        "works": 65,
-        "orchestras": 7,
+        "events": 24,
+        "programmes": 75,
+        "composers": 36,
+        "works": 69,
+        "orchestras": 8,
         "years": 2
       },
       "dateRange": {
         "from": "2025-05-08",
-        "to": "2026-12-29"
+        "to": "2026-12-30"
       },
       "stats": [
         {
           "label": "Events",
-          "value": 23
+          "value": 24
         },
         {
           "label": "Pieces heard",
-          "value": 70
+          "value": 75
         },
         {
           "label": "Avg rating",
@@ -5347,15 +5814,15 @@
         },
         {
           "label": "Composers",
-          "value": 33
+          "value": 36
         },
         {
           "label": "Unique works",
-          "value": 65
+          "value": 69
         },
         {
           "label": "Orchestras",
-          "value": 7
+          "value": 8
         },
         {
           "label": "Years",
@@ -5363,17 +5830,17 @@
         }
       ],
       "ratings": {
-        "avg": 3.681159420289855
+        "avg": 3.6824324324324325
       },
       "charts": {
         "byPeriod": [
           {
             "label": "Romantic",
-            "value": 22.4
+            "value": 24.4
           },
           {
             "label": "20th Century",
-            "value": 16.6
+            "value": 18.6
           },
           {
             "label": "Classical",
@@ -5381,11 +5848,11 @@
           },
           {
             "label": "Contemporary",
-            "value": 7.1
+            "value": 9.7
           },
           {
             "label": "Post-Romantic",
-            "value": 7.1
+            "value": 7.2
           }
         ],
         "byPeriodRating": [
@@ -5396,18 +5863,18 @@
           },
           {
             "label": "Romantic",
-            "value": 3.89,
-            "count": 24
+            "value": 3.88,
+            "count": 25
           },
           {
             "label": "Contemporary",
-            "value": 3.71,
-            "count": 7
+            "value": 3.78,
+            "count": 9
           },
           {
             "label": "20th Century",
             "value": 3.5,
-            "count": 18
+            "count": 20
           },
           {
             "label": "Classical",
@@ -5445,6 +5912,10 @@
             "value": 3.4
           },
           {
+            "label": "Sergei Rachmaninoff",
+            "value": 3.1
+          },
+          {
             "label": "Richard Strauss",
             "value": 3
           },
@@ -5453,15 +5924,19 @@
             "value": 2.1
           },
           {
-            "label": "Sergei Rachmaninoff",
-            "value": 2.1
-          },
-          {
             "label": "Felix Mendelssohn",
             "value": 2
           },
           {
             "label": "Gustav Mahler",
+            "value": 2
+          },
+          {
+            "label": "Igor Stravinsky",
+            "value": 2
+          },
+          {
+            "label": "Johann Strauss II",
             "value": 2
           },
           {
@@ -5517,19 +5992,19 @@
             "value": 1
           },
           {
-            "label": "Igor Stravinsky",
-            "value": 1
-          },
-          {
-            "label": "Johann Strauss II",
-            "value": 1
-          },
-          {
             "label": "Karol Szymanowski",
             "value": 1
           },
           {
+            "label": "Lu Zheng, Hongye Ma",
+            "value": 1
+          },
+          {
             "label": "Modest Mussorgsky",
+            "value": 1
+          },
+          {
+            "label": "Nie Er",
             "value": 1
           },
           {
@@ -5545,7 +6020,19 @@
             "value": 1
           },
           {
+            "label": "Zekai Liu",
+            "value": 1
+          },
+          {
+            "label": "Xia Guan",
+            "value": 0.5
+          },
+          {
             "label": "Aram Khachaturian",
+            "value": 0.1
+          },
+          {
+            "label": "Fazil Say",
             "value": 0.1
           },
           {
@@ -5570,6 +6057,10 @@
           },
           {
             "label": "Manuel Ponce",
+            "value": 0.1
+          },
+          {
+            "label": "Mikhail Glinka",
             "value": 0.1
           }
         ],
@@ -5636,6 +6127,11 @@
           },
           {
             "label": "Sergei Rachmaninoff",
+            "value": 3.17,
+            "count": 3
+          },
+          {
+            "label": "Igor Stravinsky",
             "value": 3,
             "count": 2
           },
@@ -5713,6 +6209,10 @@
           {
             "label": "Robert Kružík",
             "value": 1
+          },
+          {
+            "label": "Rustam Dilmukhametov",
+            "value": 1
           }
         ],
         "byVenue": [
@@ -5721,11 +6221,11 @@
             "value": 16
           },
           {
-            "label": "HK City Hall Concert Hall",
-            "value": 3
+            "label": "Shenzhen Concert Hall",
+            "value": 4
           },
           {
-            "label": "Shenzhen Concert Hall",
+            "label": "HK City Hall Concert Hall",
             "value": 3
           },
           {
@@ -5744,15 +6244,15 @@
           },
           {
             "label": "3",
-            "value": 11
+            "value": 12
           },
           {
             "label": "3.5",
-            "value": 16
+            "value": 17
           },
           {
             "label": "4",
-            "value": 23
+            "value": 26
           },
           {
             "label": "4.5",
@@ -5804,6 +6304,20 @@
             {
               "date": "2026-06-03",
               "conductor": "Andris Nelsons"
+            }
+          ]
+        },
+        {
+          "title": "Igor Stravinsky — The Firebird Suite (1919)",
+          "count": 2,
+          "performances": [
+            {
+              "date": "2026-09-09",
+              "conductor": "Lio Kuokman"
+            },
+            {
+              "date": "2026-12-30",
+              "conductor": "Rustam Dilmukhametov"
             }
           ]
         },

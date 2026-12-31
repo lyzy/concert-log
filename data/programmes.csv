@@ -39,10 +39,10 @@
 12,2,Chopin,Fryderyk Chopin,Nocturne 20 in C# minor,,,Romantic,,Yulianna Avdeeva (piano),,,,,encore,
 12,3,Shostakovich,Dmitri Shostakovich,Symphony No. 10,Op. 93,,20th Century,Andris Nelsons,,,5,,,,
 12,4,Shostakovich,Dmitri Shostakovich,"Moscow, Cheryomushki: I. A Spin Through Moscow",Op. 105,,20th Century,Andris Nelsons,,,,,,encore,
-13,1,Yao,Yao Chen,Waltz of the Rolling Giants,,,Contemporary,Lio Kuokman,,,4.5,World Premiere. HK Phil Commission.,,,
-13,2,Chopin,Fryderyk Chopin,Piano Concerto No. 1,Op. 11,,Romantic,Lio Kuokman,Eric Lu (piano),,4.5,,,,
-13,3,Schumann,Robert Schumann,Kinderszenen: Träumerei,Op. 15/7,,Romantic,Lio Kuokman,Eric Lu (piano),,,,,encore,
-13,4,Stravinsky,Igor Stravinsky,The Firebird Suite,,,20th Century,Lio Kuokman,,,3,,,,
+13,1,Yao,Yao Chen,Waltz of the Rolling Giants,,,Contemporary,Lio Kuokman,,,4.5,World Premiere. HK Phil Commission.,,,1
+13,2,Chopin,Fryderyk Chopin,Piano Concerto No. 1,Op. 11,,Romantic,Lio Kuokman,Eric Lu (piano),,4.5,,,,1
+13,3,Schumann,Robert Schumann,Kinderszenen: Träumerei,Op. 15/7,,Romantic,Lio Kuokman,Eric Lu (piano),,,,,encore,0.1
+13,4,Stravinsky,Igor Stravinsky,The Firebird Suite (1919),,,20th Century,Lio Kuokman,,,3,,,,1
 14,1,Beethoven,Ludwig van Beethoven,"Symphony No. 6 ""Pastoral""",Op. 68,,Classical,Manfred Honeck,,,4,,,,
 14,2,Strauss,Richard Strauss,Elektra Suite,,,Post-Romantic,Manfred Honeck,,,4.5,"Suite from the opera, arr. Manfred Honeck & Tomás Ille.",,,
 15,1,Dvořák,Antonín Dvořák,Requiem,Op. 89,,Romantic,Robert Kružík,,,3,,,,
@@ -117,3 +117,14 @@
 28,4,Haydn,Franz Joseph Haydn,"Symphony No. 45 in F sharp minor ""Farewell""",,Hob I:45,Classical,Emmanuel Tjeknavorian,,,3.5,,,,1
 28,5,Ravel,Maurice Ravel,Boléro,,,20th Century,Emmanuel Tjeknavorian,,,3,,,,1
 28,6,Strauss,Johann Strauss I,Radetzky March,Op. 228,,Romantic,Emmanuel Tjeknavorian,,,,,,encore,
+29,1,Tchaikovsky,Pyotr Ilyich Tchaikovsky,Eugene Onegin: Polonaise,Op. 24,,Romantic,Rustam Dilmukhametov,,,4,Polonaise from the opera.,Opera,,0.1
+29,2,Zekai Liu,Zekai Liu,Vernal Dawn: Overture,,,Contemporary,Rustam Dilmukhametov,,,4,,,,1
+29,3,Rachmaninoff,Sergei Rachmaninoff,Rhapsody on a Theme of Paganini,Op. 43,,Romantic,Rustam Dilmukhametov,Eva Yulin Shen (piano),,3.5,,,,1
+29,4,Say,Fazil Say,Paganini Jazz in A Minor,,,Contemporary,,Eva Yulin Shen (piano),,,,,encore 1,0.1
+29,5,Borodin,Alexander Borodin,Prince Igor: Polovtsian Dances,,,Romantic,Rustam Dilmukhametov,,,4,From the opera Prince Igor.,Opera,,0.1
+29,6,Xia Guan,Xia Guan,Mulan Psalm (Selections),,,Contemporary,Rustam Dilmukhametov,,,4,,,,0.5
+29,7,Nie Er,Nie Er,Dance of the Golden Snake,,,20th Century,Rustam Dilmukhametov,,,4,,,,1
+29,8,Stravinsky,Igor Stravinsky,The Firebird Suite (1919),,,20th Century,Rustam Dilmukhametov,,,3,1919 version.,,,1
+29,9,Glinka,Mikhail Glinka,Ruslan and Lyudmila: Overture,,,Post-Romantic,Rustam Dilmukhametov,,,,,,encore 2,0.1
+29,10,Johann Strauss II,Johann Strauss II,Unter Donner und Blitz,Op. 324,,Romantic,Rustam Dilmukhametov,,,,,,encore 3,1
+29,11,"Zheng, Ma","Lu Zheng, Hongye Ma",Good News from Beijing Reaches the Border Village,,,Contemporary,Rustam Dilmukhametov,,,,,,encore 4,1

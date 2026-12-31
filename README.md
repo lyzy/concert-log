@@ -264,7 +264,7 @@ Reviews support a small Markdown subset: **bold**, *italic*, ~~strikethrough~~,
 | `rating` | number | Your rating for this piece: `0` to `5` (0.5 steps recommended; empty = unrated, `0` = unacceptable) | `4.5` |
 | `notes` | text | Notes on this particular piece | `First time hearing live` |
 | `tag` | text | Optional badge shown next to the work, e.g. `Opera` for opera excerpts | `Opera` |
-| `section` | text | `Encore` (or `Encore 1`, `Encore 2`) for encore pieces; blank for the announced programme | `Encore` |
+| `section` | text | `Encore` (or `Encore 1`, `Encore 2`, `Encore 3` …) for encore pieces; blank for the announced programme | `Encore` |
 | `weight` | number | Statistical weight for the composer/period charts: empty = auto (0.1 for encores and `tag = Opera` excerpts, else 1); a number overrides (0 < weight ≤ 1) | `0.1` |
 
 ### recordings.csv
@@ -430,7 +430,7 @@ show an `OPERA` badge next to each excerpt.
 
 ### Encores
 
-Record encores as extra rows with `section = Encore` (or `Encore 1`, `Encore 2`).
+Record encores as extra rows with `section = Encore` (or `Encore 1`, `Encore 2`, `Encore 3` …).
 Set `piece_order` to the real performance order — encores keep their actual place
 in the programme, including between halves.
 
